@@ -1,0 +1,51 @@
+2026-01-21 13:02:59 - root - INFO - ============================================================
+2026-01-21 13:02:59 - root - INFO - Logging initialized
+2026-01-21 13:02:59 - root - INFO - Log file: ./logs\20260121_130257\euctf_20260121_130257.log
+2026-01-21 13:02:59 - root - INFO - Log level: DEBUG
+2026-01-21 13:02:59 - root - INFO - Run timestamp: 20260121_130257
+2026-01-21 13:02:59 - root - INFO - ============================================================
+2026-01-21 13:03:01 - scraper - INFO - Chrome driver initialized
+2026-01-21 13:03:01 - scraper - INFO - Download directory: D:\Projects\SIMBA-RUNBOOKS\EUCTF_Runbook\downloads\20260121_130257
+2026-01-21 13:03:01 - scraper - INFO - Navigating to https://www.eurocontrol.int/Economics/2020-DailyTrafficVariation-States.html
+2026-01-21 13:03:09 - scraper - INFO - Page loaded successfully
+2026-01-21 13:03:09 - scraper - INFO - Waiting for dynamic content to load...
+2026-01-21 13:03:14 - scraper - INFO - Page content loaded
+2026-01-21 13:03:14 - scraper - INFO - Navigating to latest year...
+2026-01-21 13:03:14 - scraper - INFO - Detected year from page: 2020
+2026-01-21 13:03:14 - scraper - DEBUG - Found button:   Back to 2021
+2026-01-21 13:03:15 - scraper - INFO - Clicked: Back to 2021
+2026-01-21 13:03:18 - scraper - INFO - Waiting for dynamic content to load...
+2026-01-21 13:03:21 - scraper - INFO - Page content loaded
+2026-01-21 13:03:24 - scraper - INFO - Detected year from page: 2021
+2026-01-21 13:03:24 - scraper - DEBUG - Found button:   Back to 2022
+2026-01-21 13:03:24 - scraper - INFO - Clicked: Back to 2022
+2026-01-21 13:03:27 - scraper - INFO - Waiting for dynamic content to load...
+2026-01-21 13:03:32 - scraper - INFO - Page content loaded
+2026-01-21 13:03:34 - scraper - INFO - Detected year from page: 2022
+2026-01-21 13:03:34 - scraper - DEBUG - Found button:   Back to 2023
+2026-01-21 13:03:34 - scraper - INFO - Clicked: Back to 2023
+2026-01-21 13:03:37 - scraper - INFO - Waiting for dynamic content to load...
+2026-01-21 13:03:41 - scraper - INFO - Page content loaded
+2026-01-21 13:03:43 - scraper - INFO - Detected year from page: 2023
+2026-01-21 13:03:44 - scraper - DEBUG - Found button:   Back to 2024
+2026-01-21 13:03:44 - scraper - INFO - Clicked: Back to 2024
+2026-01-21 13:03:47 - scraper - INFO - Waiting for dynamic content to load...
+2026-01-21 13:03:52 - scraper - INFO - Page content loaded
+2026-01-21 13:03:54 - scraper - INFO - Detected year from page: 2024
+2026-01-21 13:03:54 - scraper - DEBUG - Found button:   Back to 2025
+2026-01-21 13:04:02 - scraper - INFO - Clicked: Back to 2025
+2026-01-21 13:04:05 - scraper - INFO - Waiting for dynamic content to load...
+2026-01-21 13:04:08 - scraper - INFO - Page content loaded
+2026-01-21 13:04:10 - scraper - INFO - Detected year from page: 2025
+2026-01-21 13:04:10 - scraper - DEBUG - Found button:   Back to 2026
+2026-01-21 13:04:15 - scraper - INFO - Clicked: Back to 2026
+2026-01-21 13:04:18 - scraper - INFO - Waiting for dynamic content to load...
+2026-01-21 13:04:21 - scraper - INFO - Page content loaded
+2026-01-21 13:04:24 - scraper - WARNING - Could not extract year from page title
+2026-01-21 13:04:24 - scraper - INFO - Year not in title (latest year) - assuming 2026
+2026-01-21 13:04:24 - scraper - WARNING - Navigation button for 2027 not found
+2026-01-21 13:04:24 - scraper - INFO - Reached latest year: 2026
+2026-01-21 13:04:24 - scraper - WARNING - Could not extract year from page title
+2026-01-21 13:04:24 - scraper - ERROR - Could not determine current year for download
+2026-01-21 13:04:26 - scraper - INFO - Browser closed
+2026-01-21 13:04:26 - __main__ - ERROR - No files were downloaded

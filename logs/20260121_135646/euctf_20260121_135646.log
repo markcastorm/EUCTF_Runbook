@@ -1,0 +1,74 @@
+2026-01-21 13:56:47 - root - INFO - ============================================================
+2026-01-21 13:56:47 - root - INFO - Logging initialized
+2026-01-21 13:56:47 - root - INFO - Log file: ./logs\20260121_135646\euctf_20260121_135646.log
+2026-01-21 13:56:47 - root - INFO - Log level: DEBUG
+2026-01-21 13:56:47 - root - INFO - Run timestamp: 20260121_135646
+2026-01-21 13:56:47 - root - INFO - ============================================================
+2026-01-21 13:56:49 - scraper - INFO - Chrome driver initialized
+2026-01-21 13:56:49 - scraper - INFO - Download directory: D:\Projects\SIMBA-RUNBOOKS\EUCTF_Runbook\downloads\20260121_135646
+2026-01-21 13:56:49 - scraper - INFO - Navigating to https://www.eurocontrol.int/Economics/2020-DailyTrafficVariation-States.html
+2026-01-21 13:56:55 - scraper - INFO - Page loaded successfully
+2026-01-21 13:56:55 - scraper - INFO - Waiting for dynamic content to load...
+2026-01-21 13:57:00 - scraper - INFO - Page content loaded
+2026-01-21 13:57:00 - scraper - INFO - Navigating to latest year...
+2026-01-21 13:57:00 - scraper - INFO - Detected year from page: 2020
+2026-01-21 13:57:00 - scraper - DEBUG - Found button:   Back to 2021
+2026-01-21 13:57:01 - scraper - INFO - Clicked: Back to 2021
+2026-01-21 13:57:04 - scraper - INFO - Waiting for dynamic content to load...
+2026-01-21 13:57:09 - scraper - INFO - Page content loaded
+2026-01-21 13:57:11 - scraper - INFO - Detected year from page: 2021
+2026-01-21 13:57:11 - scraper - DEBUG - Found button:   Back to 2022
+2026-01-21 13:57:11 - scraper - INFO - Clicked: Back to 2022
+2026-01-21 13:57:14 - scraper - INFO - Waiting for dynamic content to load...
+2026-01-21 13:57:19 - scraper - INFO - Page content loaded
+2026-01-21 13:57:21 - scraper - INFO - Detected year from page: 2022
+2026-01-21 13:57:21 - scraper - DEBUG - Found button:   Back to 2023
+2026-01-21 13:57:21 - scraper - INFO - Clicked: Back to 2023
+2026-01-21 13:57:24 - scraper - INFO - Waiting for dynamic content to load...
+2026-01-21 13:57:28 - scraper - INFO - Page content loaded
+2026-01-21 13:57:30 - scraper - INFO - Detected year from page: 2023
+2026-01-21 13:57:30 - scraper - DEBUG - Found button:   Back to 2024
+2026-01-21 13:57:30 - scraper - INFO - Clicked: Back to 2024
+2026-01-21 13:57:33 - scraper - INFO - Waiting for dynamic content to load...
+2026-01-21 13:57:37 - scraper - INFO - Page content loaded
+2026-01-21 13:57:39 - scraper - INFO - Detected year from page: 2024
+2026-01-21 13:57:39 - scraper - DEBUG - Found button:   Back to 2025
+2026-01-21 13:57:48 - scraper - INFO - Clicked: Back to 2025
+2026-01-21 13:57:51 - scraper - INFO - Waiting for dynamic content to load...
+2026-01-21 13:57:54 - scraper - INFO - Page content loaded
+2026-01-21 13:57:56 - scraper - INFO - Detected year from page: 2025
+2026-01-21 13:57:56 - scraper - DEBUG - Found button:   Back to 2026
+2026-01-21 13:58:03 - scraper - INFO - Clicked: Back to 2026
+2026-01-21 13:58:06 - scraper - INFO - Waiting for dynamic content to load...
+2026-01-21 13:58:09 - scraper - INFO - Page content loaded
+2026-01-21 13:58:11 - scraper - WARNING - Could not extract year from page title
+2026-01-21 13:58:11 - scraper - INFO - Year not in title (latest year) - assuming 2026
+2026-01-21 13:58:11 - scraper - WARNING - Navigation button for 2027 not found
+2026-01-21 13:58:11 - scraper - INFO - Reached latest year: 2026
+2026-01-21 13:58:11 - scraper - INFO - Waiting for charts and data to fully load on year 2026...
+2026-01-21 13:58:16 - scraper - INFO - Downloading file for year 2026
+2026-01-21 13:58:17 - scraper - INFO - Clicked Download button
+2026-01-21 13:58:19 - scraper - INFO - Waiting for file download to complete...
+2026-01-21 13:58:19 - scraper - INFO - Download complete: States.xlsx (473985 bytes)
+2026-01-21 13:58:19 - scraper - INFO - Renamed to: EUCTF_2026.xlsx
+2026-01-21 13:58:21 - scraper - INFO - Browser closed
+2026-01-21 13:58:21 - __main__ - INFO - Downloaded 1 CSV files
+2026-01-21 13:58:21 - __main__ - INFO - Parsing CSV for year 2026, state None: D:\Projects\SIMBA-RUNBOOKS\EUCTF_Runbook\downloads\20260121_135646\EUCTF_2026.xlsx
+2026-01-21 13:58:21 - parser - INFO - 
+Parsing file: D:\Projects\SIMBA-RUNBOOKS\EUCTF_Runbook\downloads\20260121_135646\EUCTF_2026.xlsx
+2026-01-21 13:58:22 - parser - INFO - Excel file loaded from 'Data' sheet: 4816 rows, 13 columns
+2026-01-21 13:58:22 - parser - DEBUG - All expected columns present
+2026-01-21 13:58:22 - parser - DEBUG - Extracted year from filename: 2026
+2026-01-21 13:58:22 - parser - DEBUG - Extracted state from data: Albania
+2026-01-21 13:58:26 - parser - INFO - Parsed 4816 records
+2026-01-21 13:58:26 - parser - INFO - Date range: 2025-10-01 to 2026-01-20
+2026-01-21 13:58:26 - __main__ - INFO - Successfully parsed 2026 - 4816 records
+2026-01-21 13:58:26 - __main__ - INFO - Successfully parsed 1 CSV files
+2026-01-21 13:58:26 - file_generator - INFO - Generating files from: D:\Projects\SIMBA-RUNBOOKS\EUCTF_Runbook\downloads\20260121_135646\EUCTF_2026.xlsx
+2026-01-21 13:58:26 - file_generator - INFO - Converting XLSX to CSV: D:\Projects\SIMBA-RUNBOOKS\EUCTF_Runbook\downloads\20260121_135646\EUCTF_2026.xlsx
+2026-01-21 13:58:29 - file_generator - INFO - Loaded 4816 rows, 13 columns from Data sheet
+2026-01-21 13:58:30 - file_generator - INFO - CSV file saved: ./output\20260121_135646\EUCTF_DATA_20260121_135646.csv
+2026-01-21 13:58:30 - file_generator - INFO - Creating ZIP file: ./output\20260121_135646\EUCTF_20260121_135646.zip
+2026-01-21 13:58:30 - file_generator - INFO - ZIP file created: ./output\20260121_135646\EUCTF_20260121_135646.zip
+2026-01-21 13:58:30 - file_generator - INFO - Files also copied to 'latest' folder
+2026-01-21 13:58:30 - __main__ - INFO - Orchestrator completed successfully

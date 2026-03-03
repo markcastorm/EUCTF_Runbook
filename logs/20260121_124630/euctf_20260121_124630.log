@@ -1,0 +1,41 @@
+2026-01-21 12:46:31 - root - INFO - ============================================================
+2026-01-21 12:46:31 - root - INFO - Logging initialized
+2026-01-21 12:46:31 - root - INFO - Log file: ./logs\20260121_124630\euctf_20260121_124630.log
+2026-01-21 12:46:31 - root - INFO - Log level: DEBUG
+2026-01-21 12:46:31 - root - INFO - Run timestamp: 20260121_124630
+2026-01-21 12:46:31 - root - INFO - ============================================================
+2026-01-21 12:46:33 - scraper - INFO - Chrome driver initialized
+2026-01-21 12:46:33 - scraper - INFO - Download directory: D:\Projects\SIMBA-RUNBOOKS\EUCTF_Runbook\downloads\20260121_124630
+2026-01-21 12:46:33 - scraper - INFO - Navigating to https://www.eurocontrol.int/Economics/2020-DailyTrafficVariation-States.html
+2026-01-21 12:46:39 - scraper - INFO - Page loaded successfully
+2026-01-21 12:46:39 - scraper - INFO - Waiting for dynamic content to load...
+2026-01-21 12:46:43 - scraper - INFO - Page content loaded
+2026-01-21 12:46:44 - scraper - DEBUG - Found button:   Back to 2021
+2026-01-21 12:46:44 - scraper - WARNING - Navigation button for 2022 not found
+2026-01-21 12:46:44 - scraper - INFO - Latest year detected: 2021
+2026-01-21 12:46:44 - scraper - INFO - Navigating to year 2021...
+2026-01-21 12:46:44 - scraper - INFO - Detected year from page: 2020
+2026-01-21 12:46:44 - scraper - INFO - Step 1: Current year 2020, navigating to 2021
+2026-01-21 12:46:44 - scraper - DEBUG - Found button:   Back to 2021
+2026-01-21 12:46:44 - scraper - INFO - Clicked: Back to 2021
+2026-01-21 12:46:47 - scraper - INFO - Waiting for dynamic content to load...
+2026-01-21 12:46:52 - scraper - INFO - Page content loaded
+2026-01-21 12:46:53 - scraper - INFO - Detected year from page: 2021
+2026-01-21 12:46:53 - scraper - INFO - Successfully navigated to year 2021
+2026-01-21 12:46:53 - scraper - INFO - Detected year from page: 2021
+2026-01-21 12:46:53 - scraper - INFO - Downloading file for year 2021
+2026-01-21 12:46:53 - scraper - INFO - Clicked Download button
+2026-01-21 12:46:55 - scraper - INFO - Waiting for file download to complete...
+2026-01-21 12:46:55 - scraper - INFO - Download complete: 2021-States.xlsx (1377898 bytes)
+2026-01-21 12:46:55 - scraper - INFO - Renamed to: EUCTF_2021.xlsx
+2026-01-21 12:47:00 - scraper - INFO - Browser closed
+2026-01-21 12:47:00 - __main__ - INFO - Downloaded 1 CSV files
+2026-01-21 12:47:00 - __main__ - INFO - Parsing CSV for year 2021, state None: D:\Projects\SIMBA-RUNBOOKS\EUCTF_Runbook\downloads\20260121_124630\EUCTF_2021.xlsx
+2026-01-21 12:47:00 - parser - INFO - 
+Parsing file: D:\Projects\SIMBA-RUNBOOKS\EUCTF_Runbook\downloads\20260121_124630\EUCTF_2021.xlsx
+2026-01-21 12:47:00 - parser - INFO - Excel file loaded: 6 rows, 5 columns
+2026-01-21 12:47:00 - parser - DEBUG - Missing columns: ['Entity', 'Week', 'Day', 'Flights', 'Flights (7-day moving average)', 'Day 2019', 'Flights 2019 (Reference)', '% vs 2019 (Daily)', '% vs 2019 (7-day Moving Average)', 'Day Previous Year', 'Flights Previous Year', '% vs Previous Year (Daily)', '% vs Previous Year (7-day Moving Average)']
+2026-01-21 12:47:00 - parser - WARNING - Missing optional columns: ['Entity', 'Week', 'Day', 'Flights', 'Flights (7-day moving average)', 'Day 2019', 'Flights 2019 (Reference)', '% vs 2019 (Daily)', '% vs 2019 (7-day Moving Average)', 'Day Previous Year', 'Flights Previous Year', '% vs Previous Year (Daily)', '% vs Previous Year (7-day Moving Average)']
+2026-01-21 12:47:00 - parser - ERROR - Error parsing CSV: name 'csv_path' is not defined
+2026-01-21 12:47:00 - __main__ - ERROR - Failed to parse 2021
+2026-01-21 12:47:00 - __main__ - ERROR - No data was extracted from CSV files

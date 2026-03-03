@@ -1,0 +1,59 @@
+2026-01-21 12:55:34 - root - INFO - ============================================================
+2026-01-21 12:55:34 - root - INFO - Logging initialized
+2026-01-21 12:55:34 - root - INFO - Log file: ./logs\20260121_125532\euctf_20260121_125532.log
+2026-01-21 12:55:34 - root - INFO - Log level: DEBUG
+2026-01-21 12:55:34 - root - INFO - Run timestamp: 20260121_125532
+2026-01-21 12:55:34 - root - INFO - ============================================================
+2026-01-21 12:55:37 - scraper - INFO - Chrome driver initialized
+2026-01-21 12:55:37 - scraper - INFO - Download directory: D:\Projects\SIMBA-RUNBOOKS\EUCTF_Runbook\downloads\20260121_125532
+2026-01-21 12:55:37 - scraper - INFO - Navigating to https://www.eurocontrol.int/Economics/2020-DailyTrafficVariation-States.html
+2026-01-21 12:55:44 - scraper - INFO - Page loaded successfully
+2026-01-21 12:55:44 - scraper - INFO - Waiting for dynamic content to load...
+2026-01-21 12:55:47 - scraper - INFO - Page content loaded
+2026-01-21 12:55:47 - scraper - INFO - Navigating to latest year...
+2026-01-21 12:55:47 - scraper - INFO - Detected year from page: 2020
+2026-01-21 12:55:47 - scraper - DEBUG - Found button:   Back to 2021
+2026-01-21 12:55:48 - scraper - INFO - Clicked: Back to 2021
+2026-01-21 12:55:51 - scraper - INFO - Waiting for dynamic content to load...
+2026-01-21 12:55:56 - scraper - INFO - Page content loaded
+2026-01-21 12:55:58 - scraper - INFO - Detected year from page: 2021
+2026-01-21 12:55:58 - scraper - DEBUG - Found button:   Back to 2022
+2026-01-21 12:55:58 - scraper - INFO - Clicked: Back to 2022
+2026-01-21 12:56:01 - scraper - INFO - Waiting for dynamic content to load...
+2026-01-21 12:56:06 - scraper - INFO - Page content loaded
+2026-01-21 12:56:08 - scraper - INFO - Detected year from page: 2022
+2026-01-21 12:56:08 - scraper - DEBUG - Found button:   Back to 2023
+2026-01-21 12:56:08 - scraper - INFO - Clicked: Back to 2023
+2026-01-21 12:56:11 - scraper - INFO - Waiting for dynamic content to load...
+2026-01-21 12:56:15 - scraper - INFO - Page content loaded
+2026-01-21 12:56:17 - scraper - INFO - Detected year from page: 2023
+2026-01-21 12:56:17 - scraper - DEBUG - Found button:   Back to 2024
+2026-01-21 12:56:17 - scraper - INFO - Clicked: Back to 2024
+2026-01-21 12:56:20 - scraper - INFO - Waiting for dynamic content to load...
+2026-01-21 12:56:25 - scraper - INFO - Page content loaded
+2026-01-21 12:56:27 - scraper - INFO - Detected year from page: 2024
+2026-01-21 12:56:27 - scraper - DEBUG - Found button:   Back to 2025
+2026-01-21 12:56:36 - scraper - INFO - Clicked: Back to 2025
+2026-01-21 12:56:39 - scraper - INFO - Waiting for dynamic content to load...
+2026-01-21 12:56:42 - scraper - INFO - Page content loaded
+2026-01-21 12:56:44 - scraper - INFO - Detected year from page: 2025
+2026-01-21 12:56:44 - scraper - DEBUG - Found button:   Back to 2026
+2026-01-21 12:56:50 - scraper - INFO - Clicked: Back to 2026
+2026-01-21 12:56:53 - scraper - INFO - Waiting for dynamic content to load...
+2026-01-21 12:56:56 - scraper - INFO - Page content loaded
+2026-01-21 12:56:58 - scraper - WARNING - Could not extract year from page title
+2026-01-21 12:56:58 - scraper - WARNING - Navigation may have failed (expected 2026, got None)
+2026-01-21 12:57:00 - scraper - WARNING - Could not extract year from page title
+2026-01-21 12:57:02 - scraper - INFO - Browser closed
+2026-01-21 12:57:02 - __main__ - ERROR - Unexpected error in orchestrator
+Traceback (most recent call last):
+  File "D:\Projects\SIMBA-RUNBOOKS\EUCTF_Runbook\orchestrator.py", line 67, in main
+    downloaded_files = downloader.download_data()
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Projects\SIMBA-RUNBOOKS\EUCTF_Runbook\scraper.py", line 459, in download_data
+    file_info = self.navigate_to_latest_year_and_download()
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Projects\SIMBA-RUNBOOKS\EUCTF_Runbook\scraper.py", line 398, in navigate_to_latest_year_and_download
+    next_year = current_year + 1
+                ~~~~~~~~~~~~~^~~
+TypeError: unsupported operand type(s) for +: 'NoneType' and 'int'

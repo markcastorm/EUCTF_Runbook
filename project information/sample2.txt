@@ -1,0 +1,1609 @@
+<html lang="en"><head>
+	<title>Daily Traffic Variation - States</title>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css">
+	<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>
+	<script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.0/js/bootstrap.min.js"></script>
+	<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.7.2/css/all.css" integrity="sha384-fnmOCqbTlWIlj8LyTjo7mOUStjsKC4pOpQbqyi7RrhN7udi9RwhKkMHpvLbHG9Sr" crossorigin="anonymous">
+	<meta name="description" content=".img-responsive { margin: 0 auto; max-width: 75% } .resp-container { position: relative; overflow: hidden; padding-top: 50.">
+	
+	<!-- Google Font -->
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+	<link href="https://fonts.googleapis.com/css2?family=Exo:ital,wght@0,100..900;1,100..900&amp;display=swap" rel="stylesheet">
+	  <!-- Bootstrap CSS -->  
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N" crossorigin="anonymous">
+	<!-- Plugins CSS -->
+	<link rel="stylesheet" type="text/css" href="https://use.fontawesome.com/releases/v5.7.2/css/all.css">
+	<!-- Theme CSS -->
+	<link rel="stylesheet" type="text/css" href="assets/css/style.css">  
+<script type="text/javascript" charset="UTF-8" src="https://www.gstatic.com/charts/51/loader.js"></script><link id="load-css-0" rel="stylesheet" type="text/css" href="https://www.gstatic.com/charts/51/css/core/tooltip.css"><link id="load-css-1" rel="stylesheet" type="text/css" href="https://www.gstatic.com/charts/51/css/util/util.css"><link id="load-css-2" rel="stylesheet" type="text/css" href="https://www.gstatic.com/charts/51/css/table/table.css"><link id="load-css-3" rel="stylesheet" type="text/css" href="https://www.gstatic.com/charts/51/css/util/format.css"><link id="load-css-4" rel="stylesheet" type="text/css" href="https://www.gstatic.com/charts/51/css/controls/controls.css"><script type="text/javascript" charset="UTF-8" src="https://www.gstatic.com/charts/51/js/jsapi_compiled_default_module.js"></script><script type="text/javascript" charset="UTF-8" src="https://www.gstatic.com/charts/51/js/jsapi_compiled_graphics_module.js"></script><script type="text/javascript" charset="UTF-8" src="https://www.gstatic.com/charts/51/js/jsapi_compiled_ui_module.js"></script><script type="text/javascript" charset="UTF-8" src="https://www.gstatic.com/charts/51/js/jsapi_compiled_corechart_module.js"></script><script type="text/javascript" charset="UTF-8" src="https://www.gstatic.com/charts/51/js/jsapi_compiled_table_module.js"></script><script type="text/javascript" charset="UTF-8" src="https://www.gstatic.com/charts/51/js/jsapi_compiled_controls_module.js"></script></head>
+
+<body onresize="ResizeWindow()" data-new-gr-c-s-check-loaded="14.1269.0" data-gr-ext-installed="">
+
+    <div id="content">
+
+	<title>Aviation Intelligence Portal</title>
+
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1,shrink-to-fit=no">
+	<meta name="generator" content="Hugo 0.92.1">
+	<meta name="description" content=".img-responsive { margin: 0 auto; max-width: 75% } .resp-container { position: relative; overflow: hidden; padding-top: 50.">
+	
+	<!-- Google Font -->
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+	<link href="https://fonts.googleapis.com/css2?family=Exo:ital,wght@0,100..900;1,100..900&amp;display=swap" rel="stylesheet">
+		<!-- Bootstrap CSS -->  
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N" crossorigin="anonymous">
+	<!-- Plugins CSS -->
+	<link rel="stylesheet" type="text/css" href="https://use.fontawesome.com/releases/v5.7.2/css/all.css">
+	<!-- Theme CSS -->
+	<link rel="stylesheet" type="text/css" href="assets/css/style.css">    
+	<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>
+	<script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.0/js/bootstrap.min.js"></script>
+
+
+
+<!-- Header START -->
+<header id="header" class="navbar navbar-expand-xl navbar-end navbar-absolute-top navbar-dark bg-dark" style="z-index: 9999;">
+
+<div class="container-fluid">
+
+		<nav id="nav" class="navbar-nav-wrap">
+
+			<a class="navbar-brand" href="https://eurocontrol.int">
+				<img class="navbar-brand-logo" src="assets/imgs/logo-light.svg" alt="PRU">
+			</a>
+
+			<button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+				<span class="navbar-toggler-icon"></span>
+			</button>
+
+			<div class="collapse navbar-collapse" id="navbarNav">
+				<ul class="navbar-nav ml-auto">
+					<li class="nav-item">
+						<a class="nav-link" href="https://ansperformance.eu/#/"><span>Home</span></a>
+					</li>
+					<li class="nav-item dropdown" style="z-index: 10; position: relative;">
+						<a class="nav-link dropdown-toggle" href="https://ansperformance.eu/dashboard/" id="dashboard" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+							<span>Performance areas</span>
+						</a>
+						<div class="dropdown-menu" aria-labelledby="dashboard">
+							<a class="dropdown-item font-weight-bold" href="https://www.eurocontrol.int/Economics/BalancedScorecard.html">
+								<i class="fas fa-th"></i><span>&nbsp;Balanced scorecard</span>
+							</a>
+							<a class="dropdown-item font-weight-bold" href="https://ansperformance.eu/traffic/">
+								<i class="fas fa-plane-departure"></i><span>&nbsp;Traffic</span>
+							</a>
+							<a class="dropdown-item font-weight-bold" href="https://www.eurocontrol.int/Economics/DailyTrafficVariation-States.html">
+								<span>&nbsp;&nbsp;&nbsp;&nbsp;<span style="font-weight:400">Daily traffic dashboard</span></span>
+							</a>
+							<a class="dropdown-item font-weight-bold" href="https://www.eurocontrol.int/ServiceUnits/Dashboard/EnRouteMainDashboard.html">
+								&nbsp;&nbsp;&nbsp;<span> <span style="font-weight:400">Service units</span></span>
+							</a>
+							<a class="dropdown-item font-weight-bold" href="https://ansperformance.eu/traffic/statfor/">
+								&nbsp;&nbsp;&nbsp;<span> <span style="font-weight:400">Traffic forecast</span></span>
+							</a>
+							<a class="dropdown-item font-weight-bold" href="https://ansperformance.eu/traffic/connectivity/">
+								&nbsp;&nbsp;&nbsp;<span> <span style="font-weight:400">Connectivity</span></span>
+							</a>
+							<a class="dropdown-item font-weight-bold" href="https://ansperformance.eu/traffic/punctuality/">
+								<i class="fas fa-calendar"></i><span>&nbsp;Punctuality</span>
+							</a>
+							<a class="dropdown-item font-weight-bold" href="https://www.eurocontrol.int/Economics/DailyPunctuality-States.html">
+								&nbsp;&nbsp;&nbsp;<span> <span style="font-weight:400">Daily punctuality dashboard</span></span>
+							</a>
+							<a class="dropdown-item font-weight-bold" href="https://ansperformance.eu/traffic/punctuality/#eurocontrol-area-network-view-1">
+								&nbsp;&nbsp;&nbsp;<span> <span style="font-weight:400">Network punctuality</span></span>
+							</a>
+							<a class="dropdown-item font-weight-bold" href="https://ansperformance.eu/traffic/punctuality/#state-view-1">
+								&nbsp;&nbsp;&nbsp;<span> <span style="font-weight:400">State &amp; airport punctuality</span></span>
+							</a>
+							<a class="dropdown-item font-weight-bold" href="https://ansperformance.eu/capacity/">
+								<i class="fas fa-clock"></i><span>&nbsp;En-route &amp; airport delays</span>
+							</a>
+							<a class="dropdown-item font-weight-bold" href="https://www.eurocontrol.int/Economics/DailyDelay-States.html">
+								&nbsp;&nbsp;&nbsp;<span> <span style="font-weight:400">Daily ATFM delays dashboard</span></span>
+							</a>
+							<a class="dropdown-item font-weight-bold" href="https://ansperformance.eu/capacity/atfm_ert/">
+								&nbsp;&nbsp;&nbsp;<span> <span style="font-weight:400">En-route ATFM delays</span></span>
+							</a>
+							<a class="dropdown-item font-weight-bold" href="https://ansperformance.eu/capacity/atfm_apt/">
+								&nbsp;&nbsp;&nbsp;<span> <span style="font-weight:400">Airport ATFM delays</span></span>
+							</a>
+							<a class="dropdown-item font-weight-bold" href="https://ansperformance.eu/capacity/tot_dly/">
+								&nbsp;&nbsp;&nbsp;<span> <span style="font-weight:400">All-causes delays</span></span>
+							</a>
+							<a class="dropdown-item font-weight-bold" href="https://ansperformance.eu/efficiency/">
+								<i class="fas fa-leaf"></i><span>&nbsp;Efficiency &amp; environment</span>
+							</a>
+							<a class="dropdown-item font-weight-bold" href="https://ansperformance.eu/efficiency/emissions/">
+								&nbsp;&nbsp;&nbsp;<span> <span style="font-weight:400">CO<sub>2</sub> emissions</span></span>
+							</a>
+							<a class="dropdown-item font-weight-bold" href="https://ansperformance.eu/efficiency/hfe/">
+								&nbsp;&nbsp;&nbsp;<span> <span style="font-weight:400">Horizontal flight efficiency</span></span>
+							</a>
+							<a class="dropdown-item font-weight-bold" href="https://ansperformance.eu/efficiency/vfe/">
+								&nbsp;&nbsp;&nbsp;<span> <span style="font-weight:400">Vertical flight efficiency</span></span>
+							</a>
+							<a class="dropdown-item font-weight-bold" href="https://ansperformance.eu/efficiency/asma/">
+								&nbsp;&nbsp;&nbsp;<span> <span style="font-weight:400">Terminal holdings</span></span>
+							</a>
+							<a class="dropdown-item font-weight-bold" href="https://ansperformance.eu/efficiency/taxiout/">
+								&nbsp;&nbsp;&nbsp;<span> <span style="font-weight:400">Taxi-out</span></span>
+							</a>
+							<a class="dropdown-item font-weight-bold" href="https://ansperformance.eu/efficiency/taxiin/">
+								&nbsp;&nbsp;&nbsp;<span> <span style="font-weight:400">Taxi-in</span></span>
+							</a>
+							<a class="dropdown-item font-weight-bold" href="https://ansperformance.eu/economics/">
+								<i class="fas fa-euro-sign"></i><span>&nbsp;Economics</span>
+							</a>
+							<a class="dropdown-item font-weight-bold" href="https://ansperformance.eu/economics/ace-overview/">
+								&nbsp;&nbsp;&nbsp;<span> <span style="font-weight:400">ATM cost-effectiveness (ACE)</span></span>
+							</a>
+							<a class="dropdown-item font-weight-bold" href="https://www.eurocontrol.int/ServiceUnits/Dashboard/EnRouteUnitRates.html">
+								&nbsp;&nbsp;&nbsp;<span> <span style="font-weight:400">Unit rates and costs</span></span>
+							</a>
+							<a class="dropdown-item font-weight-bold" href="https://www.eurocontrol.int/ServiceUnits/Dashboard/EnRouteMainDashboard.html">
+								&nbsp;&nbsp;&nbsp;<span> <span style="font-weight:400">Service units</span></span>
+							</a>
+							<a class="dropdown-item font-weight-bold" href="https://ansperformance.eu/economics/finance/">
+								&nbsp;&nbsp;&nbsp;<span> <span style="font-weight:400">ANSPs financial dashboard</span></span>
+							</a>
+							<a class="dropdown-item font-weight-bold" href="https://ansperformance.eu/economics/cba/">
+								&nbsp;&nbsp;&nbsp;<span> <span style="font-weight:400">Standard Inputs for CBA</span></span>
+							</a>
+						</div>
+					</li>
+					<li class="nav-item dropdown">
+						<a class="nav-link dropdown-toggle" href="https://ansperformance.eu/dashboard/stakeholder/" id="stakeholder" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+							<span>Stakeholder views</span>
+						</a>
+						<div class="dropdown-menu" aria-labelledby="stakeholder">
+							<a class="dropdown-item font-weight-bold" href="https://ansperformance.eu/dashboard/stakeholder/airport/">
+								<i class="fas fa-plane-arrival"></i><span>&nbsp;Airports</span>
+							</a>
+							<a class="dropdown-item font-weight-bold" href="https://ansperformance.eu/dashboard/stakeholder/ansp/">
+								<i class="fas fa-compass"></i><span>&nbsp;Air navigation service provider</span>
+							</a>
+							<a class="dropdown-item font-weight-bold" href="https://ansperformance.eu/dashboard/stakeholder/state/">
+								<i class="fas fa-globe"></i><span>&nbsp;States</span>
+							</a>
+						</div>
+					</li>
+					<li class="nav-item">
+						<a class="nav-link" href="https://ansperformance.eu/data/"><span>Data</span></a>
+					</li>
+					<li class="nav-item">
+						<a class="nav-link" href="https://ansperformance.eu/publications/"><span>Publications</span></a>
+					</li>
+					<li class="nav-item dropdown">
+						<a class="nav-link dropdown-toggle" href="https://ansperformance.eu/reference/" id="reference" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+							<span>Reference</span>
+						</a>
+						<div class="dropdown-menu" aria-labelledby="reference">
+							<a class="dropdown-item font-weight-bold" href="https://ansperformance.eu/definition/">
+								<i class="fas fa-marker"></i><span>&nbsp;Definitions</span>
+							</a>
+							<a class="dropdown-item font-weight-bold" href="https://ansperformance.eu/methodology/">
+								<i class="fas fa-wrench"></i><span>&nbsp;Methodology</span>
+							</a>
+							<a class="dropdown-item font-weight-bold" href="https://ansperformance.eu/acronym/">
+								<i class="fas fa-quote-left"></i><span>&nbsp;Acronyms</span>
+							</a>
+							<a class="dropdown-item font-weight-bold" href="https://ansperformance.eu/bibliography/">
+								<i class="fas fa-book"></i><span>&nbsp;Bibliography</span>
+							</a>
+						</div>
+					</li>
+					<li class="nav-item dropdown">
+						<a class="nav-link dropdown-toggle" href="https://ansperformance.eu/links" id="links" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+							<span>Links</span>
+						</a>
+						<div class="dropdown-menu" aria-labelledby="links">
+							<a class="dropdown-item font-weight-bold" href="https://www.eurocontrol.int/">
+								<span>EUROCONTROL</span> <i class="fas fa-xs fa-external-link-alt"></i>
+							</a>
+							<a class="dropdown-item font-weight-bold" href="https://www.eurocontrol.int/prudata/dashboard/">
+								<span>Single European Sky (SES) portal</span> <i class="fas fa-xs fa-external-link-alt"></i>
+							</a>
+							<a class="dropdown-item font-weight-bold" href="https://www4.icao.int/ganpportal/">
+								<span>ICAO GANP</span> <i class="fas fa-xs fa-external-link-alt"></i>
+							</a>
+							<a class="dropdown-item font-weight-bold" href="https://ext.eurocontrol.int/connectivity_web/from">
+								<span>Connectivity dashboard</span> <i class="fas fa-xs fa-external-link-alt"></i>
+							</a>
+							<div class="dropdown-divider"></div>
+							<a class="dropdown-item font-weight-bold" href="https://ansperformance.eu/transformation/">
+								<span>PRC Transformation Strategy</span>
+							</a>
+						</div>
+					</li>
+					<li class="nav-item dropdown">
+						<a class="nav-link dropdown-toggle" href="https://ansperformance.eu/about/us/" id="about" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+							<span>About</span>
+						</a>
+						<div class="dropdown-menu" aria-labelledby="about">
+							<a class="dropdown-item font-weight-bold" href="https://ansperformance.eu/about/prc/">
+								<span>About the PRC</span>
+							</a>
+							<a class="dropdown-item font-weight-bold" href="https://ansperformance.eu/about/us/">
+								<span>About the PRU</span>
+							</a>
+							<a class="dropdown-item font-weight-bold" href="https://ansperformance.eu/post/">
+								<span>Release notes</span>
+							</a>
+							<a class="dropdown-item font-weight-bold" href="https://ansperformance.eu/about/disclaimer/">
+								<span>Disclaimer</span>
+							</a>
+						</div>
+					</li>
+				</ul>
+
+
+				<form class="form-inline ml-xl-5" method="get" action="https://duckduckgo.com">
+				<input class="form-control mr-sm-2" type="search" placeholder="Search" aria-label="Search" name="q" id="srch-term">
+				<input type="hidden" name="sites" value="ansperformance.eu OR site:www.eurocontrol.int/prudata/dashboard/ OR site:www.eurocontrol.int/ACE/ OR site:www.eurocontrol.int/ServiceUnits/Dashboard/ OR site:www.eurocontrol.int/Economics/">
+				<input type="hidden" name="ka" value="h">
+				<input type="hidden" name="k7" value="#fafafa">
+				<input type="hidden" name="kj" value="#2e86c6">
+				<input type="hidden" name="ky" value="#fafafa">
+				<input type="hidden" name="kx" value="b">
+				<input type="hidden" name="kt" value="Helvetica">
+				<button class="btn btn-outline border-white my-2 my-sm-0" type="submit"><i class="fas fa-search text-white"></i></button>
+				</form>
+			
+			</div>    
+
+		</nav>
+	
+	</div>
+
+</header>
+
+
+<!-- Header END -->
+
+
+<!-- **************** MAIN CONTENT START **************** -->
+<main>
+
+	<!-- Hero -->
+	<div class="position-relative bg-dark overflow-hidden hero" style="background-image: url(assets/imgs/background.jpg);">
+						
+	<!-- overlay -->
+	<div class="bg-overlay"></div>
+	<div class="container position-relative zi-2">
+		<div class="row align-items-lg-center">
+		<div class="col-lg-7 mb-7 mb-lg-0">
+
+			<!-- Heading -->
+			<div class="mb-6">
+			<h1 class="display-5 text-white"><span id="aiu-header-title">Daily traffic variation for states</span></h1>
+			<p class="lead text-white"><span id="aiu-header-description">An overview of the daily traffic variation for states. Updated daily.</span></p>
+			<a class="btn btn-primary" href="https://www.eurocontrol.int/form/aviation-intelligence-unit-aiu-newsletter">Subscribe</a>
+			<a class="btn btn-secondary" href="https://ansperformance.eu/about/us/">About us</a>
+			</div>
+			<!-- End Title & Description -->
+
+			
+			</div>
+		</div>
+		<!-- End Col -->
+		</div>
+		<!-- End Row -->
+	</div>
+	
+	<!-- End Hero -->
+</main>
+
+<style>
+	marquee {
+		margin: 0;
+		padding: 0;
+		display: block;
+	}
+</style>
+<marquee width="100%" direction="left" loop="3" bgcolor="LightGrey" scrollamount="9">
+	<strong>October 2025: </strong> Download the new version (v5.0.0) of our EUROCONTROL DATA app (on <a href="https://apps.apple.com/us/app/eurocontrol-data/id6467232405">Apple App Store</a> &amp; <a href="https://play.google.com/store/search?q=eurocontrol%20data&amp;c=apps&amp;hl=en&amp;gl=US">Google Play
+		Store</a>) giving you access to ANSP data, and much more!
+</marquee></div>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function() {
+            fetch('aiu-header.html')
+                .then(response => {
+                    if (!response.ok) {
+                        throw new Error('Network response was not ok');
+                    }
+                    return response.text();
+                })
+                .then(data => {
+                    document.getElementById('content').innerHTML = data;
+					
+					// Comment for Denis: Here you can set the title and description for the header
+					document.getElementById('aiu-header-title').textContent = "Daily traffic variation for states";
+                	document.getElementById('aiu-header-description').textContent = "An overview of the daily traffic variation for states. Updated daily.";
+                })
+                .catch(error => {
+                    console.error('There was a problem with the fetch operation:', error);
+                });
+        });
+    </script>
+
+<style>
+	table, td {
+		border: 1px solid black;
+		border-collapse: collapse;
+		background-color: White;
+		padding: 5px;
+		align: middle;    
+	}
+</style>
+
+	<nav id="sub-navbar" class="navbar navbar-expand-md navbar-dark sticky-top" style="background-color: lightslategray;">
+	<button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#collapsibleNavbar">
+		<span class="navbar-toggler-icon"></span>
+	</button>
+	<!-- <nav class="navbar navbar-expand-md bg-dark navbar-dark fixed-top"> -->
+	<!-- <a href="http://www.eurocontrol.int/"><img src="Pictures/Eurocontrol_logo_2010.svg" style="float:left" class="img" alt="Eurocontrol" width="50" height="50"></a> -->
+    
+
+<!--	<button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#collapsibleNavbar">
+		<span class="navbar-toggler-icon"></span>
+	</button>-->
+
+	<!--<div class="collapse navbar-collapse" id="collapsibleNavbar">-->
+		<div class="collapse navbar-collapse" id="collapsibleNavbar">
+		<ul class="nav navbar-nav">
+			<li class="nav-item dropdown active">
+				<a class="nav-link dropdown-toggle" href="#" id="navbardrop" data-toggle="dropdown"> Daily Traffic</a>
+				<div class="dropdown-menu">
+					<strong>&nbsp; States</strong>
+					<a class="dropdown-item active" href="./DailyTrafficVariation-States.html"> Daily Variation</a>
+					<a class="dropdown-item" href="./DailyTrafficRestart-States.html"> Overview of the evolution</a>
+
+					<strong>&nbsp; ACCs</strong>
+					<a class="dropdown-item" href="./DailyTrafficVariation-ACCs.html"> Daily Variation</a>
+					<a class="dropdown-item" href="./DailyTrafficRestart-ACCs.html"> Overview of the evolution</a>
+
+					<strong>&nbsp; Airports</strong>
+					<a class="dropdown-item" href="./DailyTrafficVariation-Airports.html"> Daily Variation</a>
+					<a class="dropdown-item" href="./DailyTrafficRestart-Airports.html"> Overview of the evolution</a>
+
+					<strong>&nbsp; Aircraft Operators</strong>
+					<a class="dropdown-item" href="./DailyTrafficVariation-AOs.html"> Daily Variation</a>
+					<a class="dropdown-item" href="./DailyTrafficRestart-AOs.html"> Overview of the evolution</a>
+				</div>
+			</li>
+
+			<li class="nav-item dropdown">
+				<a class="nav-link dropdown-toggle" href="#" id="navbardrop" data-toggle="dropdown"> Daily ATFM Delay</a>
+				<div class="dropdown-menu">
+					<a class="dropdown-item" href="./DailyDelay-States.html"> States</a>
+					<a class="dropdown-item" href="./DailyDelay-ACCs.html"> ACCs</a>
+					<a class="dropdown-item" href="./DailyDelay-Airports.html"> Airports</a>
+			</div>
+
+			</li>
+			<li class="nav-item dropdown">
+				<a class="nav-link dropdown-toggle" href="#" id="navbardrop" data-toggle="dropdown"> Daily Punctuality</a>
+				<div class="dropdown-menu">
+					<a class="dropdown-item" href="./DailyPunctuality-States.html"> States</a>
+					<a class="dropdown-item" href="./DailyPunctuality-Airports.html"> Airports</a>
+				</div>
+			</li>
+			
+			<li class="nav-item dropdown">
+				<a class="nav-link dropdown-toggle" href="#" id="navbardrop" data-toggle="dropdown"> Daily Operated Schedules %</a>
+				<div class="dropdown-menu">
+					<a class="dropdown-item" href="./DailyOperatedSchedules-Airports.html"> Airports</a>
+				</div>
+			</li>
+		</ul>
+	</div>
+</nav>
+
+<!-- A script to automatically close the sub-menu after selecting an option -->
+<script>
+	$(document).ready(function () {
+	  // Add event listener for all navbar links within the #sub-navbar
+	  $('#sub-navbar .navbar-nav .nav-link').on('click', function (event) {
+		// Check if the clicked link is part of a dropdown
+		if ($(this).closest('.dropdown').length === 0) {
+		  // Check if the #sub-navbar is currently expanded
+		  if ($('#sub-navbar .navbar-collapse').hasClass('show')) {
+			$('#sub-navbar .navbar-toggler').click(); // Trigger a click on the navbar toggler to collapse the #sub-navbar
+		  }
+		}
+	  });
+	});
+</script>
+<!-- End script -->
+
+
+<br>
+
+<div class="container-fluid">
+
+	<table border="1">
+		<tbody><tr valign="top">
+			<td colspan="2">
+				<h2>Daily Traffic Variation - States</h2>
+				<div style="float:left; padding-top: 5px; padding-left: 10px; padding-right: 30px" id="EntityPicker_div"><div class="google-visualization-controls-categoryfilter"><label class="google-visualization-controls-label">Select State:</label><div class="goog-inline-block"><div class="goog-inline-block goog-menu-button" role="listbox" aria-expanded="false" tabindex="0" aria-haspopup="true" aria-activedescendant=":18" style="user-select: none;"><div class="goog-inline-block goog-menu-button-outer-box"><div class="goog-inline-block goog-menu-button-inner-box"><div class="goog-inline-block goog-menu-button-caption" id=":18" role="option" aria-selected="true" aria-setsize="43" aria-posinset="1">-Total Network Manager Area</div><div class="goog-inline-block goog-menu-button-dropdown">&nbsp;</div></div></div></div></div></div></div>
+				<div style="float:left; padding-top: 5px; padding-left: 10px; padding-right: 30px" id="IndicatorPicker_div"><div class="google-visualization-controls-categoryfilter"><label class="google-visualization-controls-label">Select Indicator:</label><div class="goog-inline-block"><div class="goog-inline-block goog-menu-button" role="listbox" aria-expanded="false" tabindex="0" aria-haspopup="true" aria-activedescendant=":1e" style="user-select: none;"><div class="goog-inline-block goog-menu-button-outer-box"><div class="goog-inline-block goog-menu-button-inner-box"><div class="goog-inline-block goog-menu-button-caption" id=":1e" role="option" aria-selected="true" aria-setsize="4" aria-posinset="1">Flights</div><div class="goog-inline-block goog-menu-button-dropdown">&nbsp;</div></div></div></div></div></div></div>
+
+				<div style="float:left; padding-top: 5px; padding-left: 10px; padding-right: 10px;">Comparison year:</div>
+  				<div style="float:left; padding-right: 10px;" id="year-toggle-buttons">
+					<button class="btn btn-outline-primary me-2" id="btn2019">2019</button>
+					<button class="btn btn-primary" id="btn2025">2025</button>
+				</div>
+
+				<button type="button" class="btn btn-info" onclick="ButtonBackTo2020()"><i class="fa fa-step-backward"></i>&nbsp; Back to 2020</button>
+				<button type="button" class="btn btn-info" onclick="ButtonBackTo2025()"><i class="fa fa-step-backward"></i>&nbsp; Back to 2025</button>
+				<button type="button" class="btn btn-primary" onclick="ButtonReset()"><i class="fa fa-calendar"></i>&nbsp; From 1 October 2025</button>
+				<button type="button" class="btn btn-primary" onclick="Button0()"><i class="fa fa-calendar"></i>&nbsp; From 1 January</button>
+<!--				<button type="button" class="btn btn-primary" onclick="Button1()"><i class="fa fa-calendar"></i>&nbsp From 1 April</button>
+				<button type="button" class="btn btn-primary" onclick="Button2()"><i class="fa fa-calendar"></i>&nbsp From 1 July</button>
+				<button type="button" class="btn btn-primary" onclick="Button3()"><i class="fa fa-calendar"></i>&nbsp From 1 October</button>  -->
+				<button type="button" class="btn btn-success" onclick="CopyAllImages()"><i class="fa fa-copy"></i>&nbsp; Copy all images</button>
+				<button type="button" class="btn btn-secondary" onclick="ButtonDownload()"><i class="fa fa-download"></i>&nbsp; Download</button>
+				<button type="button" class="btn btn-warning" onclick="About()"><i class="fa fa-question-circle"></i>&nbsp; About</button>
+				<div id="MyTable1_div"></div>
+			</td>
+		</tr>
+		<tr>	
+			<td colspan="2">
+				<div id="MyEntityChart_div"><div style="position: relative;"><div dir="ltr" style="position: relative; width: 1862px; height: 450px;"><div aria-label="A chart." style="position: absolute; left: 0px; top: 0px; width: 100%; height: 100%;"><svg width="1862.3999999999999" height="450" aria-label="A chart." style="overflow: hidden;"><defs id="_ABSTRACT_RENDERER_ID_4"><clipPath id="_ABSTRACT_RENDERER_ID_5"><rect x="80" y="40" width="1676" height="270"></rect></clipPath><filter id="_ABSTRACT_RENDERER_ID_8"><feGaussianBlur in="SourceAlpha" stdDeviation="2"></feGaussianBlur><feOffset dx="1" dy="1"></feOffset><feComponentTransfer><feFuncA type="linear" slope="0.1"></feFuncA></feComponentTransfer><feMerge><feMergeNode></feMergeNode><feMergeNode in="SourceGraphic"></feMergeNode></feMerge></filter></defs><rect x="0" y="0" width="1862.3999999999999" height="450" stroke="none" stroke-width="0" fill="#ffffff"></rect><g><text text-anchor="start" x="80" y="25.95" font-family="Arial" font-size="17" font-weight="bold" stroke="none" stroke-width="0" fill="#000000">-Total Network Manager Area (All flights)</text><rect x="80" y="11.5" width="1676" height="17" stroke="none" stroke-width="0" fill-opacity="0" fill="#ffffff"></rect></g><g><rect x="479" y="418" width="878" height="17" stroke="none" stroke-width="0" fill-opacity="0" fill="#ffffff"></rect><g><rect x="479" y="418" width="90" height="17" stroke="none" stroke-width="0" fill-opacity="0" fill="#ffffff"></rect><g><text text-anchor="start" x="519" y="432.45" font-family="Arial" font-size="17" stroke="none" stroke-width="0" fill="#222222">Flights</text></g><path d="M479,426.5L513,426.5" stroke="#00008b" stroke-width="2" fill-opacity="1" fill="none"></path><circle cx="496" cy="426.5" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle></g><g><rect x="597" y="418" width="227" height="17" stroke="none" stroke-width="0" fill-opacity="0" fill="#ffffff"></rect><g><text text-anchor="start" x="637" y="432.45" font-family="Arial" font-size="17" stroke="none" stroke-width="0" fill="#222222">Flights 2025 (Reference)</text></g><path d="M597,426.5L631,426.5" stroke="#1e90ff" stroke-width="2" fill-opacity="1" fill="none"></path><circle cx="614" cy="426.5" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle></g><g><rect x="852" y="418" width="173" height="17" stroke="none" stroke-width="0" fill-opacity="0" fill="#ffffff"></rect><g><text text-anchor="start" x="892" y="432.45" font-family="Arial" font-size="17" stroke="none" stroke-width="0" fill="#222222">% vs 2025 (Daily)</text></g><rect x="852" y="418" width="34" height="17" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect></g><g><rect x="1053" y="418" width="304" height="17" stroke="none" stroke-width="0" fill-opacity="0" fill="#ffffff"></rect><g><text text-anchor="start" x="1093" y="432.45" font-family="Arial" font-size="17" stroke="none" stroke-width="0" fill="#222222">% vs 2025 (7-day Moving Average)</text></g><path d="M1053,426.5L1087,426.5" stroke="#ff0000" stroke-width="2" stroke-dasharray="4,4" fill-opacity="1" fill="none"></path><circle cx="1070" cy="426.5" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle></g></g><g><rect x="80" y="40" width="1676" height="270" stroke="none" stroke-width="0" fill-opacity="0" fill="#ffffff"></rect><g clip-path="url(https://www.eurocontrol.int/Economics/DailyTrafficVariation-States.html#_ABSTRACT_RENDERER_ID_5)"><g><rect x="86" y="40" width="1" height="270" stroke="none" stroke-width="0" fill="#ebebeb"></rect><rect x="86" y="40" width="1" height="270" stroke="none" stroke-width="0" fill="#cccccc"></rect><rect x="116" y="40" width="1" height="270" stroke="none" stroke-width="0" fill="#ebebeb"></rect><rect x="146" y="40" width="1" height="270" stroke="none" stroke-width="0" fill="#ebebeb"></rect><rect x="176" y="40" width="1" height="270" stroke="none" stroke-width="0" fill="#ebebeb"></rect><rect x="206" y="40" width="1" height="270" stroke="none" stroke-width="0" fill="#ebebeb"></rect><rect x="237" y="40" width="1" height="270" stroke="none" stroke-width="0" fill="#ebebeb"></rect><rect x="267" y="40" width="1" height="270" stroke="none" stroke-width="0" fill="#ebebeb"></rect><rect x="297" y="40" width="1" height="270" stroke="none" stroke-width="0" fill="#ebebeb"></rect><rect x="327" y="40" width="1" height="270" stroke="none" stroke-width="0" fill="#ebebeb"></rect><rect x="357" y="40" width="1" height="270" stroke="none" stroke-width="0" fill="#ebebeb"></rect><rect x="387" y="40" width="1" height="270" stroke="none" stroke-width="0" fill="#ebebeb"></rect><rect x="418" y="40" width="1" height="270" stroke="none" stroke-width="0" fill="#ebebeb"></rect><rect x="448" y="40" width="1" height="270" stroke="none" stroke-width="0" fill="#ebebeb"></rect><rect x="478" y="40" width="1" height="270" stroke="none" stroke-width="0" fill="#ebebeb"></rect><rect x="508" y="40" width="1" height="270" stroke="none" stroke-width="0" fill="#ebebeb"></rect><rect x="538" y="40" width="1" height="270" stroke="none" stroke-width="0" fill="#ebebeb"></rect><rect x="553" y="40" width="1" height="270" stroke="none" stroke-width="0" fill="#cccccc"></rect><rect x="569" y="40" width="1" height="270" stroke="none" stroke-width="0" fill="#ebebeb"></rect><rect x="599" y="40" width="1" height="270" stroke="none" stroke-width="0" fill="#ebebeb"></rect><rect x="629" y="40" width="1" height="270" stroke="none" stroke-width="0" fill="#ebebeb"></rect><rect x="659" y="40" width="1" height="270" stroke="none" stroke-width="0" fill="#ebebeb"></rect><rect x="689" y="40" width="1" height="270" stroke="none" stroke-width="0" fill="#ebebeb"></rect><rect x="719" y="40" width="1" height="270" stroke="none" stroke-width="0" fill="#ebebeb"></rect><rect x="750" y="40" width="1" height="270" stroke="none" stroke-width="0" fill="#ebebeb"></rect><rect x="780" y="40" width="1" height="270" stroke="none" stroke-width="0" fill="#ebebeb"></rect><rect x="810" y="40" width="1" height="270" stroke="none" stroke-width="0" fill="#ebebeb"></rect><rect x="840" y="40" width="1" height="270" stroke="none" stroke-width="0" fill="#ebebeb"></rect><rect x="870" y="40" width="1" height="270" stroke="none" stroke-width="0" fill="#ebebeb"></rect><rect x="901" y="40" width="1" height="270" stroke="none" stroke-width="0" fill="#ebebeb"></rect><rect x="931" y="40" width="1" height="270" stroke="none" stroke-width="0" fill="#ebebeb"></rect><rect x="961" y="40" width="1" height="270" stroke="none" stroke-width="0" fill="#ebebeb"></rect><rect x="991" y="40" width="1" height="270" stroke="none" stroke-width="0" fill="#ebebeb"></rect><rect x="1006" y="40" width="1" height="270" stroke="none" stroke-width="0" fill="#cccccc"></rect><rect x="1021" y="40" width="1" height="270" stroke="none" stroke-width="0" fill="#ebebeb"></rect><rect x="1051" y="40" width="1" height="270" stroke="none" stroke-width="0" fill="#ebebeb"></rect><rect x="1082" y="40" width="1" height="270" stroke="none" stroke-width="0" fill="#ebebeb"></rect><rect x="1112" y="40" width="1" height="270" stroke="none" stroke-width="0" fill="#ebebeb"></rect><rect x="1142" y="40" width="1" height="270" stroke="none" stroke-width="0" fill="#ebebeb"></rect><rect x="1172" y="40" width="1" height="270" stroke="none" stroke-width="0" fill="#ebebeb"></rect><rect x="1202" y="40" width="1" height="270" stroke="none" stroke-width="0" fill="#ebebeb"></rect><rect x="1233" y="40" width="1" height="270" stroke="none" stroke-width="0" fill="#ebebeb"></rect><rect x="1263" y="40" width="1" height="270" stroke="none" stroke-width="0" fill="#ebebeb"></rect><rect x="1293" y="40" width="1" height="270" stroke="none" stroke-width="0" fill="#ebebeb"></rect><rect x="1323" y="40" width="1" height="270" stroke="none" stroke-width="0" fill="#ebebeb"></rect><rect x="1353" y="40" width="1" height="270" stroke="none" stroke-width="0" fill="#ebebeb"></rect><rect x="1383" y="40" width="1" height="270" stroke="none" stroke-width="0" fill="#ebebeb"></rect><rect x="1414" y="40" width="1" height="270" stroke="none" stroke-width="0" fill="#ebebeb"></rect><rect x="1444" y="40" width="1" height="270" stroke="none" stroke-width="0" fill="#ebebeb"></rect><rect x="1474" y="40" width="1" height="270" stroke="none" stroke-width="0" fill="#ebebeb"></rect><rect x="1474" y="40" width="1" height="270" stroke="none" stroke-width="0" fill="#cccccc"></rect><rect x="1504" y="40" width="1" height="270" stroke="none" stroke-width="0" fill="#ebebeb"></rect><rect x="1534" y="40" width="1" height="270" stroke="none" stroke-width="0" fill="#ebebeb"></rect><rect x="1564" y="40" width="1" height="270" stroke="none" stroke-width="0" fill="#ebebeb"></rect><rect x="1595" y="40" width="1" height="270" stroke="none" stroke-width="0" fill="#ebebeb"></rect><rect x="1625" y="40" width="1" height="270" stroke="none" stroke-width="0" fill="#ebebeb"></rect><rect x="1655" y="40" width="1" height="270" stroke="none" stroke-width="0" fill="#ebebeb"></rect><rect x="1685" y="40" width="1" height="270" stroke="none" stroke-width="0" fill="#ebebeb"></rect><rect x="1715" y="40" width="1" height="270" stroke="none" stroke-width="0" fill="#ebebeb"></rect><rect x="1746" y="40" width="1" height="270" stroke="none" stroke-width="0" fill="#ebebeb"></rect><rect x="80" y="309" width="1676" height="1" stroke="none" stroke-width="0" fill="#cccccc"></rect><rect x="80" y="242" width="1676" height="1" stroke="none" stroke-width="0" fill="#cccccc"></rect><rect x="80" y="175" width="1676" height="1" stroke="none" stroke-width="0" fill="#cccccc"></rect><rect x="80" y="107" width="1676" height="1" stroke="none" stroke-width="0" fill="#cccccc"></rect><rect x="80" y="40" width="1676" height="1" stroke="none" stroke-width="0" fill="#cccccc"></rect><rect x="80" y="275" width="1676" height="1" stroke="none" stroke-width="0" fill="#ebebeb"></rect><rect x="80" y="208" width="1676" height="1" stroke="none" stroke-width="0" fill="#ebebeb"></rect><rect x="80" y="141" width="1676" height="1" stroke="none" stroke-width="0" fill="#ebebeb"></rect><rect x="80" y="74" width="1676" height="1" stroke="none" stroke-width="0" fill="#ebebeb"></rect><rect x="80" y="273" width="1676" height="1" stroke="none" stroke-width="0" fill="#cccccc"></rect><rect x="80" y="199" width="1676" height="1" stroke="none" stroke-width="0" fill="#cccccc"></rect><rect x="80" y="124" width="1676" height="1" stroke="none" stroke-width="0" fill="#cccccc"></rect><rect x="80" y="49" width="1676" height="1" stroke="none" stroke-width="0" fill="#cccccc"></rect><rect x="80" y="311" width="1676" height="1" stroke="none" stroke-width="0" fill="#ebebeb"></rect><rect x="80" y="236" width="1676" height="1" stroke="none" stroke-width="0" fill="#ebebeb"></rect><rect x="80" y="161" width="1676" height="1" stroke="none" stroke-width="0" fill="#ebebeb"></rect><rect x="80" y="86" width="1676" height="1" stroke="none" stroke-width="0" fill="#ebebeb"></rect><rect x="80" y="12" width="1676" height="1" stroke="none" stroke-width="0" fill="#ebebeb"></rect></g><g><rect x="83" y="180" width="10" height="19" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="98" y="180" width="10" height="19" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="114" y="182" width="9" height="17" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="129" y="189" width="9" height="10" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="144" y="182" width="9" height="17" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="159" y="184" width="9" height="15" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="174" y="179" width="9" height="20" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="189" y="173" width="9" height="26" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="204" y="177" width="9" height="22" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="219" y="180" width="10" height="19" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="234" y="176" width="10" height="23" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="249" y="178" width="10" height="21" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="264" y="182" width="10" height="17" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="280" y="187" width="9" height="12" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="295" y="176" width="9" height="23" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="310" y="174" width="9" height="25" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="325" y="180" width="9" height="19" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="340" y="180" width="9" height="19" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="355" y="175" width="9" height="24" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="370" y="183" width="9" height="16" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="385" y="184" width="10" height="15" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="400" y="179" width="10" height="20" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="415" y="191" width="10" height="8" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="430" y="183" width="10" height="16" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="446" y="181" width="9" height="18" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="461" y="181" width="9" height="18" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="476" y="183" width="9" height="16" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="491" y="179" width="9" height="20" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="506" y="179" width="9" height="20" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="521" y="177" width="9" height="22" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="536" y="162" width="9" height="37" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="551" y="177" width="10" height="22" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="566" y="188" width="10" height="11" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="581" y="175" width="10" height="24" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="596" y="173" width="10" height="26" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="612" y="174" width="9" height="25" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="627" y="175" width="9" height="24" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="642" y="181" width="9" height="18" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="657" y="175" width="9" height="24" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="672" y="177" width="9" height="22" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="687" y="180" width="9" height="19" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="702" y="189" width="9" height="10" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="717" y="178" width="9" height="21" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="732" y="179" width="10" height="20" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="747" y="187" width="10" height="12" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="762" y="178" width="10" height="21" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="778" y="182" width="9" height="17" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="793" y="183" width="9" height="16" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="808" y="177" width="9" height="22" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="823" y="184" width="9" height="15" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="838" y="168" width="9" height="31" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="853" y="177" width="9" height="22" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="868" y="177" width="9" height="22" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="883" y="176" width="9" height="23" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="898" y="184" width="10" height="15" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="913" y="190" width="10" height="9" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="928" y="195" width="10" height="4" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="944" y="180" width="9" height="19" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="959" y="182" width="9" height="17" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="974" y="180" width="9" height="19" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="989" y="182" width="9" height="17" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="1004" y="179" width="9" height="20" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="1019" y="185" width="9" height="14" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="1034" y="189" width="9" height="10" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="1049" y="174" width="9" height="25" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="1064" y="173" width="10" height="26" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="1079" y="158" width="10" height="41" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="1094" y="178" width="10" height="21" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="1110" y="174" width="9" height="25" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="1125" y="180" width="9" height="19" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="1140" y="178" width="9" height="21" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="1155" y="184" width="9" height="15" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="1170" y="183" width="9" height="16" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="1185" y="187" width="9" height="12" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="1200" y="177" width="9" height="22" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="1215" y="179" width="9" height="20" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="1230" y="186" width="10" height="13" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="1245" y="187" width="10" height="12" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="1260" y="182" width="10" height="17" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="1275" y="184" width="10" height="15" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="1291" y="180" width="9" height="19" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="1306" y="174" width="9" height="25" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="1321" y="169" width="9" height="30" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="1336" y="68" width="9" height="131" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="1351" y="48" width="9" height="151" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="1366" y="200" width="9" height="102" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="1381" y="199.94151903840822" width="9" height="3.732251286803489" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="1396" y="172" width="10" height="27" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="1411" y="170" width="10" height="29" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="1426" y="172" width="10" height="27" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="1441" y="96" width="10" height="103" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="1457" y="176" width="9" height="23" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="1472" y="200" width="9" height="45" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="1487" y="194" width="9" height="5" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="1502" y="186" width="9" height="13" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="1517" y="178" width="9" height="21" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="1532" y="194" width="9" height="5" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="1547" y="199.08380891221765" width="9" height="0.5" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="1562" y="197.45244519995117" width="10" height="1.5560110167561731" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="1577" y="184" width="10" height="15" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="1592" y="199.76964772459667" width="10" height="3.0447660315572307" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="1607" y="185" width="10" height="14" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="1623" y="182" width="9" height="17" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="1638" y="195" width="9" height="4" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="1653" y="192" width="9" height="7" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="1668" y="177" width="9" height="22" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="1683" y="180" width="9" height="19" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="1698" y="181" width="9" height="18" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="1713" y="186" width="9" height="13" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="1728" y="185" width="10" height="14" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><g><rect x="1743" y="185" width="10" height="14" stroke="none" stroke-width="0" fill-opacity="0.5" fill="#a9a9a9"></rect><rect x="1745.5" y="187.5" width="5" height="9" stroke="#ffffff" stroke-width="1" fill-opacity="0" fill="#ffffff"></rect></g></g><g><rect x="80" y="309" width="1676" height="1" stroke="none" stroke-width="0" fill="#333333"></rect><rect x="80" y="199" width="1676" height="1" stroke="none" stroke-width="0" fill="#333333"></rect></g><g><path d="M88.04504504504504,81.14589999999998L103.13513513513513,79.45792499999999L118.22522522522522,78.93337499999998L133.31531531531533,104.69684999999998L148.40540540540542,86.532625L163.4954954954955,81.45525L178.5855855855856,88.76532499999999L193.67567567567568,82.309325L208.76576576576576,76.902425L223.85585585585585,75.315325L238.94594594594597,102.645725L254.03603603603605,88.39545000000001L269.1261261261261,83.81572499999999L284.21621621621625,91.3948L299.3063063063063,84.25285L314.3963963963964,79.03424999999999L329.48648648648646,77.7834L344.5765765765766,102.8004L359.6666666666667,91.06527499999999L374.7567567567568,85.698725L389.84684684684686,92.52459999999999L404.93693693693695,87.67587499999999L420.02702702702703,88.96035L435.1171171171171,80.076625L450.2072072072072,105.10034999999999L465.2972972972973,107.62222499999999L480.3873873873874,104.23955000000001L495.47747747747746,116.02175L510.5675675675676,109.639725L525.6576576576576,103.748625L540.7477477477478,98.32155L555.8378378378379,127.19197499999999L570.927927927928,112.343175L586.018018018018,106.77487500000001L601.1081081081081,129.22965L616.1981981981983,127.29284999999999L631.2882882882883,116.21005L646.3783783783784,107.716375L661.4684684684685,140.93115L676.5585585585586,124.12537499999999L691.6486486486486,118.80590000000001L706.7387387387388,141.54985L721.8288288288288,134.0313L736.918918918919,120.47370000000001L752.009009009009,111.751375L767.0990990990991,145.63864999999998L782.1891891891892,127.75014999999999L797.2792792792793,118.705025L812.3693693693693,141.1867L827.4594594594595,139.15575L842.5495495495496,124.15899999999999L857.6396396396397,114.09167500000001L872.7297297297298,148.456425L887.8198198198198,129.855075L902.90990990991,121.15965L918,143.923775L933.0900900900901,143.42612499999998L948.1801801801802,124.97944999999999L963.2702702702703,116.88255000000001L978.3603603603603,149.303775L993.4504504504505,130.554475L1008.5405405405405,119.390975L1023.6306306306307,141.9668L1038.7207207207207,139.1961L1053.8108108108108,123.2713L1068.900900900901,113.38555L1083.9909909909911,147.5351L1099.0810810810813,130.877275L1114.1711711711712,114.87177499999999L1129.2612612612613,138.019225L1144.3513513513515,131.079025L1159.4414414414414,122.88797500000001L1174.5315315315315,109.949075L1189.6216216216217,144.502125L1204.7117117117118,125.79317499999999L1219.8018018018017,114.29342499999998L1234.8918918918919,135.181275L1249.981981981982,129.303625L1265.0720720720722,110.60139999999998L1280.1621621621623,102.28257500000001L1295.2522522522522,126.8759L1310.3423423423424,119.10852499999999L1325.4324324324325,113.97735L1340.5225225225226,127.339925L1355.6126126126126,162.22922499999999L1370.7027027027027,192.5119L1385.7927927927929,132.235725L1400.882882882883,131.576675L1415.972972972973,123.32509999999999L1431.063063063063,121.95320000000001L1446.1531531531532,130.003025L1461.2432432432433,158.839825L1476.3333333333335,155.16125L1491.4234234234234,122.47774999999999L1506.5135135135135,134.428075L1521.6036036036037,125.497275L1536.6936936936938,130.137525L1551.7837837837837,149.465175L1566.873873873874,156.136375L1581.963963963964,143.32525L1597.0540540540542,137.48795L1612.144144144144,155.5782L1627.2342342342342,138.597575L1642.3243243243244,139.929125L1657.4144144144145,159.14245L1672.5045045045047,154.818275L1687.5945945945946,140.238475L1702.6846846846847,127.50132500000001L1717.7747747747749,157.710025L1732.864864864865,141.0522L1747.954954954955,133.634525" stroke="#00008b" stroke-width="2" fill-opacity="1" fill="none"></path><path d="M88.04504504504504,92.316125L103.13513513513513,91.11234999999999L118.22522522522522,89.12174999999999L133.31531531531533,110.53415000000001L148.40540540540542,96.70082500000001L163.4954954954955,90.67522500000001L178.5855855855856,100.03642500000001L193.67567567567568,97.19174999999998L208.76576576576576,90.33224999999999L223.85585585585585,86.6873L238.94594594594597,114.91884999999999L254.03603603603605,100.211275L269.1261261261261,93.88977499999999L284.21621621621625,98.69815L299.3063063063063,97.4204L314.3963963963964,93.53334999999998L329.48648648648646,89.14865L344.5765765765766,113.123275L359.6666666666667,104.56235000000001L374.7567567567568,95.382725L389.84684684684686,101.00482500000001L404.93693693693695,99.121825L420.02702702702703,94.031L435.1171171171171,89.80770000000001L450.2072072072072,114.9323L465.2972972972973,117.21879999999999L480.3873873873874,113.13672499999998L495.47747747747746,126.142875L510.5675675675676,120.25177500000001L525.6576576576576,115.490475L540.7477477477478,117.56177500000001L555.8378378378379,137.34L570.927927927928,118.08632499999999L586.018018018018,119.20939999999999L601.1081081081081,141.058925L616.1981981981983,138.9271L631.2882882882883,127.88465L646.3783783783784,117.3802L661.4684684684685,151.455775L676.5585585585586,134.710525L691.6486486486486,128.173825L706.7387387387388,146.075775L721.8288288288288,143.399225L736.918918918919,130.379625L752.009009009009,118.03252499999999L767.0990990990991,154.629975L782.1891891891892,136.028625L797.2792792792793,126.88262499999999L812.3693693693693,150.66895L827.4594594594595,145.9749L842.5495495495496,138.67155L857.6396396396397,125.19465L872.7297297297298,157.629325L887.8198198198198,140.6218L902.90990990991,128.563875L918,148.147075L933.0900900900901,145.3562L948.1801801801802,134.04475L963.2702702702703,125.35605000000001L978.3603603603603,157.3536L993.4504504504505,138.4698L1008.5405405405405,129.0817L1023.6306306306307,148.106725L1038.7207207207207,143.869975L1053.8108108108108,134.992975L1068.900900900901,126.384975L1083.9909909909911,163.68855L1099.0810810810813,140.615075L1114.1711711711712,127.10454999999999L1129.2612612612613,146.3246L1144.3513513513515,140.82355L1159.4414414414414,130.2115L1174.5315315315315,118.301525L1189.6216216216217,149.6871L1204.7117117117118,136.122775L1219.8018018018017,124.44817499999999L1234.8918918918919,141.368275L1249.981981981982,135.27542499999998L1265.0720720720722,119.646525L1280.1621621621623,110.37947499999999L1295.2522522522522,136.06225L1310.3423423423424,131.16645L1325.4324324324325,128.77235L1340.5225225225226,174.66375L1355.6126126126126,204.596725L1370.7027027027027,148.03275L1385.7927927927929,129.9963L1400.882882882883,143.89015L1415.972972972973,136.754925L1431.063063063063,134.643275L1446.1531531531532,169.0551L1461.2432432432433,167.609225L1476.3333333333335,133.163775L1491.4234234234234,125.35605000000001L1506.5135135135135,140.4335L1521.6036036036037,135.692375L1536.6936936936938,132.935125L1551.7837837837837,149.303775L1566.873873873874,156.929925L1581.963963963964,149.99645L1597.0540540540542,135.719275L1612.144144144144,161.1465L1627.2342342342342,146.09595L1642.3243243243244,142.040775L1657.4144144144145,162.2763L1672.5045045045047,163.520425L1687.5945945945946,148.819575L1702.6846846846847,135.894125L1717.7747747747749,162.9488L1732.864864864865,147.219025L1747.954954954955,140.103975" stroke="#1e90ff" stroke-width="2" fill-opacity="1" fill="none"></path><path d="M88.04504504504504,182.0120477481738L103.13513513513513,181.03257178880213L118.22522522522522,180.61244285794515L133.31531531531533,181.33093398898936L148.40540540540542,181.01785424693114L163.4954954954955,180.77462563255847L178.5855855855856,181.63324917778866L193.67567567567568,180.64546946675884L208.76576576576576,180.2100589598307L223.85585585585585,179.94449211555693L238.94594594594597,178.27310897452472L254.03603603603605,177.80963755111276L269.1261261261261,177.54836421759038L284.21621621621625,178.56715967679287L299.3063063063063,178.996043160361L314.3963963963964,178.682824494544L329.48648648648646,178.65069200876468L344.5765765765766,179.16799681875315L359.6666666666667,178.68359525028893L374.7567567567568,178.76193119796102L389.84684684684686,178.4312983735382L404.93693693693695,178.845264399646L420.02702702702703,181.23673975401914L435.1171171171171,181.64463830833404L450.2072072072072,181.74832161565743L465.2972972972973,182.60066060903554L480.3873873873874,182.60270063805658L495.47747747747746,181.87610709196727L510.5675675675676,181.84004199804653L525.6576576576576,179.74942214202838L540.7477477477478,176.70082820933504L555.8378378378379,176.23237291944872L570.927927927928,177.31030543681254L586.018018018018,176.20199143396047L601.1081081081081,175.4475018849207L616.1981981981983,174.80451852794073L631.2882882882883,174.58749979717535L646.3783783783784,177.41832675536455L661.4684684684685,177.06256376353565L676.5585585585586,175.30225711380672L691.6486486486486,176.06372650660896L706.7387387387388,178.20467131661968L721.8288288288288,178.82439438633102L736.918918918919,179.32734195873275L752.009009009009,180.3585147582383L767.0990990990991,180.78307507653537L782.1891891891892,181.4762310762106L797.2792792792793,181.86247072471647L812.3693693693693,180.2609584561194L827.4594594594595,181.0125441433446L842.5495495495496,179.446913731409L857.6396396396397,177.8118066315178L872.7297297297298,177.70089779292312L887.8198198198198,176.83003871059134L902.90990990991,177.0436786584825L918,178.75477376363852L933.0900900900901,180.3117338746068L948.1801801801802,182.10080537105787L963.2702702702703,182.92705115434885L978.3603603603603,183.2845841807066L993.4504504504505,184.20967756525906L1008.5405405405405,183.48391434572162L1023.6306306306307,182.88150532723995L1038.7207207207207,182.0395704332551L1053.8108108108108,181.19077076102752L1068.900900900901,179.75097861166182L1083.9909909909911,177.08378114234063L1099.0810810810813,176.46623560438545L1114.1711711711712,175.69953437648311L1129.2612612612613,175.05042083569313L1144.3513513513515,173.51388446182517L1159.4414414414414,174.9967482491604L1174.5315315315315,176.60738779001213L1189.6216216216217,180.2461147049117L1204.7117117117118,180.13361211351062L1219.8018018018017,180.8113415927031L1234.8918918918919,181.53132367671168L1249.981981981982,182.756088061622L1265.0720720720722,182.3758741890837L1280.1621621621623,182.55779883382084L1295.2522522522522,181.5506790284046L1310.3423423423424,181.10926013435082L1325.4324324324325,179.675017792823L1340.5225225225226,166.65060536163259L1355.6126126126126,152.9981590413498L1370.7027027027027,169.51396287919798L1385.7927927927929,172.4664329763953L1400.882882882883,171.22055734070898L1415.972972972973,170.6128803632104L1431.063063063063,171.18004683608848L1446.1531531531532,174.1352441768197L1461.2432432432433,185.99966233116828L1476.3333333333335,178.86594111635014L1491.4234234234234,177.29130268595986L1506.5135135135135,179.39050047640853L1521.6036036036037,180.45076118114284L1536.6936936936938,183.66092277218885L1551.7837837837837,196.32342336745623L1566.873873873874,198.84820637080682L1581.963963963964,189.72848375303715L1597.0540540540542,191.13697557554792L1612.144144144144,191.13734463034618L1627.2342342342342,191.9541502918089L1642.3243243243244,192.12502472013952L1657.4144144144145,190.9368810493944L1672.5045045045047,188.21405087840168L1687.5945945945946,187.58027889583877L1702.6846846846847,184.14493378352338L1717.7747747747749,184.23221604730776L1732.864864864865,184.66830172744315L1747.954954954955,183.21961292300196" stroke="#ff0000" stroke-width="2" stroke-dasharray="4,4" fill-opacity="1" fill="none"></path></g></g><g><circle cx="88.04504504504504" cy="81.14589999999998" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="103.13513513513513" cy="79.45792499999999" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="118.22522522522522" cy="78.93337499999998" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="133.31531531531533" cy="104.69684999999998" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="148.40540540540542" cy="86.532625" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="163.4954954954955" cy="81.45525" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="178.5855855855856" cy="88.76532499999999" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="193.67567567567568" cy="82.309325" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="208.76576576576576" cy="76.902425" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="223.85585585585585" cy="75.315325" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="238.94594594594597" cy="102.645725" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="254.03603603603605" cy="88.39545000000001" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="269.1261261261261" cy="83.81572499999999" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="284.21621621621625" cy="91.3948" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="299.3063063063063" cy="84.25285" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="314.3963963963964" cy="79.03424999999999" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="329.48648648648646" cy="77.7834" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="344.5765765765766" cy="102.8004" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="359.6666666666667" cy="91.06527499999999" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="374.7567567567568" cy="85.698725" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="389.84684684684686" cy="92.52459999999999" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="404.93693693693695" cy="87.67587499999999" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="420.02702702702703" cy="88.96035" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="435.1171171171171" cy="80.076625" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="450.2072072072072" cy="105.10034999999999" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="465.2972972972973" cy="107.62222499999999" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="480.3873873873874" cy="104.23955000000001" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="495.47747747747746" cy="116.02175" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="510.5675675675676" cy="109.639725" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="525.6576576576576" cy="103.748625" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="540.7477477477478" cy="98.32155" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="555.8378378378379" cy="127.19197499999999" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="570.927927927928" cy="112.343175" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="586.018018018018" cy="106.77487500000001" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="601.1081081081081" cy="129.22965" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="616.1981981981983" cy="127.29284999999999" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="631.2882882882883" cy="116.21005" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="646.3783783783784" cy="107.716375" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="661.4684684684685" cy="140.93115" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="676.5585585585586" cy="124.12537499999999" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="691.6486486486486" cy="118.80590000000001" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="706.7387387387388" cy="141.54985" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="721.8288288288288" cy="134.0313" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="736.918918918919" cy="120.47370000000001" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="752.009009009009" cy="111.751375" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="767.0990990990991" cy="145.63864999999998" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="782.1891891891892" cy="127.75014999999999" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="797.2792792792793" cy="118.705025" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="812.3693693693693" cy="141.1867" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="827.4594594594595" cy="139.15575" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="842.5495495495496" cy="124.15899999999999" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="857.6396396396397" cy="114.09167500000001" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="872.7297297297298" cy="148.456425" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="887.8198198198198" cy="129.855075" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="902.90990990991" cy="121.15965" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="918" cy="143.923775" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="933.0900900900901" cy="143.42612499999998" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="948.1801801801802" cy="124.97944999999999" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="963.2702702702703" cy="116.88255000000001" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="978.3603603603603" cy="149.303775" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="993.4504504504505" cy="130.554475" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="1008.5405405405405" cy="119.390975" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="1023.6306306306307" cy="141.9668" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="1038.7207207207207" cy="139.1961" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="1053.8108108108108" cy="123.2713" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="1068.900900900901" cy="113.38555" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="1083.9909909909911" cy="147.5351" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="1099.0810810810813" cy="130.877275" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="1114.1711711711712" cy="114.87177499999999" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="1129.2612612612613" cy="138.019225" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="1144.3513513513515" cy="131.079025" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="1159.4414414414414" cy="122.88797500000001" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="1174.5315315315315" cy="109.949075" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="1189.6216216216217" cy="144.502125" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="1204.7117117117118" cy="125.79317499999999" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="1219.8018018018017" cy="114.29342499999998" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="1234.8918918918919" cy="135.181275" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="1249.981981981982" cy="129.303625" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="1265.0720720720722" cy="110.60139999999998" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="1280.1621621621623" cy="102.28257500000001" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="1295.2522522522522" cy="126.8759" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="1310.3423423423424" cy="119.10852499999999" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="1325.4324324324325" cy="113.97735" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="1340.5225225225226" cy="127.339925" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="1355.6126126126126" cy="162.22922499999999" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="1370.7027027027027" cy="192.5119" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="1385.7927927927929" cy="132.235725" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="1400.882882882883" cy="131.576675" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="1415.972972972973" cy="123.32509999999999" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="1431.063063063063" cy="121.95320000000001" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="1446.1531531531532" cy="130.003025" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="1461.2432432432433" cy="158.839825" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="1476.3333333333335" cy="155.16125" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="1491.4234234234234" cy="122.47774999999999" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="1506.5135135135135" cy="134.428075" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="1521.6036036036037" cy="125.497275" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="1536.6936936936938" cy="130.137525" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="1551.7837837837837" cy="149.465175" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="1566.873873873874" cy="156.136375" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="1581.963963963964" cy="143.32525" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="1597.0540540540542" cy="137.48795" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="1612.144144144144" cy="155.5782" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="1627.2342342342342" cy="138.597575" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="1642.3243243243244" cy="139.929125" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="1657.4144144144145" cy="159.14245" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="1672.5045045045047" cy="154.818275" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="1687.5945945945946" cy="140.238475" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="1702.6846846846847" cy="127.50132500000001" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="1717.7747747747749" cy="157.710025" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><circle cx="1732.864864864865" cy="141.0522" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle><g><circle cx="1747.954954954955" cy="133.634525" r="6" stroke="#00008b" stroke-width="1" fill="#ffffff"></circle><circle cx="1747.954954954955" cy="133.634525" r="3.5" stroke="none" stroke-width="0" fill="#00008b"></circle></g><circle cx="88.04504504504504" cy="92.316125" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="103.13513513513513" cy="91.11234999999999" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="118.22522522522522" cy="89.12174999999999" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="133.31531531531533" cy="110.53415000000001" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="148.40540540540542" cy="96.70082500000001" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="163.4954954954955" cy="90.67522500000001" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="178.5855855855856" cy="100.03642500000001" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="193.67567567567568" cy="97.19174999999998" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="208.76576576576576" cy="90.33224999999999" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="223.85585585585585" cy="86.6873" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="238.94594594594597" cy="114.91884999999999" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="254.03603603603605" cy="100.211275" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="269.1261261261261" cy="93.88977499999999" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="284.21621621621625" cy="98.69815" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="299.3063063063063" cy="97.4204" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="314.3963963963964" cy="93.53334999999998" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="329.48648648648646" cy="89.14865" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="344.5765765765766" cy="113.123275" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="359.6666666666667" cy="104.56235000000001" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="374.7567567567568" cy="95.382725" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="389.84684684684686" cy="101.00482500000001" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="404.93693693693695" cy="99.121825" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="420.02702702702703" cy="94.031" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="435.1171171171171" cy="89.80770000000001" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="450.2072072072072" cy="114.9323" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="465.2972972972973" cy="117.21879999999999" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="480.3873873873874" cy="113.13672499999998" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="495.47747747747746" cy="126.142875" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="510.5675675675676" cy="120.25177500000001" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="525.6576576576576" cy="115.490475" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="540.7477477477478" cy="117.56177500000001" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="555.8378378378379" cy="137.34" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="570.927927927928" cy="118.08632499999999" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="586.018018018018" cy="119.20939999999999" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="601.1081081081081" cy="141.058925" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="616.1981981981983" cy="138.9271" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="631.2882882882883" cy="127.88465" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="646.3783783783784" cy="117.3802" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="661.4684684684685" cy="151.455775" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="676.5585585585586" cy="134.710525" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="691.6486486486486" cy="128.173825" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="706.7387387387388" cy="146.075775" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="721.8288288288288" cy="143.399225" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="736.918918918919" cy="130.379625" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="752.009009009009" cy="118.03252499999999" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="767.0990990990991" cy="154.629975" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="782.1891891891892" cy="136.028625" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="797.2792792792793" cy="126.88262499999999" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="812.3693693693693" cy="150.66895" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="827.4594594594595" cy="145.9749" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="842.5495495495496" cy="138.67155" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="857.6396396396397" cy="125.19465" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="872.7297297297298" cy="157.629325" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="887.8198198198198" cy="140.6218" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="902.90990990991" cy="128.563875" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="918" cy="148.147075" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="933.0900900900901" cy="145.3562" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="948.1801801801802" cy="134.04475" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="963.2702702702703" cy="125.35605000000001" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="978.3603603603603" cy="157.3536" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="993.4504504504505" cy="138.4698" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="1008.5405405405405" cy="129.0817" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="1023.6306306306307" cy="148.106725" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="1038.7207207207207" cy="143.869975" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="1053.8108108108108" cy="134.992975" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="1068.900900900901" cy="126.384975" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="1083.9909909909911" cy="163.68855" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="1099.0810810810813" cy="140.615075" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="1114.1711711711712" cy="127.10454999999999" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="1129.2612612612613" cy="146.3246" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="1144.3513513513515" cy="140.82355" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="1159.4414414414414" cy="130.2115" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="1174.5315315315315" cy="118.301525" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="1189.6216216216217" cy="149.6871" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="1204.7117117117118" cy="136.122775" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="1219.8018018018017" cy="124.44817499999999" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="1234.8918918918919" cy="141.368275" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="1249.981981981982" cy="135.27542499999998" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="1265.0720720720722" cy="119.646525" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="1280.1621621621623" cy="110.37947499999999" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="1295.2522522522522" cy="136.06225" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="1310.3423423423424" cy="131.16645" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="1325.4324324324325" cy="128.77235" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="1340.5225225225226" cy="174.66375" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="1355.6126126126126" cy="204.596725" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="1370.7027027027027" cy="148.03275" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="1385.7927927927929" cy="129.9963" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="1400.882882882883" cy="143.89015" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="1415.972972972973" cy="136.754925" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="1431.063063063063" cy="134.643275" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="1446.1531531531532" cy="169.0551" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="1461.2432432432433" cy="167.609225" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="1476.3333333333335" cy="133.163775" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="1491.4234234234234" cy="125.35605000000001" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="1506.5135135135135" cy="140.4335" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="1521.6036036036037" cy="135.692375" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="1536.6936936936938" cy="132.935125" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="1551.7837837837837" cy="149.303775" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="1566.873873873874" cy="156.929925" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="1581.963963963964" cy="149.99645" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="1597.0540540540542" cy="135.719275" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="1612.144144144144" cy="161.1465" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="1627.2342342342342" cy="146.09595" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="1642.3243243243244" cy="142.040775" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="1657.4144144144145" cy="162.2763" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="1672.5045045045047" cy="163.520425" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="1687.5945945945946" cy="148.819575" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="1702.6846846846847" cy="135.894125" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="1717.7747747747749" cy="162.9488" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><circle cx="1732.864864864865" cy="147.219025" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle><g><circle cx="1747.954954954955" cy="140.103975" r="6" stroke="#1e90ff" stroke-width="1" fill="#ffffff"></circle><circle cx="1747.954954954955" cy="140.103975" r="3.5" stroke="none" stroke-width="0" fill="#1e90ff"></circle></g><circle cx="88.04504504504504" cy="182.0120477481738" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="103.13513513513513" cy="181.03257178880213" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="118.22522522522522" cy="180.61244285794515" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="133.31531531531533" cy="181.33093398898936" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="148.40540540540542" cy="181.01785424693114" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="163.4954954954955" cy="180.77462563255847" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="178.5855855855856" cy="181.63324917778866" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="193.67567567567568" cy="180.64546946675884" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="208.76576576576576" cy="180.2100589598307" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="223.85585585585585" cy="179.94449211555693" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="238.94594594594597" cy="178.27310897452472" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="254.03603603603605" cy="177.80963755111276" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="269.1261261261261" cy="177.54836421759038" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="284.21621621621625" cy="178.56715967679287" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="299.3063063063063" cy="178.996043160361" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="314.3963963963964" cy="178.682824494544" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="329.48648648648646" cy="178.65069200876468" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="344.5765765765766" cy="179.16799681875315" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="359.6666666666667" cy="178.68359525028893" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="374.7567567567568" cy="178.76193119796102" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="389.84684684684686" cy="178.4312983735382" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="404.93693693693695" cy="178.845264399646" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="420.02702702702703" cy="181.23673975401914" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="435.1171171171171" cy="181.64463830833404" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="450.2072072072072" cy="181.74832161565743" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="465.2972972972973" cy="182.60066060903554" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="480.3873873873874" cy="182.60270063805658" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="495.47747747747746" cy="181.87610709196727" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="510.5675675675676" cy="181.84004199804653" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="525.6576576576576" cy="179.74942214202838" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="540.7477477477478" cy="176.70082820933504" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="555.8378378378379" cy="176.23237291944872" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="570.927927927928" cy="177.31030543681254" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="586.018018018018" cy="176.20199143396047" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="601.1081081081081" cy="175.4475018849207" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="616.1981981981983" cy="174.80451852794073" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="631.2882882882883" cy="174.58749979717535" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="646.3783783783784" cy="177.41832675536455" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="661.4684684684685" cy="177.06256376353565" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="676.5585585585586" cy="175.30225711380672" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="691.6486486486486" cy="176.06372650660896" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="706.7387387387388" cy="178.20467131661968" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="721.8288288288288" cy="178.82439438633102" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="736.918918918919" cy="179.32734195873275" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="752.009009009009" cy="180.3585147582383" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="767.0990990990991" cy="180.78307507653537" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="782.1891891891892" cy="181.4762310762106" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="797.2792792792793" cy="181.86247072471647" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="812.3693693693693" cy="180.2609584561194" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="827.4594594594595" cy="181.0125441433446" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="842.5495495495496" cy="179.446913731409" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="857.6396396396397" cy="177.8118066315178" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="872.7297297297298" cy="177.70089779292312" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="887.8198198198198" cy="176.83003871059134" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="902.90990990991" cy="177.0436786584825" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="918" cy="178.75477376363852" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="933.0900900900901" cy="180.3117338746068" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="948.1801801801802" cy="182.10080537105787" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="963.2702702702703" cy="182.92705115434885" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="978.3603603603603" cy="183.2845841807066" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="993.4504504504505" cy="184.20967756525906" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="1008.5405405405405" cy="183.48391434572162" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="1023.6306306306307" cy="182.88150532723995" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="1038.7207207207207" cy="182.0395704332551" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="1053.8108108108108" cy="181.19077076102752" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="1068.900900900901" cy="179.75097861166182" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="1083.9909909909911" cy="177.08378114234063" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="1099.0810810810813" cy="176.46623560438545" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="1114.1711711711712" cy="175.69953437648311" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="1129.2612612612613" cy="175.05042083569313" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="1144.3513513513515" cy="173.51388446182517" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="1159.4414414414414" cy="174.9967482491604" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="1174.5315315315315" cy="176.60738779001213" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="1189.6216216216217" cy="180.2461147049117" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="1204.7117117117118" cy="180.13361211351062" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="1219.8018018018017" cy="180.8113415927031" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="1234.8918918918919" cy="181.53132367671168" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="1249.981981981982" cy="182.756088061622" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="1265.0720720720722" cy="182.3758741890837" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="1280.1621621621623" cy="182.55779883382084" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="1295.2522522522522" cy="181.5506790284046" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="1310.3423423423424" cy="181.10926013435082" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="1325.4324324324325" cy="179.675017792823" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="1340.5225225225226" cy="166.65060536163259" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="1355.6126126126126" cy="152.9981590413498" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="1370.7027027027027" cy="169.51396287919798" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="1385.7927927927929" cy="172.4664329763953" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="1400.882882882883" cy="171.22055734070898" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="1415.972972972973" cy="170.6128803632104" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="1431.063063063063" cy="171.18004683608848" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="1446.1531531531532" cy="174.1352441768197" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="1461.2432432432433" cy="185.99966233116828" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="1476.3333333333335" cy="178.86594111635014" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="1491.4234234234234" cy="177.29130268595986" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="1506.5135135135135" cy="179.39050047640853" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="1521.6036036036037" cy="180.45076118114284" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="1536.6936936936938" cy="183.66092277218885" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="1551.7837837837837" cy="196.32342336745623" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="1566.873873873874" cy="198.84820637080682" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="1581.963963963964" cy="189.72848375303715" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="1597.0540540540542" cy="191.13697557554792" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="1612.144144144144" cy="191.13734463034618" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="1627.2342342342342" cy="191.9541502918089" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="1642.3243243243244" cy="192.12502472013952" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="1657.4144144144145" cy="190.9368810493944" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="1672.5045045045047" cy="188.21405087840168" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="1687.5945945945946" cy="187.58027889583877" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="1702.6846846846847" cy="184.14493378352338" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="1717.7747747747749" cy="184.23221604730776" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><circle cx="1732.864864864865" cy="184.66830172744315" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle><g><circle cx="1747.954954954955" cy="183.21961292300196" r="6" stroke="#ff0000" stroke-width="1" fill="#ffffff"></circle><circle cx="1747.954954954955" cy="183.21961292300196" r="3.5" stroke="none" stroke-width="0" fill="#ff0000"></circle></g></g><g><g><text text-anchor="end" x="91.0587837837838" y="326" font-family="Arial" font-size="14" transform="rotate(-90 91.0587837837838 326)" stroke="none" stroke-width="0" fill="#444444">Oct 01, 2025</text></g><g><text text-anchor="end" x="1011.5542792792793" y="326" font-family="Arial" font-size="14" transform="rotate(-90 1011.5542792792793 326)" stroke="none" stroke-width="0" fill="#444444">Dec 01, 2025</text></g><g><text text-anchor="end" x="151.41914414414416" y="326" font-family="Arial" font-size="14" transform="rotate(-90 151.41914414414416 326)" stroke="none" stroke-width="0" fill="#444444">Oct 05, 2025</text></g><g><text text-anchor="end" x="211.7795045045045" y="326" font-family="Arial" font-size="14" transform="rotate(-90 211.7795045045045 326)" stroke="none" stroke-width="0" fill="#444444">Oct 09, 2025</text></g><g><text text-anchor="end" x="272.1398648648649" y="326" font-family="Arial" font-size="14" transform="rotate(-90 272.1398648648649 326)" stroke="none" stroke-width="0" fill="#444444">Oct 13, 2025</text></g><g><text text-anchor="end" x="332.5002252252252" y="326" font-family="Arial" font-size="14" transform="rotate(-90 332.5002252252252 326)" stroke="none" stroke-width="0" fill="#444444">Oct 17, 2025</text></g><g><text text-anchor="end" x="392.86058558558557" y="326" font-family="Arial" font-size="14" transform="rotate(-90 392.86058558558557 326)" stroke="none" stroke-width="0" fill="#444444">Oct 21, 2025</text></g><g><text text-anchor="end" x="453.2209459459459" y="326" font-family="Arial" font-size="14" transform="rotate(-90 453.2209459459459 326)" stroke="none" stroke-width="0" fill="#444444">Oct 25, 2025</text></g><g><text text-anchor="end" x="513.5813063063064" y="326" font-family="Arial" font-size="14" transform="rotate(-90 513.5813063063064 326)" stroke="none" stroke-width="0" fill="#444444">Oct 29, 2025</text></g><g><text text-anchor="end" x="573.9416666666667" y="326" font-family="Arial" font-size="14" transform="rotate(-90 573.9416666666667 326)" stroke="none" stroke-width="0" fill="#444444">Nov 02, 2025</text></g><g><text text-anchor="end" x="634.3020270270271" y="326" font-family="Arial" font-size="14" transform="rotate(-90 634.3020270270271 326)" stroke="none" stroke-width="0" fill="#444444">Nov 06, 2025</text></g><g><text text-anchor="end" x="694.6623873873874" y="326" font-family="Arial" font-size="14" transform="rotate(-90 694.6623873873874 326)" stroke="none" stroke-width="0" fill="#444444">Nov 10, 2025</text></g><g><text text-anchor="end" x="755.0227477477478" y="326" font-family="Arial" font-size="14" transform="rotate(-90 755.0227477477478 326)" stroke="none" stroke-width="0" fill="#444444">Nov 14, 2025</text></g><g><text text-anchor="end" x="815.3831081081081" y="326" font-family="Arial" font-size="14" transform="rotate(-90 815.3831081081081 326)" stroke="none" stroke-width="0" fill="#444444">Nov 18, 2025</text></g><g><text text-anchor="end" x="875.7434684684684" y="326" font-family="Arial" font-size="14" transform="rotate(-90 875.7434684684684 326)" stroke="none" stroke-width="0" fill="#444444">Nov 22, 2025</text></g><g><text text-anchor="end" x="936.1038288288288" y="326" font-family="Arial" font-size="14" transform="rotate(-90 936.1038288288288 326)" stroke="none" stroke-width="0" fill="#444444">Nov 26, 2025</text></g><g><text text-anchor="end" x="996.4641891891891" y="326" font-family="Arial" font-size="14" transform="rotate(-90 996.4641891891891 326)" stroke="none" stroke-width="0" fill="#444444">Nov 30, 2025</text></g><g><text text-anchor="end" x="1056.8245495495498" y="326" font-family="Arial" font-size="14" transform="rotate(-90 1056.8245495495498 326)" stroke="none" stroke-width="0" fill="#444444">Dec 04, 2025</text></g><g><text text-anchor="end" x="1117.18490990991" y="326" font-family="Arial" font-size="14" transform="rotate(-90 1117.18490990991 326)" stroke="none" stroke-width="0" fill="#444444">Dec 08, 2025</text></g><g><text text-anchor="end" x="1177.5452702702703" y="326" font-family="Arial" font-size="14" transform="rotate(-90 1177.5452702702703 326)" stroke="none" stroke-width="0" fill="#444444">Dec 12, 2025</text></g><g><text text-anchor="end" x="1237.9056306306309" y="326" font-family="Arial" font-size="14" transform="rotate(-90 1237.9056306306309 326)" stroke="none" stroke-width="0" fill="#444444">Dec 16, 2025</text></g><g><text text-anchor="end" x="1298.2659909909912" y="326" font-family="Arial" font-size="14" transform="rotate(-90 1298.2659909909912 326)" stroke="none" stroke-width="0" fill="#444444">Dec 20, 2025</text></g><g><text text-anchor="end" x="1358.6263513513516" y="326" font-family="Arial" font-size="14" transform="rotate(-90 1358.6263513513516 326)" stroke="none" stroke-width="0" fill="#444444">Dec 24, 2025</text></g><g><text text-anchor="end" x="1418.986711711712" y="326" font-family="Arial" font-size="14" transform="rotate(-90 1418.986711711712 326)" stroke="none" stroke-width="0" fill="#444444">Dec 28, 2025</text></g><g><text text-anchor="end" x="1479.3470720720723" y="326" font-family="Arial" font-size="14" transform="rotate(-90 1479.3470720720723 326)" stroke="none" stroke-width="0" fill="#444444">Jan 01, 2026</text></g><g><text text-anchor="end" x="1539.7074324324326" y="326" font-family="Arial" font-size="14" transform="rotate(-90 1539.7074324324326 326)" stroke="none" stroke-width="0" fill="#444444">Jan 05, 2026</text></g><g><text text-anchor="end" x="1600.067792792793" y="326" font-family="Arial" font-size="14" transform="rotate(-90 1600.067792792793 326)" stroke="none" stroke-width="0" fill="#444444">Jan 09, 2026</text></g><g><text text-anchor="end" x="1660.4281531531533" y="326" font-family="Arial" font-size="14" transform="rotate(-90 1660.4281531531533 326)" stroke="none" stroke-width="0" fill="#444444">Jan 13, 2026</text></g><g><text text-anchor="end" x="1720.7885135135136" y="326" font-family="Arial" font-size="14" transform="rotate(-90 1720.7885135135136 326)" stroke="none" stroke-width="0" fill="#444444">Jan 17, 2026</text></g><g><text text-anchor="end" x="66" y="315.45" font-family="Arial" font-size="17" stroke="none" stroke-width="0" fill="#444444">0</text></g><g><text text-anchor="end" x="66" y="248.2" font-family="Arial" font-size="17" stroke="none" stroke-width="0" fill="#444444">10,000</text></g><g><text text-anchor="end" x="66" y="180.95" font-family="Arial" font-size="17" stroke="none" stroke-width="0" fill="#444444">20,000</text></g><g><text text-anchor="end" x="66" y="113.7" font-family="Arial" font-size="17" stroke="none" stroke-width="0" fill="#444444">30,000</text></g><g><text text-anchor="end" x="66" y="46.45" font-family="Arial" font-size="17" stroke="none" stroke-width="0" fill="#444444">40,000</text></g><g><text text-anchor="start" x="1773" y="279.7492" font-family="Arial" font-size="17" stroke="none" stroke-width="0" fill="#444444">-20%</text></g><g><text text-anchor="start" x="1773" y="204.9585" font-family="Arial" font-size="17" stroke="none" stroke-width="0" fill="#444444">0%</text></g><g><text text-anchor="start" x="1773" y="130.1677" font-family="Arial" font-size="17" stroke="none" stroke-width="0" fill="#444444">20%</text></g><g><text text-anchor="start" x="1773" y="55.377" font-family="Arial" font-size="17" stroke="none" stroke-width="0" fill="#444444">40%</text></g></g></g><g></g></svg><div aria-label="A tabular representation of the data in the chart." style="position: absolute; left: -10000px; top: auto; width: 1px; height: 1px; overflow: hidden;"><table><thead><tr><th>Day</th><th>Flights</th><th>Flights 2025 (Reference)</th><th>% vs 2025 (Daily)</th><th>% vs 2025 (7-day Moving Average)</th></tr></thead><tbody><tr><td>10/1/25</td><td>33,956</td><td>32,295</td><td>5.1%</td><td>4.5%</td></tr><tr><td>10/2/25</td><td>34,207</td><td>32,474</td><td>5.3%</td><td>4.8%</td></tr><tr><td>10/3/25</td><td>34,285</td><td>32,770</td><td>4.6%</td><td>4.9%</td></tr><tr><td>10/4/25</td><td>30,454</td><td>29,586</td><td>2.9%</td><td>4.7%</td></tr><tr><td>10/5/25</td><td>33,155</td><td>31,643</td><td>4.8%</td><td>4.8%</td></tr><tr><td>10/6/25</td><td>33,910</td><td>32,539</td><td>4.2%</td><td>4.9%</td></tr><tr><td>10/7/25</td><td>32,823</td><td>31,147</td><td>5.4%</td><td>4.6%</td></tr><tr><td>10/8/25</td><td>33,783</td><td>31,570</td><td>7.0%</td><td>4.9%</td></tr><tr><td>10/9/25</td><td>34,587</td><td>32,590</td><td>6.1%</td><td>5.0%</td></tr><tr><td>10/10/25</td><td>34,823</td><td>33,132</td><td>5.1%</td><td>5.1%</td></tr><tr><td>10/11/25</td><td>30,759</td><td>28,934</td><td>6.3%</td><td>5.5%</td></tr><tr><td>10/12/25</td><td>32,878</td><td>31,121</td><td>5.6%</td><td>5.7%</td></tr><tr><td>10/13/25</td><td>33,559</td><td>32,061</td><td>4.7%</td><td>5.7%</td></tr><tr><td>10/14/25</td><td>32,432</td><td>31,346</td><td>3.5%</td><td>5.5%</td></tr><tr><td>10/15/25</td><td>33,494</td><td>31,536</td><td>6.2%</td><td>5.4%</td></tr><tr><td>10/16/25</td><td>34,270</td><td>32,114</td><td>6.7%</td><td>5.4%</td></tr><tr><td>10/17/25</td><td>34,456</td><td>32,766</td><td>5.2%</td><td>5.4%</td></tr><tr><td>10/18/25</td><td>30,736</td><td>29,201</td><td>5.3%</td><td>5.3%</td></tr><tr><td>10/19/25</td><td>32,481</td><td>30,474</td><td>6.6%</td><td>5.4%</td></tr><tr><td>10/20/25</td><td>33,279</td><td>31,839</td><td>4.5%</td><td>5.4%</td></tr><tr><td>10/21/25</td><td>32,264</td><td>31,003</td><td>4.1%</td><td>5.5%</td></tr><tr><td>10/22/25</td><td>32,985</td><td>31,283</td><td>5.4%</td><td>5.4%</td></tr><tr><td>10/23/25</td><td>32,794</td><td>32,040</td><td>2.4%</td><td>4.8%</td></tr><tr><td>10/24/25</td><td>34,115</td><td>32,668</td><td>4.4%</td><td>4.6%</td></tr><tr><td>10/25/25</td><td>30,394</td><td>28,932</td><td>5.1%</td><td>4.6%</td></tr><tr><td>10/26/25</td><td>30,019</td><td>28,592</td><td>5.0%</td><td>4.4%</td></tr><tr><td>10/27/25</td><td>30,522</td><td>29,199</td><td>4.5%</td><td>4.4%</td></tr><tr><td>10/28/25</td><td>28,770</td><td>27,265</td><td>5.5%</td><td>4.6%</td></tr><tr><td>10/29/25</td><td>29,719</td><td>28,141</td><td>5.6%</td><td>4.6%</td></tr><tr><td>10/30/25</td><td>30,595</td><td>28,849</td><td>6.1%</td><td>5.2%</td></tr><tr><td>10/31/25</td><td>31,402</td><td>28,541</td><td>10.0%</td><td>6.0%</td></tr><tr><td>11/1/25</td><td>27,109</td><td>25,600</td><td>5.9%</td><td>6.1%</td></tr><tr><td>11/2/25</td><td>29,317</td><td>28,463</td><td>3.0%</td><td>5.8%</td></tr><tr><td>11/3/25</td><td>30,145</td><td>28,296</td><td>6.5%</td><td>6.1%</td></tr><tr><td>11/4/25</td><td>26,806</td><td>25,047</td><td>7.0%</td><td>6.3%</td></tr><tr><td>11/5/25</td><td>27,094</td><td>25,364</td><td>6.8%</td><td>6.5%</td></tr><tr><td>11/6/25</td><td>28,742</td><td>27,006</td><td>6.4%</td><td>6.5%</td></tr><tr><td>11/7/25</td><td>30,005</td><td>28,568</td><td>5.0%</td><td>5.8%</td></tr><tr><td>11/8/25</td><td>25,066</td><td>23,501</td><td>6.7%</td><td>5.9%</td></tr><tr><td>11/9/25</td><td>27,565</td><td>25,991</td><td>6.1%</td><td>6.3%</td></tr><tr><td>11/10/25</td><td>28,356</td><td>26,963</td><td>5.2%</td><td>6.1%</td></tr><tr><td>11/11/25</td><td>24,974</td><td>24,301</td><td>2.8%</td><td>5.6%</td></tr><tr><td>11/12/25</td><td>26,092</td><td>24,699</td><td>5.6%</td><td>5.4%</td></tr><tr><td>11/13/25</td><td>28,108</td><td>26,635</td><td>5.5%</td><td>5.3%</td></tr><tr><td>11/14/25</td><td>29,405</td><td>28,471</td><td>3.3%</td><td>5.0%</td></tr><tr><td>11/15/25</td><td>24,366</td><td>23,029</td><td>5.8%</td><td>4.9%</td></tr><tr><td>11/16/25</td><td>27,026</td><td>25,795</td><td>4.8%</td><td>4.7%</td></tr><tr><td>11/17/25</td><td>28,371</td><td>27,155</td><td>4.5%</td><td>4.6%</td></tr><tr><td>11/18/25</td><td>25,028</td><td>23,618</td><td>6.0%</td><td>5.0%</td></tr><tr><td>11/19/25</td><td>25,330</td><td>24,316</td><td>4.2%</td><td>4.8%</td></tr><tr><td>11/20/25</td><td>27,560</td><td>25,402</td><td>8.5%</td><td>5.2%</td></tr><tr><td>11/21/25</td><td>29,057</td><td>27,406</td><td>6.0%</td><td>5.7%</td></tr><tr><td>11/22/25</td><td>23,947</td><td>22,583</td><td>6.0%</td><td>5.7%</td></tr><tr><td>11/23/25</td><td>26,713</td><td>25,112</td><td>6.4%</td><td>5.9%</td></tr><tr><td>11/24/25</td><td>28,006</td><td>26,905</td><td>4.1%</td><td>5.9%</td></tr><tr><td>11/25/25</td><td>24,621</td><td>23,993</td><td>2.6%</td><td>5.4%</td></tr><tr><td>11/26/25</td><td>24,695</td><td>24,408</td><td>1.2%</td><td>5.0%</td></tr><tr><td>11/27/25</td><td>27,438</td><td>26,090</td><td>5.2%</td><td>4.5%</td></tr><tr><td>11/28/25</td><td>28,642</td><td>27,382</td><td>4.6%</td><td>4.3%</td></tr><tr><td>11/29/25</td><td>23,821</td><td>22,624</td><td>5.3%</td><td>4.2%</td></tr><tr><td>11/30/25</td><td>26,609</td><td>25,432</td><td>4.6%</td><td>4.0%</td></tr><tr><td>12/1/25</td><td>28,269</td><td>26,828</td><td>5.4%</td><td>4.2%</td></tr><tr><td>12/2/25</td><td>24,912</td><td>23,999</td><td>3.8%</td><td>4.3%</td></tr><tr><td>12/3/25</td><td>25,324</td><td>24,629</td><td>2.8%</td><td>4.5%</td></tr><tr><td>12/4/25</td><td>27,692</td><td>25,949</td><td>6.7%</td><td>4.8%</td></tr><tr><td>12/5/25</td><td>29,162</td><td>27,229</td><td>7.1%</td><td>5.1%</td></tr><tr><td>12/6/25</td><td>24,084</td><td>21,682</td><td>11.1%</td><td>5.9%</td></tr><tr><td>12/7/25</td><td>26,561</td><td>25,113</td><td>5.8%</td><td>6.0%</td></tr><tr><td>12/8/25</td><td>28,941</td><td>27,122</td><td>6.7%</td><td>6.2%</td></tr><tr><td>12/9/25</td><td>25,499</td><td>24,264</td><td>5.1%</td><td>6.4%</td></tr><tr><td>12/10/25</td><td>26,531</td><td>25,082</td><td>5.8%</td><td>6.8%</td></tr><tr><td>12/11/25</td><td>27,749</td><td>26,660</td><td>4.1%</td><td>6.4%</td></tr><tr><td>12/12/25</td><td>29,673</td><td>28,431</td><td>4.4%</td><td>6.0%</td></tr><tr><td>12/13/25</td><td>24,535</td><td>23,764</td><td>3.2%</td><td>5.0%</td></tr><tr><td>12/14/25</td><td>27,317</td><td>25,781</td><td>6.0%</td><td>5.0%</td></tr><tr><td>12/15/25</td><td>29,027</td><td>27,517</td><td>5.5%</td><td>4.9%</td></tr><tr><td>12/16/25</td><td>25,921</td><td>25,001</td><td>3.7%</td><td>4.7%</td></tr><tr><td>12/17/25</td><td>26,795</td><td>25,907</td><td>3.4%</td><td>4.3%</td></tr><tr><td>12/18/25</td><td>29,576</td><td>28,231</td><td>4.8%</td><td>4.4%</td></tr><tr><td>12/19/25</td><td>30,813</td><td>29,609</td><td>4.1%</td><td>4.4%</td></tr><tr><td>12/20/25</td><td>27,156</td><td>25,790</td><td>5.3%</td><td>4.7%</td></tr><tr><td>12/21/25</td><td>28,311</td><td>26,518</td><td>6.8%</td><td>4.8%</td></tr><tr><td>12/22/25</td><td>29,074</td><td>26,874</td><td>8.2%</td><td>5.2%</td></tr><tr><td>12/23/25</td><td>27,087</td><td>20,050</td><td>35.1%</td><td>8.7%</td></tr><tr><td>12/24/25</td><td>21,899</td><td>15,599</td><td>40.4%</td><td>12.3%</td></tr><tr><td>12/25/25</td><td>17,396</td><td>24,010</td><td>-27.5%</td><td>7.9%</td></tr><tr><td>12/26/25</td><td>26,359</td><td>26,692</td><td>-1.2%</td><td>7.1%</td></tr><tr><td>12/27/25</td><td>26,457</td><td>24,626</td><td>7.4%</td><td>7.4%</td></tr><tr><td>12/28/25</td><td>27,684</td><td>25,687</td><td>7.8%</td><td>7.6%</td></tr><tr><td>12/29/25</td><td>27,888</td><td>26,001</td><td>7.3%</td><td>7.4%</td></tr><tr><td>12/30/25</td><td>26,691</td><td>20,884</td><td>27.8%</td><td>6.7%</td></tr><tr><td>12/31/25</td><td>22,403</td><td>21,099</td><td>6.2%</td><td>3.5%</td></tr><tr><td>1/1/26</td><td>22,950</td><td>26,221</td><td>-12.5%</td><td>5.4%</td></tr><tr><td>1/2/26</td><td>27,810</td><td>27,382</td><td>1.6%</td><td>5.8%</td></tr><tr><td>1/3/26</td><td>26,033</td><td>25,140</td><td>3.6%</td><td>5.2%</td></tr><tr><td>1/4/26</td><td>27,361</td><td>25,845</td><td>5.9%</td><td>5.0%</td></tr><tr><td>1/5/26</td><td>26,671</td><td>26,255</td><td>1.6%</td><td>4.1%</td></tr><tr><td>1/6/26</td><td>23,797</td><td>23,821</td><td>-0.1%</td><td>0.7%</td></tr><tr><td>1/7/26</td><td>22,805</td><td>22,687</td><td>0.5%</td><td>0.0%</td></tr><tr><td>1/8/26</td><td>24,710</td><td>23,718</td><td>4.2%</td><td>2.5%</td></tr><tr><td>1/9/26</td><td>25,578</td><td>25,841</td><td>-1.0%</td><td>2.1%</td></tr><tr><td>1/10/26</td><td>22,888</td><td>22,060</td><td>3.8%</td><td>2.1%</td></tr><tr><td>1/11/26</td><td>25,413</td><td>24,298</td><td>4.6%</td><td>1.9%</td></tr><tr><td>1/12/26</td><td>25,215</td><td>24,901</td><td>1.3%</td><td>1.8%</td></tr><tr><td>1/13/26</td><td>22,358</td><td>21,892</td><td>2.1%</td><td>2.2%</td></tr><tr><td>1/14/26</td><td>23,001</td><td>21,707</td><td>6.0%</td><td>2.9%</td></tr><tr><td>1/15/26</td><td>25,169</td><td>23,893</td><td>5.3%</td><td>3.1%</td></tr><tr><td>1/16/26</td><td>27,063</td><td>25,815</td><td>4.8%</td><td>4.0%</td></tr><tr><td>1/17/26</td><td>22,571</td><td>21,792</td><td>3.6%</td><td>4.0%</td></tr><tr><td>1/18/26</td><td>25,048</td><td>24,131</td><td>3.8%</td><td>3.8%</td></tr><tr><td>1/19/26</td><td>26,151</td><td>25,189</td><td>3.8%</td><td>4.2%</td></tr></tbody></table></div></div></div><div aria-hidden="true" style="display: none; position: absolute; top: 460px; left: 1872.4px; white-space: nowrap; font-family: Arial; font-size: 17px; font-weight: bold;">4.6%</div><div></div></div></div>
+			</td>
+		</tr>
+		<tr>
+			<td colspan="2"><div id="MyGeoEntityChart_div"><div style="position: relative;"><div dir="ltr" style="position: relative; width: 1862px; height: 450px;"><div aria-label="A chart." style="position: absolute; left: 0px; top: 0px; width: 100%; height: 100%;"><svg width="1862.3999999999999" height="450" aria-label="A chart." style="overflow: hidden;"><defs id="_ABSTRACT_RENDERER_ID_6"><clipPath id="_ABSTRACT_RENDERER_ID_7"><rect x="80" y="40" width="1676" height="225"></rect></clipPath></defs><rect x="0" y="0" width="1862.3999999999999" height="450" stroke="none" stroke-width="0" fill="#ffffff"></rect><g><text text-anchor="start" x="80" y="25.95" font-family="Arial" font-size="17" font-weight="bold" stroke="none" stroke-width="0" fill="#000000">Flights - Mon Jan 19 2026 (All flights)</text><rect x="80" y="11.5" width="1676" height="17" stroke="none" stroke-width="0" fill-opacity="0" fill="#ffffff"></rect></g><g><rect x="80" y="40" width="1676" height="225" stroke="none" stroke-width="0" fill-opacity="0" fill="#ffffff"></rect><g clip-path="url(https://www.eurocontrol.int/Economics/DailyTrafficVariation-States.html#_ABSTRACT_RENDERER_ID_7)"><g><rect x="80" y="264" width="1676" height="1" stroke="none" stroke-width="0" fill="#cccccc"></rect><rect x="80" y="219" width="1676" height="1" stroke="none" stroke-width="0" fill="#cccccc"></rect><rect x="80" y="174" width="1676" height="1" stroke="none" stroke-width="0" fill="#cccccc"></rect><rect x="80" y="130" width="1676" height="1" stroke="none" stroke-width="0" fill="#cccccc"></rect><rect x="80" y="85" width="1676" height="1" stroke="none" stroke-width="0" fill="#cccccc"></rect><rect x="80" y="40" width="1676" height="1" stroke="none" stroke-width="0" fill="#cccccc"></rect><rect x="80" y="242" width="1676" height="1" stroke="none" stroke-width="0" fill="#ebebeb"></rect><rect x="80" y="197" width="1676" height="1" stroke="none" stroke-width="0" fill="#ebebeb"></rect><rect x="80" y="152" width="1676" height="1" stroke="none" stroke-width="0" fill="#ebebeb"></rect><rect x="80" y="107" width="1676" height="1" stroke="none" stroke-width="0" fill="#ebebeb"></rect><rect x="80" y="62" width="1676" height="1" stroke="none" stroke-width="0" fill="#ebebeb"></rect></g><g><rect x="88" y="58" width="25" height="206" stroke="none" stroke-width="0" fill="#00008b"></rect><rect x="128" y="84" width="25" height="180" stroke="none" stroke-width="0" fill="#00008b"></rect><rect x="168" y="86" width="25" height="178" stroke="none" stroke-width="0" fill="#00008b"></rect><rect x="208" y="108" width="24" height="156" stroke="none" stroke-width="0" fill="#00008b"></rect><rect x="248" y="121" width="24" height="143" stroke="none" stroke-width="0" fill="#00008b"></rect><rect x="288" y="145" width="24" height="119" stroke="none" stroke-width="0" fill="#00008b"></rect><rect x="327" y="201" width="25" height="63" stroke="none" stroke-width="0" fill="#00008b"></rect><rect x="367" y="205" width="25" height="59" stroke="none" stroke-width="0" fill="#00008b"></rect><rect x="407" y="207" width="25" height="57" stroke="none" stroke-width="0" fill="#00008b"></rect><rect x="447" y="208" width="25" height="56" stroke="none" stroke-width="0" fill="#00008b"></rect><rect x="487" y="220" width="25" height="44" stroke="none" stroke-width="0" fill="#00008b"></rect><rect x="527" y="228" width="24" height="36" stroke="none" stroke-width="0" fill="#00008b"></rect><rect x="567" y="228" width="24" height="36" stroke="none" stroke-width="0" fill="#00008b"></rect><rect x="607" y="230" width="24" height="34" stroke="none" stroke-width="0" fill="#00008b"></rect><rect x="646" y="230" width="25" height="34" stroke="none" stroke-width="0" fill="#00008b"></rect><rect x="686" y="230" width="25" height="34" stroke="none" stroke-width="0" fill="#00008b"></rect><rect x="726" y="230" width="25" height="34" stroke="none" stroke-width="0" fill="#00008b"></rect><rect x="766" y="234" width="25" height="30" stroke="none" stroke-width="0" fill="#00008b"></rect><rect x="806" y="241" width="25" height="23" stroke="none" stroke-width="0" fill="#00008b"></rect><rect x="846" y="243" width="25" height="21" stroke="none" stroke-width="0" fill="#00008b"></rect><rect x="886" y="246" width="24" height="18" stroke="none" stroke-width="0" fill="#00008b"></rect><rect x="926" y="248" width="24" height="16" stroke="none" stroke-width="0" fill="#00008b"></rect><rect x="965" y="249" width="25" height="15" stroke="none" stroke-width="0" fill="#00008b"></rect><rect x="1005" y="253" width="25" height="11" stroke="none" stroke-width="0" fill="#00008b"></rect><rect x="1045" y="255" width="25" height="9" stroke="none" stroke-width="0" fill="#00008b"></rect><rect x="1085" y="256" width="25" height="8" stroke="none" stroke-width="0" fill="#00008b"></rect><rect x="1125" y="258" width="25" height="6" stroke="none" stroke-width="0" fill="#00008b"></rect><rect x="1165" y="258" width="25" height="6" stroke="none" stroke-width="0" fill="#00008b"></rect><rect x="1205" y="258" width="24" height="6" stroke="none" stroke-width="0" fill="#00008b"></rect><rect x="1245" y="258" width="24" height="6" stroke="none" stroke-width="0" fill="#00008b"></rect><rect x="1285" y="258" width="24" height="6" stroke="none" stroke-width="0" fill="#00008b"></rect><rect x="1324" y="258" width="25" height="6" stroke="none" stroke-width="0" fill="#00008b"></rect><rect x="1364" y="258" width="25" height="6" stroke="none" stroke-width="0" fill="#00008b"></rect><rect x="1404" y="258" width="25" height="6" stroke="none" stroke-width="0" fill="#00008b"></rect><rect x="1444" y="260" width="25" height="4" stroke="none" stroke-width="0" fill="#00008b"></rect><rect x="1484" y="260.916" width="25" height="3.584000000000003" stroke="none" stroke-width="0" fill="#00008b"></rect><rect x="1524" y="261" width="24" height="3" stroke="none" stroke-width="0" fill="#00008b"></rect><rect x="1564" y="261" width="24" height="3" stroke="none" stroke-width="0" fill="#00008b"></rect><rect x="1604" y="261.95536000000004" width="24" height="2.5446399999999585" stroke="none" stroke-width="0" fill="#00008b"></rect><rect x="1643" y="262" width="25" height="2" stroke="none" stroke-width="0" fill="#00008b"></rect><rect x="1683" y="262.56464" width="25" height="1.9353600000000029" stroke="none" stroke-width="0" fill="#00008b"></rect><rect x="1723" y="264" width="25" height="0.5" stroke="none" stroke-width="0" fill="#00008b"></rect></g><g><rect x="80" y="264" width="1676" height="1" stroke="none" stroke-width="0" fill="#333333"></rect></g></g><g></g><g><g><text text-anchor="end" x="105.3404761904762" y="281" font-family="Arial" font-size="14" transform="rotate(-90 105.3404761904762 281)" stroke="none" stroke-width="0" fill="#222222">United Kingdom</text></g><g><text text-anchor="end" x="145.22142857142856" y="281" font-family="Arial" font-size="14" transform="rotate(-90 145.22142857142856 281)" stroke="none" stroke-width="0" fill="#222222">Spain</text></g><g><text text-anchor="end" x="185.10238095238097" y="281" font-family="Arial" font-size="14" transform="rotate(-90 185.10238095238097 281)" stroke="none" stroke-width="0" fill="#222222">Germany</text></g><g><text text-anchor="end" x="224.98333333333332" y="281" font-family="Arial" font-size="14" transform="rotate(-90 224.98333333333332 281)" stroke="none" stroke-width="0" fill="#222222">France</text></g><g><text text-anchor="end" x="264.8642857142857" y="281" font-family="Arial" font-size="14" transform="rotate(-90 264.8642857142857 281)" stroke="none" stroke-width="0" fill="#222222">Italy</text></g><g><text text-anchor="end" x="304.74523809523805" y="281" font-family="Arial" font-size="14" transform="rotate(-90 304.74523809523805 281)" stroke="none" stroke-width="0" fill="#222222">Türkiye</text></g><g><text text-anchor="end" x="344.62619047619046" y="281" font-family="Arial" font-size="14" transform="rotate(-90 344.62619047619046 281)" stroke="none" stroke-width="0" fill="#222222">Netherlands</text></g><g><text text-anchor="end" x="384.5071428571428" y="281" font-family="Arial" font-size="14" transform="rotate(-90 384.5071428571428 281)" stroke="none" stroke-width="0" fill="#222222">Switzerland</text></g><g><text text-anchor="end" x="424.3880952380952" y="281" font-family="Arial" font-size="14" transform="rotate(-90 424.3880952380952 281)" stroke="none" stroke-width="0" fill="#222222">Norway</text></g><g><text text-anchor="end" x="464.26904761904757" y="281" font-family="Arial" font-size="14" transform="rotate(-90 464.26904761904757 281)" stroke="none" stroke-width="0" fill="#222222">Poland</text></g><g><text text-anchor="end" x="504.15" y="281" font-family="Arial" font-size="14" transform="rotate(-90 504.15 281)" stroke="none" stroke-width="0" fill="#222222">Portugal</text></g><g><text text-anchor="end" x="544.0309523809523" y="281" font-family="Arial" font-size="14" transform="rotate(-90 544.0309523809523 281)" stroke="none" stroke-width="0" fill="#222222">Denmark</text></g><g><text text-anchor="end" x="583.9119047619048" y="281" font-family="Arial" font-size="14" transform="rotate(-90 583.9119047619048 281)" stroke="none" stroke-width="0" fill="#222222">Belgium</text></g><g><text text-anchor="end" x="623.7928571428571" y="281" font-family="Arial" font-size="14" transform="rotate(-90 623.7928571428571 281)" stroke="none" stroke-width="0" fill="#222222">Sweden</text></g><g><text text-anchor="end" x="663.6738095238095" y="281" font-family="Arial" font-size="14" transform="rotate(-90 663.6738095238095 281)" stroke="none" stroke-width="0" fill="#222222">Morocco</text></g><g><text text-anchor="end" x="703.5547619047619" y="281" font-family="Arial" font-size="14" transform="rotate(-90 703.5547619047619 281)" stroke="none" stroke-width="0" fill="#222222">Greece</text></g><g><text text-anchor="end" x="743.4357142857142" y="281" font-family="Arial" font-size="14" transform="rotate(-90 743.4357142857142 281)" stroke="none" stroke-width="0" fill="#222222">Ireland</text></g><g><text text-anchor="end" x="783.3166666666666" y="281" font-family="Arial" font-size="14" transform="rotate(-90 783.3166666666666 281)" stroke="none" stroke-width="0" fill="#222222">Austria</text></g><g><text text-anchor="end" x="823.197619047619" y="281" font-family="Arial" font-size="14" transform="rotate(-90 823.197619047619 281)" stroke="none" stroke-width="0" fill="#222222">Romania</text></g><g><text text-anchor="end" x="863.0785714285714" y="281" font-family="Arial" font-size="14" transform="rotate(-90 863.0785714285714 281)" stroke="none" stroke-width="0" fill="#222222">Finland</text></g><g><text text-anchor="end" x="902.9595238095237" y="281" font-family="Arial" font-size="14" transform="rotate(-90 902.9595238095237 281)" stroke="none" stroke-width="0" fill="#222222">Israel</text></g><g><text text-anchor="end" x="942.8404761904761" y="281" font-family="Arial" font-size="14" transform="rotate(-90 942.8404761904761 281)" stroke="none" stroke-width="0" fill="#222222">Hungary</text></g><g><text text-anchor="end" x="982.7214285714285" y="281" font-family="Arial" font-size="14" transform="rotate(-90 982.7214285714285 281)" stroke="none" stroke-width="0" fill="#222222">Czech Republic</text></g><g><text text-anchor="end" x="1022.6023809523809" y="281" font-family="Arial" font-size="14" transform="rotate(-90 1022.6023809523809 281)" stroke="none" stroke-width="0" fill="#222222">Serbia &amp; Montenegro</text></g><g><text text-anchor="end" x="1062.4833333333333" y="281" font-family="Arial" font-size="14" transform="rotate(-90 1062.4833333333333 281)" stroke="none" stroke-width="0" fill="#222222">Bulgaria</text></g><g><text text-anchor="end" x="1102.3642857142859" y="281" font-family="Arial" font-size="14" transform="rotate(-90 1102.3642857142859 281)" stroke="none" stroke-width="0" fill="#222222">Cyprus</text></g><g><text text-anchor="end" x="1142.2452380952382" y="281" font-family="Arial" font-size="14" transform="rotate(-90 1142.2452380952382 281)" stroke="none" stroke-width="0" fill="#222222">Luxembourg</text></g><g><text text-anchor="end" x="1182.1261904761905" y="281" font-family="Arial" font-size="14" transform="rotate(-90 1182.1261904761905 281)" stroke="none" stroke-width="0" fill="#222222">Malta</text></g><g><text text-anchor="end" x="1222.007142857143" y="281" font-family="Arial" font-size="14" transform="rotate(-90 1222.007142857143 281)" stroke="none" stroke-width="0" fill="#222222">Croatia</text></g><g><text text-anchor="end" x="1261.8880952380953" y="281" font-family="Arial" font-size="14" transform="rotate(-90 1261.8880952380953 281)" stroke="none" stroke-width="0" fill="#222222">Georgia</text></g><g><text text-anchor="end" x="1301.7690476190476" y="281" font-family="Arial" font-size="14" transform="rotate(-90 1301.7690476190476 281)" stroke="none" stroke-width="0" fill="#222222">Lithuania</text></g><g><text text-anchor="end" x="1341.65" y="281" font-family="Arial" font-size="14" transform="rotate(-90 1341.65 281)" stroke="none" stroke-width="0" fill="#222222">Albania</text></g><g><text text-anchor="end" x="1381.5309523809524" y="281" font-family="Arial" font-size="14" transform="rotate(-90 1381.5309523809524 281)" stroke="none" stroke-width="0" fill="#222222">Iceland</text></g><g><text text-anchor="end" x="1421.411904761905" y="281" font-family="Arial" font-size="14" transform="rotate(-90 1421.411904761905 281)" stroke="none" stroke-width="0" fill="#222222">Latvia</text></g><g><text text-anchor="end" x="1461.2928571428572" y="281" font-family="Arial" font-size="14" transform="rotate(-90 1461.2928571428572 281)" stroke="none" stroke-width="0" fill="#222222">Moldova</text></g><g><text text-anchor="end" x="1501.1738095238095" y="281" font-family="Arial" font-size="14" transform="rotate(-90 1501.1738095238095 281)" stroke="none" stroke-width="0" fill="#222222">Estonia</text></g><g><text text-anchor="end" x="1541.054761904762" y="281" font-family="Arial" font-size="14" transform="rotate(-90 1541.054761904762 281)" stroke="none" stroke-width="0" fill="#222222">Armenia</text></g><g><text text-anchor="end" x="1580.9357142857143" y="281" font-family="Arial" font-size="14" transform="rotate(-90 1580.9357142857143 281)" stroke="none" stroke-width="0" fill="#222222">Slovakia</text></g><g><text text-anchor="end" x="1620.8166666666666" y="281" font-family="Arial" font-size="14" transform="rotate(-90 1620.8166666666666 281)" stroke="none" stroke-width="0" fill="#222222">Bosnia-Herzegovina</text></g><g><text text-anchor="end" x="1660.6976190476191" y="281" font-family="Arial" font-size="14" transform="rotate(-90 1660.6976190476191 281)" stroke="none" stroke-width="0" fill="#222222">North Macedonia</text></g><g><text text-anchor="end" x="1700.5785714285714" y="281" font-family="Arial" font-size="14" transform="rotate(-90 1700.5785714285714 281)" stroke="none" stroke-width="0" fill="#222222">Slovenia</text></g><g><text text-anchor="end" x="1740.459523809524" y="281" font-family="Arial" font-size="14" transform="rotate(-90 1740.459523809524 281)" stroke="none" stroke-width="0" fill="#222222">Ukraine</text></g><g><text text-anchor="end" x="63" y="270.45" font-family="Arial" font-size="17" stroke="none" stroke-width="0" fill="#444444">0</text></g><g><text text-anchor="end" x="63" y="225.64999999999998" font-family="Arial" font-size="17" stroke="none" stroke-width="0" fill="#444444">1,000</text></g><g><text text-anchor="end" x="63" y="180.85" font-family="Arial" font-size="17" stroke="none" stroke-width="0" fill="#444444">2,000</text></g><g><text text-anchor="end" x="63" y="136.04999999999998" font-family="Arial" font-size="17" stroke="none" stroke-width="0" fill="#444444">3,000</text></g><g><text text-anchor="end" x="63" y="91.25" font-family="Arial" font-size="17" stroke="none" stroke-width="0" fill="#444444">4,000</text></g><g><text text-anchor="end" x="63" y="46.45" font-family="Arial" font-size="17" stroke="none" stroke-width="0" fill="#444444">5,000</text></g></g></g><g></g></svg><div aria-label="A tabular representation of the data in the chart." style="position: absolute; left: -10000px; top: auto; width: 1px; height: 1px; overflow: hidden;"><table><thead><tr><th>Entity</th><th>Flights</th></tr></thead><tbody><tr><td>United Kingdom</td><td>4,614</td></tr><tr><td>Spain</td><td>4,031</td></tr><tr><td>Germany</td><td>3,997</td></tr><tr><td>France</td><td>3,500</td></tr><tr><td>Italy</td><td>3,219</td></tr><tr><td>Türkiye</td><td>2,682</td></tr><tr><td>Netherlands</td><td>1,425</td></tr><tr><td>Switzerland</td><td>1,343</td></tr><tr><td>Norway</td><td>1,291</td></tr><tr><td>Poland</td><td>1,273</td></tr><tr><td>Portugal</td><td>994</td></tr><tr><td>Denmark</td><td>826</td></tr><tr><td>Belgium</td><td>816</td></tr><tr><td>Sweden</td><td>791</td></tr><tr><td>Morocco</td><td>783</td></tr><tr><td>Greece</td><td>782</td></tr><tr><td>Ireland</td><td>776</td></tr><tr><td>Austria</td><td>686</td></tr><tr><td>Romania</td><td>539</td></tr><tr><td>Finland</td><td>483</td></tr><tr><td>Israel</td><td>434</td></tr><tr><td>Hungary</td><td>378</td></tr><tr><td>Czech Republic</td><td>352</td></tr><tr><td>Serbia &amp; Montenegro</td><td>267</td></tr><tr><td>Bulgaria</td><td>216</td></tr><tr><td>Cyprus</td><td>196</td></tr><tr><td>Luxembourg</td><td>166</td></tr><tr><td>Malta</td><td>162</td></tr><tr><td>Croatia</td><td>159</td></tr><tr><td>Georgia</td><td>157</td></tr><tr><td>Lithuania</td><td>152</td></tr><tr><td>Albania</td><td>149</td></tr><tr><td>Iceland</td><td>147</td></tr><tr><td>Latvia</td><td>146</td></tr><tr><td>Moldova</td><td>105</td></tr><tr><td>Estonia</td><td>100</td></tr><tr><td>Armenia</td><td>92</td></tr><tr><td>Slovakia</td><td>91</td></tr><tr><td>Bosnia-Herzegovina</td><td>71</td></tr><tr><td>North Macedonia</td><td>63</td></tr><tr><td>Slovenia</td><td>54</td></tr><tr><td>Ukraine</td><td>0</td></tr></tbody></table></div></div></div><div aria-hidden="true" style="display: none; position: absolute; top: 460px; left: 1872.4px; white-space: nowrap; font-family: Arial; font-size: 17px; font-weight: bold;">Flights - Mon Jan 19 2026 (All flights)</div><div></div></div></div></td>
+		</tr>
+		<tr>
+			<td>
+				<h3 style="text-align:center">Breakdown per ACCs<sup>*</sup></h3>
+				<div id="MyGeoACCChart_div"><div style="position: relative;"><div dir="ltr" style="position: relative; width: 857px; height: 450px;"><div aria-label="A chart." style="position: absolute; left: 0px; top: 0px; width: 100%; height: 100%;"><svg width="856.704" height="450" aria-label="A chart." style="overflow: hidden;"><defs id="_ABSTRACT_RENDERER_ID_0"><clipPath id="_ABSTRACT_RENDERER_ID_1"><rect x="80" y="40" width="771" height="225"></rect></clipPath></defs><rect x="0" y="0" width="856.704" height="450" stroke="none" stroke-width="0" fill="#ffffff"></rect><g><text text-anchor="start" x="80" y="24.9" font-family="Arial" font-size="14" font-weight="bold" stroke="none" stroke-width="0" fill="#000000">Flights - Mon Jan 19 2026</text><rect x="80" y="13" width="771" height="14" stroke="none" stroke-width="0" fill-opacity="0" fill="#ffffff"></rect></g><g><rect x="80" y="40" width="771" height="225" stroke="none" stroke-width="0" fill-opacity="0" fill="#ffffff"></rect><g clip-path="url(https://www.eurocontrol.int/Economics/DailyTrafficVariation-States.html#_ABSTRACT_RENDERER_ID_1)"><g><rect x="80" y="264" width="771" height="1" stroke="none" stroke-width="0" fill="#cccccc"></rect><rect x="80" y="219" width="771" height="1" stroke="none" stroke-width="0" fill="#cccccc"></rect><rect x="80" y="174" width="771" height="1" stroke="none" stroke-width="0" fill="#cccccc"></rect><rect x="80" y="130" width="771" height="1" stroke="none" stroke-width="0" fill="#cccccc"></rect><rect x="80" y="85" width="771" height="1" stroke="none" stroke-width="0" fill="#cccccc"></rect><rect x="80" y="40" width="771" height="1" stroke="none" stroke-width="0" fill="#cccccc"></rect><rect x="80" y="242" width="771" height="1" stroke="none" stroke-width="0" fill="#ebebeb"></rect><rect x="80" y="197" width="771" height="1" stroke="none" stroke-width="0" fill="#ebebeb"></rect><rect x="80" y="152" width="771" height="1" stroke="none" stroke-width="0" fill="#ebebeb"></rect><rect x="80" y="107" width="771" height="1" stroke="none" stroke-width="0" fill="#ebebeb"></rect><rect x="80" y="62" width="771" height="1" stroke="none" stroke-width="0" fill="#ebebeb"></rect></g><g><rect x="88" y="56" width="24" height="208" stroke="none" stroke-width="0" fill="#00008b"></rect><rect x="126" y="65" width="24" height="199" stroke="none" stroke-width="0" fill="#00008b"></rect><rect x="165" y="70" width="24" height="194" stroke="none" stroke-width="0" fill="#00008b"></rect><rect x="203" y="96" width="24" height="168" stroke="none" stroke-width="0" fill="#00008b"></rect><rect x="242" y="125" width="24" height="139" stroke="none" stroke-width="0" fill="#00008b"></rect><rect x="280" y="126" width="24" height="138" stroke="none" stroke-width="0" fill="#00008b"></rect><rect x="319" y="143" width="24" height="121" stroke="none" stroke-width="0" fill="#00008b"></rect><rect x="357" y="144" width="24" height="120" stroke="none" stroke-width="0" fill="#00008b"></rect><rect x="396" y="145" width="24" height="119" stroke="none" stroke-width="0" fill="#00008b"></rect><rect x="434" y="150" width="24" height="114" stroke="none" stroke-width="0" fill="#00008b"></rect><rect x="473" y="246" width="24" height="18" stroke="none" stroke-width="0" fill="#00008b"></rect><rect x="511" y="246" width="24" height="18" stroke="none" stroke-width="0" fill="#00008b"></rect><rect x="550" y="247" width="24" height="17" stroke="none" stroke-width="0" fill="#00008b"></rect><rect x="588" y="248" width="24" height="16" stroke="none" stroke-width="0" fill="#00008b"></rect><rect x="627" y="249" width="24" height="15" stroke="none" stroke-width="0" fill="#00008b"></rect><rect x="665" y="261" width="24" height="3" stroke="none" stroke-width="0" fill="#00008b"></rect><rect x="704" y="264" width="24" height="0.5" stroke="none" stroke-width="0" fill="#00008b"></rect><rect x="742" y="264" width="24" height="0.5" stroke="none" stroke-width="0" fill="#00008b"></rect><rect x="781" y="264" width="24" height="0.5" stroke="none" stroke-width="0" fill="#00008b"></rect><rect x="819" y="264" width="24" height="0.5" stroke="none" stroke-width="0" fill="#00008b"></rect></g><g><rect x="80" y="264" width="771" height="1" stroke="none" stroke-width="0" fill="#333333"></rect></g></g><g></g><g><g><text text-anchor="end" x="104.65" y="281" font-family="Arial" font-size="14" transform="rotate(-90 104.65 281)" stroke="none" stroke-width="0" fill="#222222">LONDON ACC</text></g><g><text text-anchor="end" x="143.15" y="281" font-family="Arial" font-size="14" transform="rotate(-90 143.15 281)" stroke="none" stroke-width="0" fill="#222222">KARLSRUHE ACC</text></g><g><text text-anchor="end" x="181.65" y="281" font-family="Arial" font-size="14" transform="rotate(-90 181.65 281)" stroke="none" stroke-width="0" fill="#222222">MAASTRICHT UAC</text></g><g><text text-anchor="end" x="220.15" y="281" font-family="Arial" font-size="14" transform="rotate(-90 220.15 281)" stroke="none" stroke-width="0" fill="#222222">ANKARA ACC</text></g><g><text text-anchor="end" x="258.65" y="281" font-family="Arial" font-size="14" transform="rotate(-90 258.65 281)" stroke="none" stroke-width="0" fill="#222222">MADRID ACC</text></g><g><text text-anchor="end" x="297.15" y="281" font-family="Arial" font-size="14" transform="rotate(-90 297.15 281)" stroke="none" stroke-width="0" fill="#222222">LONDON TMA TC</text></g><g><text text-anchor="end" x="335.65" y="281" font-family="Arial" font-size="14" transform="rotate(-90 335.65 281)" stroke="none" stroke-width="0" fill="#222222">PARIS ACC</text></g><g><text text-anchor="end" x="374.15" y="281" font-family="Arial" font-size="14" transform="rotate(-90 374.15 281)" stroke="none" stroke-width="0" fill="#222222">LANGEN ACC</text></g><g><text text-anchor="end" x="412.65" y="281" font-family="Arial" font-size="14" transform="rotate(-90 412.65 281)" stroke="none" stroke-width="0" fill="#222222">WIEN ACC</text></g><g><text text-anchor="end" x="451.15" y="281" font-family="Arial" font-size="14" transform="rotate(-90 451.15 281)" stroke="none" stroke-width="0" fill="#222222">MARSEILLE ACC</text></g><g><text text-anchor="end" x="489.65" y="281" font-family="Arial" font-size="14" transform="rotate(-90 489.65 281)" stroke="none" stroke-width="0" fill="#222222">VILNIUS ACC</text></g><g><text text-anchor="end" x="528.15" y="281" font-family="Arial" font-size="14" transform="rotate(-90 528.15 281)" stroke="none" stroke-width="0" fill="#222222">MALTA ACC</text></g><g><text text-anchor="end" x="566.65" y="281" font-family="Arial" font-size="14" transform="rotate(-90 566.65 281)" stroke="none" stroke-width="0" fill="#222222">PALMA ACC</text></g><g><text text-anchor="end" x="605.15" y="281" font-family="Arial" font-size="14" transform="rotate(-90 605.15 281)" stroke="none" stroke-width="0" fill="#222222">TALLIN ACC</text></g><g><text text-anchor="end" x="643.65" y="281" font-family="Arial" font-size="14" transform="rotate(-90 643.65 281)" stroke="none" stroke-width="0" fill="#222222">YEREVAN ACC</text></g><g><text text-anchor="end" x="682.15" y="281" font-family="Arial" font-size="14" transform="rotate(-90 682.15 281)" stroke="none" stroke-width="0" fill="#222222">CHISINAU ACC</text></g><g><text text-anchor="end" x="720.65" y="281" font-family="Arial" font-size="14" transform="rotate(-90 720.65 281)" stroke="none" stroke-width="0" fill="#222222">DNIPRO ACC</text></g><g><text text-anchor="end" x="759.15" y="281" font-family="Arial" font-size="14" transform="rotate(-90 759.15 281)" stroke="none" stroke-width="0" fill="#222222">KYIV ACC</text></g><g><text text-anchor="end" x="797.65" y="281" font-family="Arial" font-size="14" transform="rotate(-90 797.65 281)" stroke="none" stroke-width="0" fill="#222222">L'VIV ACC</text></g><g><text text-anchor="end" x="836.15" y="281" font-family="Arial" font-size="14" transform="rotate(-90 836.15 281)" stroke="none" stroke-width="0" fill="#222222">ODESA ACC</text></g><g><text text-anchor="end" x="66" y="269.4" font-family="Arial" font-size="14" stroke="none" stroke-width="0" fill="#444444">0</text></g><g><text text-anchor="end" x="66" y="224.6" font-family="Arial" font-size="14" stroke="none" stroke-width="0" fill="#444444">1,000</text></g><g><text text-anchor="end" x="66" y="179.8" font-family="Arial" font-size="14" stroke="none" stroke-width="0" fill="#444444">2,000</text></g><g><text text-anchor="end" x="66" y="135" font-family="Arial" font-size="14" stroke="none" stroke-width="0" fill="#444444">3,000</text></g><g><text text-anchor="end" x="66" y="90.2" font-family="Arial" font-size="14" stroke="none" stroke-width="0" fill="#444444">4,000</text></g><g><text text-anchor="end" x="66" y="45.4" font-family="Arial" font-size="14" stroke="none" stroke-width="0" fill="#444444">5,000</text></g></g></g><g></g></svg><div aria-label="A tabular representation of the data in the chart." style="position: absolute; left: -10000px; top: auto; width: 1px; height: 1px; overflow: hidden;"><table><thead><tr><th>Entity</th><th>Flights</th></tr></thead><tbody><tr><td>LONDON ACC</td><td>4,670</td></tr><tr><td>KARLSRUHE ACC</td><td>4,454</td></tr><tr><td>MAASTRICHT UAC</td><td>4,342</td></tr><tr><td>ANKARA ACC</td><td>3,783</td></tr><tr><td>MADRID ACC</td><td>3,126</td></tr><tr><td>LONDON TMA TC</td><td>3,109</td></tr><tr><td>PARIS ACC</td><td>2,733</td></tr><tr><td>LANGEN ACC</td><td>2,699</td></tr><tr><td>WIEN ACC</td><td>2,679</td></tr><tr><td>MARSEILLE ACC</td><td>2,572</td></tr><tr><td>VILNIUS ACC</td><td>435</td></tr><tr><td>MALTA ACC</td><td>421</td></tr><tr><td>PALMA ACC</td><td>391</td></tr><tr><td>TALLIN ACC</td><td>390</td></tr><tr><td>YEREVAN ACC</td><td>350</td></tr><tr><td>CHISINAU ACC</td><td>91</td></tr><tr><td>DNIPRO ACC</td><td>0</td></tr><tr><td>KYIV ACC</td><td>0</td></tr><tr><td>L'VIV ACC</td><td>0</td></tr><tr><td>ODESA ACC</td><td>0</td></tr></tbody></table></div></div></div><div aria-hidden="true" style="display: none; position: absolute; top: 460px; left: 866.704px; white-space: nowrap; font-family: Arial; font-size: 14px; font-weight: bold;">Flights - Mon Jan 19 2026</div><div></div></div></div>
+				<p><sup>*</sup>ACCs with the 10 highest or lowest variations for the "Total Network Manager Area".</p>		
+			</td>
+			<td>
+				<h3 style="text-align:center">Breakdown per main Airports<sup>*</sup></h3>
+				<div id="MyGeoAirportChart_div"><div style="position: relative;"><div dir="ltr" style="position: relative; width: 857px; height: 450px;"><div aria-label="A chart." style="position: absolute; left: 0px; top: 0px; width: 100%; height: 100%;"><svg width="856.704" height="450" aria-label="A chart." style="overflow: hidden;"><defs id="_ABSTRACT_RENDERER_ID_2"><clipPath id="_ABSTRACT_RENDERER_ID_3"><rect x="80" y="40" width="771" height="225"></rect></clipPath></defs><rect x="0" y="0" width="856.704" height="450" stroke="none" stroke-width="0" fill="#ffffff"></rect><g><text text-anchor="start" x="80" y="24.9" font-family="Arial" font-size="14" font-weight="bold" stroke="none" stroke-width="0" fill="#000000">Flights - Mon Jan 19 2026</text><rect x="80" y="13" width="771" height="14" stroke="none" stroke-width="0" fill-opacity="0" fill="#ffffff"></rect></g><g><rect x="80" y="40" width="771" height="225" stroke="none" stroke-width="0" fill-opacity="0" fill="#ffffff"></rect><g clip-path="url(https://www.eurocontrol.int/Economics/DailyTrafficVariation-States.html#_ABSTRACT_RENDERER_ID_3)"><g><rect x="80" y="264" width="771" height="1" stroke="none" stroke-width="0" fill="#cccccc"></rect><rect x="80" y="189" width="771" height="1" stroke="none" stroke-width="0" fill="#cccccc"></rect><rect x="80" y="115" width="771" height="1" stroke="none" stroke-width="0" fill="#cccccc"></rect><rect x="80" y="40" width="771" height="1" stroke="none" stroke-width="0" fill="#cccccc"></rect><rect x="80" y="227" width="771" height="1" stroke="none" stroke-width="0" fill="#ebebeb"></rect><rect x="80" y="152" width="771" height="1" stroke="none" stroke-width="0" fill="#ebebeb"></rect><rect x="80" y="77" width="771" height="1" stroke="none" stroke-width="0" fill="#ebebeb"></rect></g><g><rect x="88" y="53" width="24" height="211" stroke="none" stroke-width="0" fill="#00008b"></rect><rect x="126" y="77" width="24" height="187" stroke="none" stroke-width="0" fill="#00008b"></rect><rect x="165" y="88" width="24" height="176" stroke="none" stroke-width="0" fill="#00008b"></rect><rect x="203" y="90" width="24" height="174" stroke="none" stroke-width="0" fill="#00008b"></rect><rect x="242" y="94" width="24" height="170" stroke="none" stroke-width="0" fill="#00008b"></rect><rect x="280" y="112" width="24" height="152" stroke="none" stroke-width="0" fill="#00008b"></rect><rect x="319" y="136" width="24" height="128" stroke="none" stroke-width="0" fill="#00008b"></rect><rect x="357" y="146" width="24" height="118" stroke="none" stroke-width="0" fill="#00008b"></rect><rect x="396" y="152" width="24" height="112" stroke="none" stroke-width="0" fill="#00008b"></rect><rect x="434" y="156" width="24" height="108" stroke="none" stroke-width="0" fill="#00008b"></rect><rect x="473" y="254" width="24" height="10" stroke="none" stroke-width="0" fill="#00008b"></rect><rect x="511" y="255" width="24" height="9" stroke="none" stroke-width="0" fill="#00008b"></rect><rect x="550" y="256" width="24" height="8" stroke="none" stroke-width="0" fill="#00008b"></rect><rect x="588" y="258" width="24" height="6" stroke="none" stroke-width="0" fill="#00008b"></rect><rect x="627" y="258" width="24" height="6" stroke="none" stroke-width="0" fill="#00008b"></rect><rect x="665" y="259" width="24" height="5" stroke="none" stroke-width="0" fill="#00008b"></rect><rect x="704" y="259" width="24" height="5" stroke="none" stroke-width="0" fill="#00008b"></rect><rect x="742" y="259" width="24" height="5" stroke="none" stroke-width="0" fill="#00008b"></rect><rect x="781" y="260.916" width="24" height="3.584000000000003" stroke="none" stroke-width="0" fill="#00008b"></rect><rect x="819" y="264" width="24" height="0.5" stroke="none" stroke-width="0" fill="#00008b"></rect></g><g><rect x="80" y="264" width="771" height="1" stroke="none" stroke-width="0" fill="#333333"></rect></g></g><g></g><g><g><text text-anchor="end" x="104.65" y="281" font-family="Arial" font-size="14" transform="rotate(-90 104.65 281)" stroke="none" stroke-width="0" fill="#222222">Istanbul</text></g><g><text text-anchor="end" x="143.15" y="281" font-family="Arial" font-size="14" transform="rotate(-90 143.15 281)" stroke="none" stroke-width="0" fill="#222222">London Heathrow</text></g><g><text text-anchor="end" x="181.65" y="281" font-family="Arial" font-size="14" transform="rotate(-90 181.65 281)" stroke="none" stroke-width="0" fill="#222222">Amsterdam</text></g><g><text text-anchor="end" x="220.15" y="281" font-family="Arial" font-size="14" transform="rotate(-90 220.15 281)" stroke="none" stroke-width="0" fill="#222222">Madrid Barajas</text></g><g><text text-anchor="end" x="258.65" y="281" font-family="Arial" font-size="14" transform="rotate(-90 258.65 281)" stroke="none" stroke-width="0" fill="#222222">Paris Charles de Gaulle</text></g><g><text text-anchor="end" x="297.15" y="281" font-family="Arial" font-size="14" transform="rotate(-90 297.15 281)" stroke="none" stroke-width="0" fill="#222222">Frankfurt</text></g><g><text text-anchor="end" x="335.65" y="281" font-family="Arial" font-size="14" transform="rotate(-90 335.65 281)" stroke="none" stroke-width="0" fill="#222222">Barcelona</text></g><g><text text-anchor="end" x="374.15" y="281" font-family="Arial" font-size="14" transform="rotate(-90 374.15 281)" stroke="none" stroke-width="0" fill="#222222">Zurich</text></g><g><text text-anchor="end" x="412.65" y="281" font-family="Arial" font-size="14" transform="rotate(-90 412.65 281)" stroke="none" stroke-width="0" fill="#222222">Rome Fiumicino</text></g><g><text text-anchor="end" x="451.15" y="281" font-family="Arial" font-size="14" transform="rotate(-90 451.15 281)" stroke="none" stroke-width="0" fill="#222222">Munich</text></g><g><text text-anchor="end" x="489.65" y="281" font-family="Arial" font-size="14" transform="rotate(-90 489.65 281)" stroke="none" stroke-width="0" fill="#222222">Faro</text></g><g><text text-anchor="end" x="528.15" y="281" font-family="Arial" font-size="14" transform="rotate(-90 528.15 281)" stroke="none" stroke-width="0" fill="#222222">Bratislava</text></g><g><text text-anchor="end" x="566.65" y="281" font-family="Arial" font-size="14" transform="rotate(-90 566.65 281)" stroke="none" stroke-width="0" fill="#222222">Skopje</text></g><g><text text-anchor="end" x="605.15" y="281" font-family="Arial" font-size="14" transform="rotate(-90 605.15 281)" stroke="none" stroke-width="0" fill="#222222">Ljubljana</text></g><g><text text-anchor="end" x="643.65" y="281" font-family="Arial" font-size="14" transform="rotate(-90 643.65 281)" stroke="none" stroke-width="0" fill="#222222">Istanbul Ataturk</text></g><g><text text-anchor="end" x="682.15" y="281" font-family="Arial" font-size="14" transform="rotate(-90 682.15 281)" stroke="none" stroke-width="0" fill="#222222">Sarajevo</text></g><g><text text-anchor="end" x="720.65" y="281" font-family="Arial" font-size="14" transform="rotate(-90 720.65 281)" stroke="none" stroke-width="0" fill="#222222">Heraklion</text></g><g><text text-anchor="end" x="759.15" y="281" font-family="Arial" font-size="14" transform="rotate(-90 759.15 281)" stroke="none" stroke-width="0" fill="#222222">Stockholm Bromma</text></g><g><text text-anchor="end" x="797.65" y="281" font-family="Arial" font-size="14" transform="rotate(-90 797.65 281)" stroke="none" stroke-width="0" fill="#222222">Podgorica</text></g><g><text text-anchor="end" x="836.15" y="281" font-family="Arial" font-size="14" transform="rotate(-90 836.15 281)" stroke="none" stroke-width="0" fill="#222222">Kyiv Boryspil</text></g><g><text text-anchor="end" x="66" y="269.4" font-family="Arial" font-size="14" stroke="none" stroke-width="0" fill="#444444">0</text></g><g><text text-anchor="end" x="66" y="194.7333" font-family="Arial" font-size="14" stroke="none" stroke-width="0" fill="#444444">500</text></g><g><text text-anchor="end" x="66" y="120.06670000000001" font-family="Arial" font-size="14" stroke="none" stroke-width="0" fill="#444444">1,000</text></g><g><text text-anchor="end" x="66" y="45.4" font-family="Arial" font-size="14" stroke="none" stroke-width="0" fill="#444444">1,500</text></g></g></g><g></g></svg><div aria-label="A tabular representation of the data in the chart." style="position: absolute; left: -10000px; top: auto; width: 1px; height: 1px; overflow: hidden;"><table><thead><tr><th>Entity</th><th>Flights</th></tr></thead><tbody><tr><td>Istanbul</td><td>1,419</td></tr><tr><td>London Heathrow</td><td>1,261</td></tr><tr><td>Amsterdam</td><td>1,186</td></tr><tr><td>Madrid Barajas</td><td>1,170</td></tr><tr><td>Paris Charles de Gaulle</td><td>1,145</td></tr><tr><td>Frankfurt</td><td>1,026</td></tr><tr><td>Barcelona</td><td>864</td></tr><tr><td>Zurich</td><td>798</td></tr><tr><td>Rome Fiumicino</td><td>755</td></tr><tr><td>Munich</td><td>729</td></tr><tr><td>Faro</td><td>77</td></tr><tr><td>Bratislava</td><td>70</td></tr><tr><td>Skopje</td><td>60</td></tr><tr><td>Ljubljana</td><td>49</td></tr><tr><td>Istanbul Ataturk</td><td>45</td></tr><tr><td>Sarajevo</td><td>42</td></tr><tr><td>Heraklion</td><td>41</td></tr><tr><td>Stockholm Bromma</td><td>37</td></tr><tr><td>Podgorica</td><td>30</td></tr><tr><td>Kyiv Boryspil</td><td>0</td></tr></tbody></table></div></div></div><div aria-hidden="true" style="display: none; position: absolute; top: 460px; left: 866.704px; white-space: nowrap; font-family: Arial; font-size: 14px; font-weight: bold;">Flights - Mon Jan 19 2026</div><div></div></div></div>
+				<p><sup>*</sup>Airports with the 10 highest or lowest variations for the "Total Network Manager Area".</p>
+			</td>
+<!--			<td>
+				<div style='float:left' id="MyGeoACCChart_div"></div>
+				<div style='float:left' id="MyGeoAirportChart_div"></div>
+			</td> -->
+		</tr>
+	</tbody></table>
+</div>	
+
+
+
+<div id="content-footer"><!-- =======================
+Footer START -->
+<footer style="background-color: black;">
+  
+    <style>
+      footer {
+        background-color: black;
+        color: white;
+        margin: 0;
+        padding: 0;
+      }
+      footer a {
+        color: white;
+      }
+      .text-white {
+        color: white  /* overwriting other colors */
+      }
+      .container {
+        padding-bottom: 0; /* Remove padding at the bottom */
+      }
+      .pop-out {
+        transition: transform .5s;
+      }
+      .modal-content {
+        margin: auto;
+        display: block;
+        width: 25%;
+        max-width: 700px;
+      }
+      .pop-out:hover {
+        -ms-transform: scale(1.1, 1.1);
+        -webkit-transform: scale(1.1, 1.1);
+        transform: scale(1.1, 1.1);  /* pop-out when you click on image*/
+      }
+    </style>
+  
+
+  <div class="container pb-1 pb-lg-2 pt-2">
+    <div class="row mb-3">
+      <div class="col-sm mb-2 mb-sm-0">
+        <div>
+          <ul class="list-inline list-separator mb-0">
+
+            <li class="list-inline-item" style="vertical-align: -130px;">
+              <p class="text-white small" style="vertical-align: -130px;">© <span id="currentYear"></span> EUROCONTROL</p>
+            </li>
+            <li class="list-inline-item" style="vertical-align: -130px;"><a class="text-white" href="https://ansperformance.eu/about/disclaimer/">Disclaimer</a></li>
+            <li class="list-inline-item" style="vertical-align: -130px;"><a class="text-white" href="https://www.eurocontrol.int/info/privacy-and-website-terms-use" target="_blank">Privacy statement</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="col-sm mb-2 mb-sm-0">
+        <ul class="list-inline list-separator mb-0" style="border-top-left-radius: 0rem; margin-top: 10px; border-top-right-radius: 0rem; margin-left: 70px;">
+          <p class="text-white small" style="color: white;">Why not download the App?</p>
+          <div>
+
+            <img src="assets/imgs/footer/google_app_qr.png" style="margin-top:-10px; margin-right: 15px;" width="28%" alt="Google app qr">
+
+            <img src="assets/imgs/footer/apple_app_qr.png" style="margin-top:-10px; margin-right: 15px;" width="28%" alt="Apple app qr">
+          </div>
+          <p class="text-white small">
+
+            <a href="https://play.google.com/store/apps/details?id=com.performancereviewunit.eurocontroldata&amp;hl=en&amp;pli=1" class="app-store_storeLink__qmfBy" target="_blank">
+              <img src="assets/imgs/footer/app-store-google-image.svg" style="border-top-left-radius: 0rem; margin-top: 5px; border-top-right-radius: 0rem; float: left; margin-right: 18px;" class="pop-out" width="28%" alt="Google app">
+            </a>
+
+            <a href="https://apps.apple.com/us/app/eurocontrol-data/id6467232405" target="_blank">
+              <img src="assets/imgs/footer/app-store-apple-image.svg" style="border-top-left-radius: 0rem; margin-right: 5px; margin-top: 5px; border-top-right-radius: 0rem;" class="pop-out" width="28%" alt="Apple app">
+            </a>
+          </p>
+        </ul>
+      </div>
+
+      <div class="col-sm-auto">
+        <ul class="list-inline list-separator mb-0">
+
+          <li class="list-inline-item" style="vertical-align: -130px;">
+            <p class="text-white">
+              <a class="text-white small" href="https://www.eurocontrol.int/form/aviation-intelligence-unit-aiu-newsletter">Subscribe to our Newsletter<i class="fas fa-envelope ml-1"></i></a> or
+              <a class="text-white small" href="https://ansperformance.eu/index.xml" type="application/rss+xml" target="_blank">RSS<i class="fas fa-rss ml-1"></i></a>
+            </p>
+          </li>
+          <li class="list-inline-item" style="vertical-align: -130px;"><a class="text-white" href="https://ansperformance.eu/about/help/"><i class="fas fa-question-circle"></i></a></li>
+          <li class="list-inline-item" style="vertical-align: -130px;"><a class="text-white" href="https://ansperformance.eu/about/howbuilt/"><i class="fas fa-cogs"></i></a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Get the current year
+  const currentYear = new Date().getFullYear();
+  // Display the current year in the span with id "currentYear"
+  document.getElementById('currentYear').textContent = currentYear;
+</script>
+
+
+
+
+
+</div>
+<script>
+	document.addEventListener("DOMContentLoaded", function() {
+		fetch('aiu-footer.html')
+			.then(response => {
+				if (!response.ok) {
+					throw new Error('Network response was not ok');
+				}
+				return response.text();
+			})
+			.then(data => {
+				document.getElementById('content-footer').innerHTML = data;
+			})
+			.catch(error => {
+				console.error('There was a problem with the fetch operation:', error);
+			});
+	});
+</script>
+<!-- ======================= Footer END -->
+
+
+
+<script type="text/javascript" src="https://www.gstatic.com/charts/loader.js"></script>
+
+<script type="text/javascript">
+		var Data;
+		var ACCData;
+		var AirportData;
+		var PrevYear;
+		
+		var MyEntityView;
+		var MyEntityView1;
+		
+		var MyEntityChart;
+		var MyGeoEntityChart;
+		var MyEntityChartRangeFilter;
+		var MyEntityChartRangeFilterView;
+		var MyGeoACCChart;
+		var MyGeoAirportChart;
+
+		var MyGeoACCView;
+		var MyGeoAirportView;
+		
+		var MyTable1;
+		var SelectedIndicator = 'Flights';//
+		var SelectedEntity = '-Total Network Manager Area';
+		var MyWidthCharts = 1950;
+		var MyHeightCharts = 450;
+		var MyWidthGeoCharts = 1950;
+		var MyHeightGeoCharts = 450;
+		var MyWidthGeoACCCharts = 900;
+		var MyHeightGeoACCCharts = 450;
+		var MyWidthGeoAirportCharts = 1000;
+		var MyHeightGeoAirportCharts = 450;
+	
+		var SelectedStartDate;
+		var SelectedEndDate;
+		var SelectedDate;		
+		var SelectedDate2019;		
+		var SelectedDatePrev;		
+
+		var EntityPicker;
+		var IndicatorPicker;
+		var dataIndicators;
+		var compYear;
+
+		var maxSecondScale;
+		var minSecondScale;
+
+		if (window.innerWidth >1200) {
+			MyWidthCharts = window.innerWidth*0.97;
+			MyWidthGeoCharts = MyWidthCharts;
+			MyWidthGeoACCCharts = MyWidthCharts / 2 *0.92;
+			MyWidthGeoAirportCharts = MyWidthCharts / 2 *0.92;
+		}
+
+		google.load('visualization', '1.0', {'packages':['corechart', 'table', 'controls']});
+		google.setOnLoadCallback(Initialisation);
+
+		function ResizeWindow() {
+			if (window.innerWidth >1200) {
+				MyWidthCharts = window.innerWidth*0.97;
+				MyWidthGeoCharts = MyWidthCharts;
+				MyWidthGeoACCCharts = MyWidthCharts / 2 *0.92;
+				MyWidthGeoAirportCharts = MyWidthCharts / 2 *0.92;
+			}
+			else {
+				MyWidthCharts = 1200*0.97;
+				MyWidthGeoCharts = MyWidthCharts;
+				MyWidthGeoACCCharts = MyWidthCharts / 2 * 0.92;
+				MyWidthGeoAirportCharts = MyWidthCharts / 2 * 0.92;
+/*				MyWidthCharts = 1950;
+				MyWidthGeoCharts = 1950;
+				MyWidthGeoACCCharts = 900;
+				MyWidthGeoAirportCharts = 1000;*/
+			}
+			drawMainDashboard();
+		}
+
+		function ButtonDownload() {
+			var link=document.createElement('a');
+			link.href = "https://www.eurocontrol.int/Economics/Download/States.xlsx";
+			link.click();
+		}
+
+		function ButtonBackTo2020() {
+			window.open("2020-DailyTrafficVariation-States.html","_parent");
+		}
+		function ButtonBackTo2025() {
+			window.open("2025-DailyTrafficVariation-States.html","_parent");
+		}
+		function ButtonReset() {
+			SelectedStartDate = new Date(2025,9,1,0,0,0,0);
+			UpdateMainData();
+			UpdateMyEntityChart();
+//			UpdateMyEntityChartRangeFilter();
+			SelectEntityInGeoEntityChart();
+		}
+		function Button0() {
+			SelectedStartDate = new Date(2026,0,1,0,0,0,0);
+			UpdateMainData();
+			UpdateMyEntityChart();
+//			UpdateMyEntityChartRangeFilter();
+			SelectEntityInGeoEntityChart();
+		}
+		function Button1() {
+			SelectedStartDate = new Date(2026,3,1,0,0,0,0);
+			UpdateMainData();
+			UpdateMyEntityChart();
+//			UpdateMyEntityChartRangeFilter();
+			SelectEntityInGeoEntityChart();
+		}
+		function Button2() {
+			SelectedStartDate = new Date(2026,6,1,0,0,0,0);
+			UpdateMainData();
+			UpdateMyEntityChart();
+//			UpdateMyEntityChartRangeFilter();
+			SelectEntityInGeoEntityChart();
+		}
+		function Button3() {
+			SelectedStartDate = new Date(2026,9,1,0,0,0,0);
+			UpdateMainData();
+			UpdateMyEntityChart();
+//			UpdateMyEntityChartRangeFilter();
+			SelectEntityInGeoEntityChart();
+		}
+
+		function CopyAllImages() {
+			var myWidth = MyEntityChart.getChartLayoutInterface().getBoundingBox('chartarea').width;
+			var myHeight = MyEntityChart.getChartLayoutInterface().getBoundingBox('chartarea').height*2;
+			var mySize = "width="+myWidth+",height="+myHeight; 
+			
+			var myWindow = window.open("", "MsgWindow", mySize);
+			myWindow.document.write('<img src="' + MyEntityChart.getImageURI() + '"><img src="' + MyGeoEntityChart.getImageURI() + '"><img src="' + MyGeoACCChart.getImageURI() + '"><img src="' + MyGeoAirportChart.getImageURI() + '">');
+		}
+
+		function About() {
+			var myWidth = 500;
+			var myHeight = 735;
+			var mySize = "width="+myWidth+",height="+myHeight; 
+			
+			var myWindow = window.open("", "MsgWindow", mySize);
+			myWindow.document.write("<div class='container-fluid'><link rel='stylesheet' href='https://maxcdn.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css'><h2>Daily Traffic Variation - States</h2><p>This page presents the daily variation of Traffic<sup>1</sup> per State compared to 2019 and the previous year, depending on the users's selection<sup>4</sup>.</p><p>The graphics on the right present the <strong><span style='color:darkBlue'>daily traffic (updated until yesterday)</span></strong>, the <strong><span style='color:DodgerBlue'>daily traffic in the reference year (2019 or previous year)</span></strong>, the <strong><span style='color:Grey'>daily variation with the reference year (2019 or previous year)</span></strong> as well as the <strong><span style='color:red'>moving average of this daily variation over the last 7 days</span></strong>.</p><p>The left bottom graphic presents the breakdown of the Traffic<sup>2</sup> variation for each  ACC of the selected State.</p><p>The right bottom graphic presents the breakdown of the Traffic<sup>3</sup> variation for the main airports of the selected State.</p><br><p><sup>1</sup>Traffic at State level = Total IFR Flights (including international arrivals, departures, domestics but excluding overflights). Traffic for the whole network includes overflights.</p><p><sup>2</sup>Traffic at ACC level = Total IFR Flights (including international arrivals, departures, domestics and overflights).</p><p><sup>3</sup>Traffic at Airport level = Total Departing and Arriving IFR Flights from/to each airport.</p><p><sup>4</sup>The comparison with previous years is made using the closest similar days: i.e. Friday 01/01/2021 is compared to Friday 04/01/2019.</p></td></div>");
+		}
+
+		function Initialisation() {
+			// get country data
+			var request = new XMLHttpRequest();
+			request.open("GET", "tfc_ct_data.json", false);
+			request.send(null)
+			var oscardata = JSON.parse(request.responseText);
+
+			Datastring = google.visualization.arrayToDataTable(oscardata);
+
+			Data = new google.visualization.DataTable();
+
+			for(j = 0; j < Datastring.getNumberOfColumns(); j++) {
+				Data.addColumn(Datastring.getValue(0,j), Datastring.getColumnLabel(j));
+				// alert(Datastring.getValue(0,j))
+			}
+
+			Datastring.removeRow(0)
+			Data.addRows(Datastring.getNumberOfRows());
+
+			// alert(Datastring.getNumberOfRows() + "/" + Data.getNumberOfRows() );
+
+			for(j = 0; j < Data.getNumberOfColumns(); j++) {
+
+				if (Data.getColumnType(j) == 'number') {
+					for(i = 0; i < Data.getNumberOfRows(); i++) {
+						Data.setCell(i,j, Number (Datastring.getValue(i,j)));
+					}
+				}
+				else if (Data.getColumnType(j) == 'date') {
+					for(i = 0; i < Data.getNumberOfRows(); i++) {
+						Data.setCell(i,j, new Date(Datastring.getValue(i,j)));
+					}
+				}
+				else {
+					for(i = 0; i < Data.getNumberOfRows(); i++) {
+						Data.setCell(i,j,Datastring.getValue(i,j));
+					}
+				}
+
+			}
+
+			// get airport data
+			var aptrequest = new XMLHttpRequest();
+			aptrequest.open("GET", "tfc_apt_100_data.json", false);
+			aptrequest.send(null)
+			var aptoscardata = JSON.parse(aptrequest.responseText);
+
+			aptDatastring = google.visualization.arrayToDataTable(aptoscardata);
+
+			AirportData = new google.visualization.DataTable();
+
+			for(j = 0; j < aptDatastring.getNumberOfColumns(); j++) {
+				AirportData.addColumn(aptDatastring.getValue(0,j), aptDatastring.getColumnLabel(j));
+				// alert(Datastring.getValue(0,j))
+			}
+
+			aptDatastring.removeRow(0)
+			AirportData.addRows(aptDatastring.getNumberOfRows());
+
+			// alert(Datastring.getNumberOfRows() + "/" + Data.getNumberOfRows() );
+
+			for(j = 0; j < AirportData.getNumberOfColumns(); j++) {
+
+				if (AirportData.getColumnType(j) == 'number') {
+					for(i = 0; i < AirportData.getNumberOfRows(); i++) {
+						AirportData.setCell(i,j, Number (aptDatastring.getValue(i,j)));
+					}
+				}
+				else if (AirportData.getColumnType(j) == 'date') {
+					for(i = 0; i < AirportData.getNumberOfRows(); i++) {
+						AirportData.setCell(i,j, new Date(aptDatastring.getValue(i,j)));
+					}
+				}
+				else {
+					for(i = 0; i < AirportData.getNumberOfRows(); i++) {
+						AirportData.setCell(i,j,aptDatastring.getValue(i,j));
+					}
+				}
+
+			}
+
+			// get ACC data
+			var ACCrequest = new XMLHttpRequest();
+			ACCrequest.open("GET", "tfc_acc_data.json", false);
+			ACCrequest.send(null)
+			var ACCoscardata = JSON.parse(ACCrequest.responseText);
+
+			ACCDatastring = google.visualization.arrayToDataTable(ACCoscardata);
+
+			ACCData = new google.visualization.DataTable();
+
+			for(j = 0; j < ACCDatastring.getNumberOfColumns(); j++) {
+				ACCData.addColumn(ACCDatastring.getValue(0,j), ACCDatastring.getColumnLabel(j));
+				// alert(Datastring.getValue(0,j))
+			}
+
+			ACCDatastring.removeRow(0)
+			ACCData.addRows(ACCDatastring.getNumberOfRows());
+
+			// alert(Datastring.getNumberOfRows() + "/" + Data.getNumberOfRows() );
+
+			for(j = 0; j < ACCData.getNumberOfColumns(); j++) {
+
+				if (ACCData.getColumnType(j) == 'number') {
+					for(i = 0; i < ACCData.getNumberOfRows(); i++) {
+						ACCData.setCell(i,j, Number (ACCDatastring.getValue(i,j)));
+					}
+				}
+				else if (ACCData.getColumnType(j) == 'date') {
+					for(i = 0; i < ACCData.getNumberOfRows(); i++) {
+						ACCData.setCell(i,j, new Date(ACCDatastring.getValue(i,j)));
+					}
+				}
+				else {
+					for(i = 0; i < ACCData.getNumberOfRows(); i++) {
+						ACCData.setCell(i,j,ACCDatastring.getValue(i,j));
+					}
+				}
+
+			}
+
+			SelectedEndDate = Data.getValue(Data.getNumberOfRows()-1,2);
+
+			// intialise indicators
+			PrevYear = SelectedEndDate.getFullYear() - 1; 
+			renderData(PrevYear);
+
+			drawMainDashboard();
+		}
+
+//---------------ACC Breakdown-----------------------------
+		function drawACCBreakdownDashboard() {
+
+			var FormatterMiniDate = new google.visualization.DateFormat({formatType: 'short'});
+			FormatterMiniDate.format(ACCData, 2);
+
+			var FormatterZeroDecimale = new google.visualization.NumberFormat({pattern:'#,###'});
+			FormatterZeroDecimale.format(ACCData, 3);
+			FormatterZeroDecimale.format(ACCData, 4);
+			FormatterZeroDecimale.format(ACCData, 11);
+
+			var FormatterPercentage = new google.visualization.NumberFormat({pattern:'0.0%'});
+			FormatterPercentage.format(ACCData, 5);
+			FormatterPercentage.format(ACCData, 7);
+			FormatterPercentage.format(ACCData, 12);
+			FormatterPercentage.format(ACCData, 13);
+
+			MyGeoACCChart = new google.visualization.ComboChart(document.getElementById('MyGeoACCChart_div'));
+			
+			UpdateACCData();
+		}
+
+		function UpdateACCData() {
+			if (ACCData != null) {
+				var MyGeoACCView1 = new google.visualization.DataView(ACCData);
+				if (SelectedEntity == '-Total Network Manager Area') 
+					MyGeoACCView1.setRows(ACCData.getFilteredRows([{column:2, value: SelectedDate}]));
+				else
+					MyGeoACCView1.setRows(ACCData.getFilteredRows([{column:2, value: SelectedDate},{column:9, value: SelectedEntity}]));
+
+				if (SelectedIndicator == 'Flights') MyGeoACCView1.setColumns([0,4]);
+				if (SelectedIndicator == 'Flights 2019 (Reference)') MyGeoACCView1.setColumns([0,3]);
+				if (SelectedIndicator == '% vs 2019 (Daily)') MyGeoACCView1.setColumns([0,5]);
+				if (SelectedIndicator == '% vs 2019 (7-day Moving Average)') MyGeoACCView1.setColumns([0,7]);
+				if (SelectedIndicator == 'Flights ' + PrevYear + ' (Reference)') MyGeoACCView1.setColumns([0,11]);
+				if (SelectedIndicator == '% vs ' + PrevYear + ' (Daily)') MyGeoACCView1.setColumns([0,12]);
+				if (SelectedIndicator == '% vs ' + PrevYear + ' (7-day Moving Average)') MyGeoACCView1.setColumns([0,13]);
+
+				var MyGeoACCView2 = new google.visualization.DataView(MyGeoACCView1);
+				MyGeoACCView2.setRows(MyGeoACCView2.getSortedRows([{column: 1, desc: true}]));
+					
+				MyGeoACCView = new google.visualization.DataView(MyGeoACCView2);
+
+				if (SelectedEntity == '-Total Network Manager Area') {
+					var NbRows = MyGeoACCView.getNumberOfRows();
+					MyGeoACCView.setRows([0, 1, 2, 3, 4, 5, 6, 7, 8, 9, NbRows-10, NbRows-9, NbRows-8, NbRows-7, NbRows-6, NbRows-5, NbRows-4, NbRows-3, NbRows-2, NbRows-1]);
+				};
+
+				UpdateMyGeoACCChart();
+			}
+		}
+		
+		function UpdateMyGeoACCChart() {
+			var MyTitle;
+			var MyColour;
+			var MyFormat;
+					
+			if (SelectedIndicator == 'Flights') {
+				MyTitle = "Flights - " + SelectedDate.toDateString();
+				MyColour = 'darkBlue';
+				MyFormat = '#,###';
+			}
+			if (SelectedIndicator.includes('(Daily)')) {
+				MyTitle = "% vs " + compYear + " (Daily) - " + SelectedDate.toDateString();
+				MyColour = 'darkGrey';
+				MyFormat = '0%';
+			}
+			if (SelectedIndicator.includes('(Reference)')) {				
+				MyTitle = "Flights " + compYear + " (Reference) - " + ( compYear == 2019 ? SelectedDate2019.toDateString() : SelectedDatePrev.toDateString() );
+				MyColour = 'DodgerBlue';
+				MyFormat = '#,###';
+			}
+			if (SelectedIndicator.includes('Moving')) {
+				MyTitle = "% vs " + compYear + " (7-day Moving Average) - " + SelectedDate.toDateString();
+				MyColour = 'red';
+				MyFormat = '0%';
+			}
+				
+			var	optionsMyGeoACCChart = {
+				title: MyTitle,
+				titlePosition: 'out',
+				width: MyWidthGeoACCCharts,
+				height: MyHeightGeoACCCharts,
+				pointSize: 3,
+				series: {
+					0: {type:'bars',color: MyColour, pointSize: 5, targetAxisIndex:0},
+				},
+				hAxis: {
+//					format: 'dd/mm/yyyy',
+					textPosition: 'out',
+					textStyle: {fontSize: 14},
+					slantedText: true,
+					slantedTextAngle: 90,
+					gridlines: { count: MyGeoACCView.getNumberOfRows()},
+				},
+				vAxes: {
+					0: {format: MyFormat}
+				},
+				legend: {
+					position: 'none',
+				},
+				animation: {
+					duration: 200,
+					easing: 'inAndOut',
+				},
+				chartArea:{
+					left:80,
+					top:40,
+					width:'90%',
+					height:'50%'
+				},
+			};
+			MyGeoACCChart.draw(MyGeoACCView,optionsMyGeoACCChart);
+		};
+
+//---------------Airport Breakdown------------------------
+		function drawAirportBreakdownDashboard() {
+
+			var FormatterMiniDate = new google.visualization.DateFormat({formatType: 'short'});
+			FormatterMiniDate.format(AirportData, 2);
+
+			var FormatterZeroDecimale = new google.visualization.NumberFormat({pattern:'#,###'});
+			FormatterZeroDecimale.format(AirportData, 3);
+			FormatterZeroDecimale.format(AirportData, 4);
+			FormatterZeroDecimale.format(AirportData, 11);
+
+			var FormatterPercentage = new google.visualization.NumberFormat({pattern:'0.0%'});
+			FormatterPercentage.format(AirportData, 5);
+			FormatterPercentage.format(AirportData, 7);
+			FormatterPercentage.format(AirportData, 12);
+			FormatterPercentage.format(AirportData, 13);
+
+			MyGeoAirportChart = new google.visualization.ComboChart(document.getElementById('MyGeoAirportChart_div'));
+
+			UpdateAirportData();
+		}
+
+		function UpdateAirportData() {	
+			if (AirportData != null) {
+				var MyGeoAirportView1 = new google.visualization.DataView(AirportData);
+//________________________________________________________________________________________________________
+				if (SelectedEntity == '-Total Network Manager Area') {
+//					alert("Par ici");
+					MyGeoAirportView1.setRows(AirportData.getFilteredRows([{column:2, value: SelectedDate}]));
+					}
+				else
+					MyGeoAirportView1.setRows(AirportData.getFilteredRows([{column:2, value: SelectedDate},{column:9, value: SelectedEntity}]));
+//________________________________________________________________________________________________________
+/*				MyTable1 = new google.visualization.Table(document.getElementById('MyTable1_div'));
+				var OptionsMyTable1 = {
+					width: MyWidthCharts,
+					height: 200,
+				};
+				MyTable1.draw(MyGeoAirportView1, OptionsMyTable1);	*/
+//________________________________________________________________________________________________________
+
+				if (SelectedIndicator == 'Flights') MyGeoAirportView1.setColumns([0,4]);
+				if (SelectedIndicator == 'Flights 2019 (Reference)') MyGeoAirportView1.setColumns([0,3]);
+				if (SelectedIndicator == '% vs 2019 (Daily)') MyGeoAirportView1.setColumns([0,5]);
+				if (SelectedIndicator == '% vs 2019 (7-day Moving Average)') MyGeoAirportView1.setColumns([0,7]);
+				if (SelectedIndicator == 'Flights ' + PrevYear + ' (Reference)') MyGeoAirportView1.setColumns([0,11]);
+				if (SelectedIndicator == '% vs ' + PrevYear + ' (Daily)') MyGeoAirportView1.setColumns([0,12]);
+				if (SelectedIndicator == '% vs ' + PrevYear + ' (7-day Moving Average)') MyGeoAirportView1.setColumns([0,13]);
+
+				var MyGeoAirportView2 = new google.visualization.DataView(MyGeoAirportView1);
+				MyGeoAirportView2.setRows(MyGeoAirportView2.getSortedRows([{column: 1, desc: true}]));
+					
+				MyGeoAirportView = new google.visualization.DataView(MyGeoAirportView2);
+					
+				if (SelectedEntity == '-Total Network Manager Area') {
+					var NbRows = MyGeoAirportView.getNumberOfRows();
+					MyGeoAirportView.setRows([0, 1, 2, 3, 4, 5, 6, 7, 8, 9, NbRows-10, NbRows-9, NbRows-8, NbRows-7, NbRows-6, NbRows-5, NbRows-4, NbRows-3, NbRows-2, NbRows-1]);
+				}
+
+				UpdateMyGeoAirportChart();
+			}
+		}
+
+		function UpdateMyGeoAirportChart() {
+			var MyTitle;
+			var MyColour;
+			var MyFormat;
+					
+			if (SelectedIndicator == 'Flights') {
+				MyTitle = "Flights - " + SelectedDate.toDateString();
+				MyColour = 'darkBlue';
+				MyFormat = '#,###';
+			}
+			if (SelectedIndicator.includes('(Daily)')) {
+				MyTitle = "% vs " + compYear + " (Daily) - " + SelectedDate.toDateString();
+				MyColour = 'darkGrey';
+				MyFormat = '0%';
+			}
+			if (SelectedIndicator.includes('(Reference)')) {				
+				MyTitle = "Flights " + compYear + " (Reference) - " + ( compYear == 2019 ? SelectedDate2019.toDateString() : SelectedDatePrev.toDateString() );
+				MyColour = 'DodgerBlue';
+				MyFormat = '#,###';
+			}
+			if (SelectedIndicator.includes('Moving')) {
+				MyTitle = "% vs " + compYear + " (7-day Moving Average) - " + SelectedDate.toDateString();
+				MyColour = 'red';
+				MyFormat = '0%';
+			}
+
+			var	optionsMyGeoAirportChart = {
+				title: MyTitle,
+				titlePosition: 'out',
+				width: MyWidthGeoAirportCharts,
+				height: MyHeightGeoAirportCharts,
+				pointSize: 3,
+				series: {
+					0: {type:'bars',color: MyColour, pointSize: 5, targetAxisIndex:0},
+				},
+				hAxis: {
+//					format: 'dd/mm/yyyy',
+					textPosition: 'out',
+					textStyle: {fontSize: 14},
+					slantedText: true,
+					slantedTextAngle: 90,
+					gridlines: { count: MyGeoAirportView.getNumberOfRows()},
+				},
+				vAxes: {
+					0: {format: MyFormat}
+				},
+				legend: {
+					position: 'none',
+				},
+				animation: {
+					duration: 200,
+					easing: 'inAndOut',
+				},
+				chartArea:{
+					left:80,
+					top:40,
+					width:'90%',
+					height:'50%'
+				},
+			};
+			MyGeoAirportChart.draw(MyGeoAirportView,optionsMyGeoAirportChart);
+		};
+
+		function drawMainDashboard() {
+			SelectedEndDate = Data.getValue(Data.getNumberOfRows()-1,2);
+
+			// intialise toggle buttons
+			PrevYear = SelectedEndDate.getFullYear() - 1; 
+
+			// document.getElementById("btnPrevYear").textContent = PrevYear;
+			prevYearBtn = document.getElementById("btnPrevYear");
+			if (prevYearBtn) {
+				prevYearBtn.textContent = PrevYear;
+				prevYearBtn.id = `btn${PrevYear}`;
+			}
+			// keep selected date if already exists
+			if (typeof SelectedDate !== "undefined" && SelectedDate !== null) {
+			  SelectedDate = SelectedDate < SelectedEndDate ? SelectedDate : SelectedEndDate;
+			} else {
+			SelectedDate = SelectedEndDate;
+			}
+			SelectedDate2019 = Data.getValue(Data.getNumberOfRows()-1,8);
+			SelectedDatePrev = Data.getValue(Data.getNumberOfRows()-1,9);
+			
+			var FormatterMiniDate = new google.visualization.DateFormat({formatType: 'short'});
+			FormatterMiniDate.format(Data, 2);
+
+			var FormatterZeroDecimale = new google.visualization.NumberFormat({pattern:'#,###'});
+			FormatterZeroDecimale.format(Data, 3);
+			FormatterZeroDecimale.format(Data, 4);
+			FormatterZeroDecimale.format(Data, 10);
+
+			var FormatterPercentage = new google.visualization.NumberFormat({pattern:'0.0%'});
+			FormatterPercentage.format(Data, 5);
+			FormatterPercentage.format(Data, 7);
+			FormatterPercentage.format(Data, 11);
+			FormatterPercentage.format(Data, 12);
+
+			// var query = new google.visualization.Query('https://docs.google.com/spreadsheets/d/1jq2eAFJZ_4La-l4yOQxCr0pCH0fkQt2x-MQqsPfmhiA/edit?usp=sharing');  // Link to ACC table
+			// query.send(drawACCBreakdownDashboard);
+			drawACCBreakdownDashboard();
+			drawAirportBreakdownDashboard();
+
+			
+//________________________________________________________________________________________________________
+			EntityPicker = new google.visualization.ControlWrapper({
+				controlType: 'CategoryFilter',
+				containerId: 'EntityPicker_div',
+				dataTable: Data,
+				state: {selectedValues: [SelectedEntity]},
+				options: {
+					filterColumnLabel: 'Entity',
+					ui: {
+						label: 'Select State:',
+						caption: '',
+//						labelStacking: 'vertical',
+						allowTyping: false,
+						allowMultiple: false,
+						sortValues: true,
+						allowNone: false,
+//						cssClass: 'ClassANSPPicker',
+					},
+				}
+			});
+			EntityPicker.draw();
+			google.visualization.events.addListener(EntityPicker, 'statechange', changeEntityPicker);
+
+			function changeEntityPicker() {
+				SelectedEntity = EntityPicker.getState().selectedValues[0];
+				UpdateMainData();
+				UpdateACCData();
+				UpdateAirportData();
+				UpdateMyEntityChart();
+//				UpdateMyEntityChartRangeFilter();
+				UpdateMyGeoEntityChart();
+				SelectEntityInGeoEntityChart();
+			};	
+
+//________________________________________________________________________________________________________
+			// var dataIndicators = google.visualization.arrayToDataTable([
+			// 	['Indicator'],
+			// 	['Flights'],
+			// 	['Flights 2019 (Reference)'],
+			// 	['% vs 2019 (Daily)'],
+			// 	['% vs 2019 (7-day Moving Average)'],
+			// ]);
+
+			if (SelectedIndicator.includes(PrevYear) & compYear == 2019) {
+				SelectedIndicator = SelectedIndicator.replace(PrevYear, "2019")
+			}
+			if (SelectedIndicator.includes("2019") & compYear == PrevYear) {
+				SelectedIndicator = SelectedIndicator.replace("2019", PrevYear)
+			}
+
+			IndicatorPicker = new google.visualization.ControlWrapper({
+				controlType: 'CategoryFilter',
+				containerId: 'IndicatorPicker_div',
+				dataTable: dataIndicators,
+				state: {selectedValues: [SelectedIndicator]},
+				options: {
+					filterColumnLabel: 'Indicator',
+					ui: {
+						label: 'Select Indicator:',
+						caption: '',
+//						labelStacking: 'vertical',
+						allowTyping: false,
+						allowMultiple: false,
+						sortValues: false,
+						allowNone: false,
+//						cssClass: 'ClassANSPPicker',
+					},
+				}
+			});
+			IndicatorPicker.draw();
+			google.visualization.events.addListener(IndicatorPicker, 'statechange', changeIndicatorPicker);
+
+			function changeIndicatorPicker() {
+				SelectedIndicator = IndicatorPicker.getState().selectedValues[0];
+				UpdateMainData();
+				UpdateACCData();
+				UpdateAirportData();
+				UpdateMyEntityChart();
+				UpdateMyGeoEntityChart();
+				SelectEntityInGeoEntityChart();
+			};
+//________________________________________________________	
+
+			UpdateMainData();
+
+//________________________________________________________
+			MyEntityChart = new google.visualization.ComboChart(document.getElementById('MyEntityChart_div'));
+			google.visualization.events.addListener(MyEntityChart, 'select', selectMyEntityChart);
+			UpdateMyEntityChart();
+
+//			UpdateMyEntityChartRangeFilter();
+			
+			MyGeoEntityChart = new google.visualization.ComboChart(document.getElementById('MyGeoEntityChart_div'));
+			google.visualization.events.addListener(MyGeoEntityChart, 'select', selectMyGeoEntityChart);
+			UpdateMyGeoEntityChart();
+		};
+
+//________________________________________________________________________________________________________
+		function UpdateMainData() {	
+			MyGeoEntityView = new google.visualization.DataView(Data);
+			MyGeoEntityView.setRows(Data.getFilteredRows([{column:2, value: SelectedDate, minValue: SelectedStartDate, maxValue: SelectedEndDate}]));
+
+			var DataMyGeoEntityView = new google.visualization.DataTable();
+			DataMyGeoEntityView1 = MyGeoEntityView.toDataTable()
+
+			MyGeoEntityView1 = new google.visualization.DataView(DataMyGeoEntityView1);
+			if (SelectedIndicator == 'Flights') MyGeoEntityView1.setColumns([0,4]);
+			if (SelectedIndicator == 'Flights 2019 (Reference)') MyGeoEntityView1.setColumns([0,3]);
+			if (SelectedIndicator == '% vs 2019 (Daily)') MyGeoEntityView1.setColumns([0,5]);
+			if (SelectedIndicator == '% vs 2019 (7-day Moving Average)') MyGeoEntityView1.setColumns([0,7]);
+			if (SelectedIndicator == 'Flights ' + PrevYear + ' (Reference)') MyGeoEntityView1.setColumns([0,10]);
+			if (SelectedIndicator == '% vs ' + PrevYear + ' (Daily)') MyGeoEntityView1.setColumns([0,11]);
+			if (SelectedIndicator == '% vs ' + PrevYear + ' (7-day Moving Average)') MyGeoEntityView1.setColumns([0,12]);
+			MyGeoEntityView1.setRows(MyGeoEntityView1.getSortedRows([{column: 1, desc: true}]));
+
+	
+			if ((SelectedIndicator == 'Flights 2019 (Reference)') || (SelectedIndicator == 'Flights')) {
+				var MyGeoEntityView2 = new google.visualization.DataView(MyGeoEntityView1);
+				MyGeoEntityView2.setRows(1, MyGeoEntityView2.getNumberOfRows()-1);
+				MyGeoEntityView1 = new google.visualization.DataView(MyGeoEntityView2);
+			}
+
+			if (SelectedEntity=="Initialisation") {
+				SelectedEntity = MyGeoEntityView1.getValue(0,0);
+				EntityPicker.setState({selectedValues: [SelectedEntity]});
+				EntityPicker.draw();
+			}
+//_____________________________________________________________________________________________________________			
+			MyEntityView = new google.visualization.DataView(Data);
+			MyEntityView.setRows(Data.getFilteredRows([{column:0, value: SelectedEntity},{column:2, minValue: SelectedStartDate, maxValue: SelectedEndDate}]));
+			
+			var DataMyEntityView = new google.visualization.DataTable();
+			DataMyEntityView1 = MyEntityView.toDataTable()
+
+			MyEntityView1 = new google.visualization.DataView(DataMyEntityView1);
+			if (compYear == 2019) {
+				MyEntityView1.setColumns([2,4,3,5,7]);
+			} else if (compYear == PrevYear) {
+				MyEntityView1.setColumns([2,4,10,11,12]);
+			}
+				
+		//------------------------------------------
+			maxSecondScale=-10000;
+			minSecondScale=10000;
+			for(i=0;i<MyEntityView1.getNumberOfRows();i++) {
+				if (MyEntityView1.getValue(i,3)>maxSecondScale) maxSecondScale=MyEntityView1.getValue(i,3);
+				if (MyEntityView1.getValue(i,3)<minSecondScale) minSecondScale=MyEntityView1.getValue(i,3);
+				if (MyEntityView1.getValue(i,4)>maxSecondScale) maxSecondScale=MyEntityView1.getValue(i,4);
+				if (MyEntityView1.getValue(i,4)<minSecondScale) minSecondScale=MyEntityView1.getValue(i,4);
+			}
+//			if (maxSecondScale>0.3) maxSecondScale = 0.3;
+//			alert(maxSecondScale);
+		};
+//________________________________________________________________________________________________________
+
+		function selectMyEntityChart() {
+			if(MyEntityChart.getSelection() != "") {
+				SelectedDate = MyEntityView1.getValue(MyEntityChart.getSelection()[0].row, 0);
+				SelectedDate2019 = MyEntityView.getValue(MyEntityChart.getSelection()[0].row, 8);
+				SelectedDatePrev = MyEntityView.getValue(MyEntityChart.getSelection()[0].row, 9);
+
+				SelectedIndicator = MyEntityView1.getColumnLabel(MyEntityChart.getSelection()[0].column);
+				UpdateMainData();
+				UpdateACCData();
+				UpdateAirportData();
+				UpdateMyEntityChart();
+				UpdateMyGeoEntityChart();
+				SelectEntityInGeoEntityChart();
+				IndicatorPicker.setState({selectedValues: [SelectedIndicator]});
+				IndicatorPicker.draw();
+			}
+		}
+//________________________________________________________________________________________________________
+
+		function UpdateMyEntityChart() {
+			var SecondPartOfTheTitle;
+			if (SelectedEntity == '-Total Network Manager Area') SecondPartOfTheTitle = ' (All flights)'; else SecondPartOfTheTitle = ' (Arr/Dep flights)';
+			var	optionsMyEntityChart = {
+				title: SelectedEntity + SecondPartOfTheTitle,
+				titlePosition: 'out',
+				width: MyWidthCharts,
+				height: MyHeightCharts,
+				pointSize: 3,
+				dataOpacity: 0.5,
+				series: {
+					0: {type:'line', dataOpacity:1.0, color:'darkBlue', pointSize: 5, lineWidth: 2, targetAxisIndex:0},
+					1: {type:'line', dataOpacity:1.0, color:'DodgerBlue', pointSize: 5, lineWidth: 2, targetAxisIndex:0},
+					2: {type:'bars', color:'darkGrey', targetAxisIndex:1},
+					3: {type:'line', dataOpacity:1.0, color:'red', pointSize: 5, lineWidth: 2, lineDashStyle: [4, 4], targetAxisIndex:1},
+				},
+				hAxis: {
+					format: 'MMM dd, yyyy',
+					textPosition: 'out',
+					textStyle: {fontSize: 14},
+					slantedText: true,
+					slantedTextAngle: 90,
+					showTextEvery: 2,
+//					gridlines: {count: MyEntityView1.getNumberOfRows()},
+				},
+				vAxes: {
+					0: {format: '#,###'},
+//					1: {format: '0%', maxValue: maxSecondScale, minValue: minSecondScale}
+					1: {format: '0%', viewWindow: {max: maxSecondScale+0.02, min: minSecondScale-0.02}}
+//					1: {format: '0%', viewWindow: {viewWindowMode: 'maximized'}}
+				},
+				legend: {
+					position: 'bottom',
+				},
+				animation: {
+					duration: 200,
+					easing: 'inAndOut',
+				},
+				chartArea:{
+					left:80,
+					top:40,
+					width:'90%',
+					height:'60%'
+				},
+			};
+				
+			MyEntityChart.draw(MyEntityView1,optionsMyEntityChart);
+			SelectDateInEntityChart();
+		};
+
+//________________________________________________________________________________________________________
+			
+/*		function UpdateMyEntityChartRangeFilter() {
+			MyEntityView = new google.visualization.DataView(Data);
+			MyEntityView.setRows(Data.getFilteredRows([{column:0, value: SelectedEntity}]));
+
+			var DataMyEntityView = new google.visualization.DataTable();
+			DataMyEntityView1 = MyEntityView.toDataTable()
+
+			MyEntityChartRangeFilterView = new google.visualization.DataView(DataMyEntityView1);
+			MyEntityChartRangeFilterView.setColumns([2,5,3,4,7]);
+
+			MyEntityChartRangeFilter = new google.visualization.ControlWrapper({
+				controlType: 'ChartRangeFilter',
+				containerId: 'MyEntityChartRangeFilter_div',
+				dataTable: MyEntityChartRangeFilterView,
+				options: {
+					filterColumnIndex: 0,
+					state: {range: {start: SelectedStartDate, end: SelectedEndDate}},
+					ui: {
+						chartOptions: {
+							width: MyWidthCharts,
+							height: 100,
+							dataOpacity: 0.5,
+							series: {
+								0: {type:'bars', color:'darkGrey', targetAxisIndex:1},
+								1: {type:'line', dataOpacity:1.0, color:'DodgerBlue', pointSize: 5, lineWidth: 2, targetAxisIndex:0},
+								2: {type:'line', dataOpacity:1.0, color:'darkBlue', pointSize: 5, lineWidth: 2, targetAxisIndex:0},
+								3: {type:'line', dataOpacity:1.0, color:'red', pointSize: 5, lineWidth: 2, lineDashStyle: [4, 4], targetAxisIndex:1},
+							},
+//							colors: myColors,
+							chartArea: {
+								left:80,
+//								top:00,
+								width: '90%',
+							},
+							hAxis: {
+//								format: '0',
+//								slantedText: true,
+//								slantedTextAngle: 90,
+//								ticks: MyTicks2,
+							},
+							snapToData: true,
+						},
+					}
+				}
+			});
+			MyEntityChartRangeFilter.setState({range: {start: SelectedStartDate, end: SelectedEndDate}});
+			MyEntityChartRangeFilter.draw();
+			google.visualization.events.addListener(MyEntityChartRangeFilter, 'statechange', changeMyEntityChartRangeFilter);
+
+			function changeMyEntityChartRangeFilter(){
+				SelectedStartDate = MyEntityChartRangeFilter.getState().range.start;
+				SelectedEndDate = MyEntityChartRangeFilter.getState().range.end;
+
+				UpdateMainData();
+				UpdateMyEntityChart();
+			};
+		}*/
+//________________________________________________________________________________________________________
+		function SelectDateInEntityChart() {
+			for(j = 0; j < MyEntityView1.getNumberOfRows(); j++) {
+				if (MyEntityView1.getValue(j,0).toDateString() == SelectedDate.toDateString()) {
+//					alert("Trouvé " + SelectedDate + " en " + j);
+					MyEntityChart.setSelection([{row: j , column:null}]);
+				}
+			}
+		};			
+
+//________________________________________________________________________________________________________
+		function selectMyGeoEntityChart() {
+			if(MyGeoEntityChart.getSelection() != "") {
+				SelectedEntity = MyGeoEntityView1.getValue(MyGeoEntityChart.getSelection()[0].row, 0);
+				EntityPicker.setState({selectedValues: [SelectedEntity]});
+				EntityPicker.draw();
+				UpdateMainData();
+//				UpdateMyEntityChartRangeFilter();
+				UpdateACCData()
+				UpdateAirportData();
+				UpdateMyEntityChart();
+				UpdateMyGeoEntityChart();
+			}
+		}
+			
+		function UpdateMyGeoEntityChart() {
+			var MyTitle;
+			var MyColour;
+			var MyFormat;
+				
+			if (SelectedIndicator == 'Flights') {
+				MyTitle = "Flights - " + SelectedDate.toDateString();
+				MyColour = 'darkBlue';
+				MyFormat = '#,###';
+			}
+			if (SelectedIndicator.includes('(Daily)')) {
+				MyTitle = "% vs " + compYear + " (Daily) - " + SelectedDate.toDateString();
+				MyColour = 'darkGrey';
+				MyFormat = '0%';
+			}
+				if (SelectedIndicator.includes('(Reference)')) {				
+				MyTitle = "Flights " + compYear + " (Reference) - " + ( compYear == 2019 ? SelectedDate2019.toDateString() : SelectedDatePrev.toDateString() );
+				MyColour = 'DodgerBlue';
+				MyFormat = '#,###';
+			}
+		if (SelectedIndicator.includes('Moving')) {
+				MyTitle = "% vs " + compYear + " (7-day Moving Average) - " + SelectedDate.toDateString();
+				MyColour = 'red';
+				MyFormat = '0%';
+			}
+
+			var SecondPartOfTheTitle;
+			if (SelectedEntity == '-Total Network Manager Area') SecondPartOfTheTitle = ' (All flights)'; else SecondPartOfTheTitle = ' (Arr/Dep flights)';
+
+			var	optionsMyGeoEntityChart = {
+				title: MyTitle + SecondPartOfTheTitle,
+				titlePosition: 'out',
+				width: MyWidthGeoCharts,
+				height: MyHeightGeoCharts,
+				pointSize: 3,
+				series: {
+					0: {type:'bars',color: MyColour, pointSize: 5, targetAxisIndex:0},
+				},
+				hAxis: {
+//						format: 'dd/mm/yyyy',
+					textPosition: 'out',
+					textStyle: {fontSize: 14},
+					slantedText: true,
+					slantedTextAngle: 90,
+					gridlines: { count: MyGeoEntityView1.getNumberOfRows()},
+				},
+				vAxes: {
+					0: {format: MyFormat}
+				},
+				vAxis: {
+					viewWindow: {
+//						max: maxY,
+//						min: -1.0
+					}
+				},
+				legend: {
+					position: 'none',
+				},
+				animation: {
+					duration: 200,
+					easing: 'inAndOut',
+				},
+				chartArea:{
+					left:80,
+					top:40,
+					width:'90%',
+					height:'50%'
+				},
+			};
+				
+			MyGeoEntityChart.draw(MyGeoEntityView1,optionsMyGeoEntityChart);
+			SelectEntityInGeoEntityChart();
+		};
+			
+//________________________________________________________________________________________________________
+		function SelectEntityInGeoEntityChart() {
+			for(j = 0; j < MyGeoEntityView1.getNumberOfRows(); j++) {
+				if (MyGeoEntityView1.getValue(j,0) == SelectedEntity) {
+//						alert("Trouvé " + SelectedEntity + " en " + j);
+					MyGeoEntityChart.setSelection([{row: j , column:null}]);
+				}
+			}
+		};
+
+</script>
+
+ <script>
+//_________________________________________________________________________________________________________
+    const baseData = [
+      ['Indicator'],
+      ['Flights'],
+      ['Flights 20xx (Reference)'],
+      ['% vs 20xx (Daily)'],
+      ['% vs 20xx (7-day Moving Average)'],
+    ];
+
+    function renderData(year) {
+	  compYear = year;
+      const replacedData = baseData.map(row => [row[0].replace('20xx', year)]);
+      dataIndicators = google.visualization.arrayToDataTable(replacedData);
+  }
+
+    document.querySelectorAll('#year-toggle-buttons button').forEach(button => {
+      button.addEventListener('click', () => {
+        year = parseInt(button.textContent.trim());
+        toggleYear(year);
+     });
+    });
+
+    function toggleYear(year) {
+      document.querySelectorAll('#year-toggle-buttons button').forEach(btn => {
+        btn.classList.remove('btn-primary');
+        btn.classList.add('btn-outline-primary');
+      });
+
+      const activeBtn = document.getElementById(`btn${year}`);
+      activeBtn.classList.remove('btn-outline-primary');
+      activeBtn.classList.add('btn-primary');
+
+	  renderData(year);
+	  drawMainDashboard();
+	//   changeIndicatorPicker();
+	  
+    }
+  </script>
+
+<!-- Google tag (gtag.js) -->
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-RJ3R0C35X7"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-RJ3R0C35X7');
+</script>
+</body><!-- ======================= Footer START --><grammarly-desktop-integration data-grammarly-shadow-root="true"></grammarly-desktop-integration></html>

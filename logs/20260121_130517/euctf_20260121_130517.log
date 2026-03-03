@@ -1,0 +1,84 @@
+2026-01-21 13:05:19 - root - INFO - ============================================================
+2026-01-21 13:05:19 - root - INFO - Logging initialized
+2026-01-21 13:05:19 - root - INFO - Log file: ./logs\20260121_130517\euctf_20260121_130517.log
+2026-01-21 13:05:19 - root - INFO - Log level: DEBUG
+2026-01-21 13:05:19 - root - INFO - Run timestamp: 20260121_130517
+2026-01-21 13:05:19 - root - INFO - ============================================================
+2026-01-21 13:05:21 - scraper - INFO - Chrome driver initialized
+2026-01-21 13:05:21 - scraper - INFO - Download directory: D:\Projects\SIMBA-RUNBOOKS\EUCTF_Runbook\downloads\20260121_130517
+2026-01-21 13:05:21 - scraper - INFO - Navigating to https://www.eurocontrol.int/Economics/2020-DailyTrafficVariation-States.html
+2026-01-21 13:05:28 - scraper - INFO - Page loaded successfully
+2026-01-21 13:05:28 - scraper - INFO - Waiting for dynamic content to load...
+2026-01-21 13:05:32 - scraper - INFO - Page content loaded
+2026-01-21 13:05:32 - scraper - INFO - Navigating to latest year...
+2026-01-21 13:05:32 - scraper - INFO - Detected year from page: 2020
+2026-01-21 13:05:32 - scraper - DEBUG - Found button:   Back to 2021
+2026-01-21 13:05:33 - scraper - INFO - Clicked: Back to 2021
+2026-01-21 13:05:36 - scraper - INFO - Waiting for dynamic content to load...
+2026-01-21 13:05:41 - scraper - INFO - Page content loaded
+2026-01-21 13:05:43 - scraper - INFO - Detected year from page: 2021
+2026-01-21 13:05:43 - scraper - DEBUG - Found button:   Back to 2022
+2026-01-21 13:05:43 - scraper - INFO - Clicked: Back to 2022
+2026-01-21 13:05:46 - scraper - INFO - Waiting for dynamic content to load...
+2026-01-21 13:05:50 - scraper - INFO - Page content loaded
+2026-01-21 13:05:53 - scraper - INFO - Detected year from page: 2022
+2026-01-21 13:05:53 - scraper - DEBUG - Found button:   Back to 2023
+2026-01-21 13:05:54 - scraper - INFO - Clicked: Back to 2023
+2026-01-21 13:05:57 - scraper - INFO - Waiting for dynamic content to load...
+2026-01-21 13:06:01 - scraper - INFO - Page content loaded
+2026-01-21 13:06:03 - scraper - INFO - Detected year from page: 2023
+2026-01-21 13:06:03 - scraper - DEBUG - Found button:   Back to 2024
+2026-01-21 13:06:03 - scraper - INFO - Clicked: Back to 2024
+2026-01-21 13:06:06 - scraper - INFO - Waiting for dynamic content to load...
+2026-01-21 13:06:10 - scraper - INFO - Page content loaded
+2026-01-21 13:06:12 - scraper - INFO - Detected year from page: 2024
+2026-01-21 13:06:14 - scraper - DEBUG - Found button:   Back to 2025
+2026-01-21 13:06:24 - scraper - INFO - Clicked: Back to 2025
+2026-01-21 13:06:27 - scraper - INFO - Waiting for dynamic content to load...
+2026-01-21 13:06:30 - scraper - INFO - Page content loaded
+2026-01-21 13:06:32 - scraper - INFO - Detected year from page: 2025
+2026-01-21 13:06:32 - scraper - DEBUG - Found button:   Back to 2026
+2026-01-21 13:06:36 - scraper - INFO - Clicked: Back to 2026
+2026-01-21 13:06:39 - scraper - INFO - Waiting for dynamic content to load...
+2026-01-21 13:06:42 - scraper - INFO - Page content loaded
+2026-01-21 13:06:44 - scraper - WARNING - Could not extract year from page title
+2026-01-21 13:06:44 - scraper - INFO - Year not in title (latest year) - assuming 2026
+2026-01-21 13:06:44 - scraper - WARNING - Navigation button for 2027 not found
+2026-01-21 13:06:44 - scraper - INFO - Reached latest year: 2026
+2026-01-21 13:06:44 - scraper - INFO - Downloading file for year 2026
+2026-01-21 13:06:45 - scraper - INFO - Clicked Download button
+2026-01-21 13:06:47 - scraper - INFO - Waiting for file download to complete...
+2026-01-21 13:06:47 - scraper - INFO - Download complete: States.xlsx (473985 bytes)
+2026-01-21 13:06:47 - scraper - INFO - Renamed to: EUCTF_2026.xlsx
+2026-01-21 13:06:49 - scraper - INFO - Browser closed
+2026-01-21 13:06:49 - __main__ - INFO - Downloaded 1 CSV files
+2026-01-21 13:06:49 - __main__ - INFO - Parsing CSV for year 2026, state None: D:\Projects\SIMBA-RUNBOOKS\EUCTF_Runbook\downloads\20260121_130517\EUCTF_2026.xlsx
+2026-01-21 13:06:49 - parser - INFO - 
+Parsing file: D:\Projects\SIMBA-RUNBOOKS\EUCTF_Runbook\downloads\20260121_130517\EUCTF_2026.xlsx
+2026-01-21 13:06:50 - parser - INFO - Excel file loaded: 6 rows, 5 columns
+2026-01-21 13:06:50 - parser - DEBUG - Missing columns: ['Entity', 'Week', 'Day', 'Flights', 'Flights (7-day moving average)', 'Day 2019', 'Flights 2019 (Reference)', '% vs 2019 (Daily)', '% vs 2019 (7-day Moving Average)', 'Day Previous Year', 'Flights Previous Year', '% vs Previous Year (Daily)', '% vs Previous Year (7-day Moving Average)']
+2026-01-21 13:06:50 - parser - WARNING - Missing optional columns: ['Entity', 'Week', 'Day', 'Flights', 'Flights (7-day moving average)', 'Day 2019', 'Flights 2019 (Reference)', '% vs 2019 (Daily)', '% vs 2019 (7-day Moving Average)', 'Day Previous Year', 'Flights Previous Year', '% vs Previous Year (Daily)', '% vs Previous Year (7-day Moving Average)']
+2026-01-21 13:06:50 - parser - DEBUG - Extracted year from filename: 2026
+2026-01-21 13:06:50 - parser - INFO - Parsed 6 records
+2026-01-21 13:06:50 - parser - INFO - Date range: None to None
+2026-01-21 13:06:50 - __main__ - INFO - Successfully parsed 2026 - 6 records
+2026-01-21 13:06:50 - __main__ - INFO - Successfully parsed 1 CSV files
+2026-01-21 13:06:50 - file_generator - INFO - Built 0 time series columns for 0 entities
+2026-01-21 13:06:50 - file_generator - INFO - Creating DATA CSV file from 1 parsed files
+2026-01-21 13:06:50 - parser - INFO - Aggregating data by entity...
+2026-01-21 13:06:50 - parser - INFO - Aggregated data for 1 entities
+2026-01-21 13:06:50 - file_generator - INFO - Entities: [None]
+2026-01-21 13:06:50 - __main__ - ERROR - Unexpected error in orchestrator
+Traceback (most recent call last):
+  File "D:\Projects\SIMBA-RUNBOOKS\EUCTF_Runbook\orchestrator.py", line 122, in main
+    output_files = generator.generate_files(parsed_data, config.OUTPUT_DIR)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Projects\SIMBA-RUNBOOKS\EUCTF_Runbook\file_generator.py", line 212, in generate_files
+    self.create_data_file(parsed_data, data_path)
+  File "D:\Projects\SIMBA-RUNBOOKS\EUCTF_Runbook\file_generator.py", line 84, in create_data_file
+    ts_columns = self.build_time_series_columns(entities)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Projects\SIMBA-RUNBOOKS\EUCTF_Runbook\file_generator.py", line 36, in build_time_series_columns
+    entity_code = entity.upper().replace(' ', '_').replace('/', '_')
+                  ^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'upper'

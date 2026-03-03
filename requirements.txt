@@ -1,0 +1,12 @@
+# EUCTF Runbook - Python Dependencies
+# EUROCONTROL Daily Traffic Variation Data Collection
+
+# Web scraping
+selenium>=4.0.0
+
+# Data processing (CSV and Excel)
+pandas>=1.3.0
+openpyxl>=3.0.0
+
+# HTTP requests (for backup download methods)
+requests>=2.25.0

@@ -1,0 +1,32 @@
+2026-01-21 12:28:25 - root - INFO - ============================================================
+2026-01-21 12:28:25 - root - INFO - Logging initialized
+2026-01-21 12:28:25 - root - INFO - Log file: ./logs\20260121_122819\euctf_20260121_122819.log
+2026-01-21 12:28:25 - root - INFO - Log level: DEBUG
+2026-01-21 12:28:25 - root - INFO - Run timestamp: 20260121_122819
+2026-01-21 12:28:25 - root - INFO - ============================================================
+2026-01-21 12:28:31 - scraper - INFO - Chrome driver initialized
+2026-01-21 12:28:31 - scraper - INFO - Download directory: D:\Projects\SIMBA-RUNBOOKS\EUCTF_Runbook\downloads\20260121_122819
+2026-01-21 12:28:31 - scraper - INFO - Navigating to https://www.eurocontrol.int/Economics/2020-DailyTrafficVariation-States.html
+2026-01-21 12:28:39 - scraper - INFO - Page loaded successfully
+2026-01-21 12:28:39 - scraper - INFO - Waiting for dynamic content to load...
+2026-01-21 12:28:42 - scraper - INFO - Page content loaded
+2026-01-21 12:28:42 - scraper - DEBUG - Found button:   Back to 2021
+2026-01-21 12:28:42 - scraper - WARNING - Navigation button for 2022 not found
+2026-01-21 12:28:42 - scraper - INFO - Latest year detected: 2021
+2026-01-21 12:28:42 - scraper - INFO - Navigating to year 2021...
+2026-01-21 12:28:42 - scraper - INFO - Detected year from page: 2020
+2026-01-21 12:28:42 - scraper - INFO - Step 1: Current year 2020, navigating to 2021
+2026-01-21 12:28:42 - scraper - DEBUG - Found button:   Back to 2021
+2026-01-21 12:28:42 - scraper - INFO - Clicked: Back to 2021
+2026-01-21 12:28:45 - scraper - INFO - Waiting for dynamic content to load...
+2026-01-21 12:28:50 - scraper - INFO - Page content loaded
+2026-01-21 12:28:50 - scraper - INFO - Detected year from page: 2021
+2026-01-21 12:28:50 - scraper - INFO - Successfully navigated to year 2021
+2026-01-21 12:28:50 - scraper - INFO - Detected year from page: 2021
+2026-01-21 12:28:50 - scraper - INFO - Downloading CSV for year 2021
+2026-01-21 12:28:50 - scraper - INFO - Clicked Download button
+2026-01-21 12:28:52 - scraper - INFO - Waiting for CSV download to complete...
+2026-01-21 12:29:22 - scraper - ERROR - Download timeout - file not found or incomplete
+2026-01-21 12:29:22 - scraper - ERROR - Download failed - file not found
+2026-01-21 12:29:27 - scraper - INFO - Browser closed
+2026-01-21 12:29:27 - __main__ - ERROR - No files were downloaded
